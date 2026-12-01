@@ -19,7 +19,7 @@
 {"/rva":382384,"/size":16,"/vaddr":6442833328,"@id":"_o_nanl"}
 {"/rva":127104,"/size":208,"/vaddr":6442578048,"@id":"_strcoll_l"}
 {"/rva":463392,"/size":16,"/vaddr":6442914336,"@id":"_wfdopen"}
-{"/procedure_size":20,"/rva":350623,"/size":20,"/vaddr":6442801567,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64),char const * __ptr64,char * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64,__int64>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":350959,"/size":20,"/vaddr":6442801903,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64),char const * __ptr64,char * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64,__int64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":340686,"/size":20,"/vaddr":6442791630,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(long,long),long,long,double>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":330114,"/size":20,"/vaddr":6442781058,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf * __ptr64 * __ptr64),_iobuf * __ptr64 * __ptr64,int>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":348233,"/size":20,"/vaddr":6442799177,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char * __ptr64,unsigned int,unsigned __int64),unsigned char * __ptr64,unsigned int,unsigned __int64,unsigned char * __ptr64>'::`1'::fin$0"}
