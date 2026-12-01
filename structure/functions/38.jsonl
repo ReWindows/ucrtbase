@@ -1,0 +1,20 @@
+{"@id":"??1__non_rtti_object@std@@UEAA@XZ","symbol_ids":["??1__non_rtti_object@std@@UEAA@XZ","??1bad_cast@std@@UEAA@XZ","??1bad_exception@std@@UEAA@XZ","??1bad_typeid@std@@UEAA@XZ"]}
+{"@id":"?length@?$format_string_parser@_W@__crt_stdio_input@@QEBA_KXZ","symbol_ids":["?length@?$format_string_parser@_W@__crt_stdio_input@@QEBA_KXZ","__crt_stdio_input::format_string_parser<wchar_t>::length"]}
+{"@id":"?unget@?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAAXD@Z","symbol_ids":["?unget@?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAAXD@Z"]}
+{"@id":"?write_integer@?$input_processor@_WV?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_N_K_N@Z","symbol_ids":["?write_integer@?$input_processor@_WV?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_N_K_N@Z"]}
+{"@id":"_fgetc_nolock","symbol_ids":["_fgetc_nolock"]}
+{"@id":"_fperrraise","symbol_ids":["_fperrraise"]}
+{"@id":"_mbsninc_l","symbol_ids":["_mbsninc_l"]}
+{"@id":"_mbsnlen_l","symbol_ids":["_mbsnlen_l"]}
+{"@id":"_o__difftime64","symbol_ids":["_o__difftime64"]}
+{"@id":"_o__logb","symbol_ids":["_o__logb"]}
+{"@id":"_o__stat32i64","symbol_ids":["_o__stat32i64"]}
+{"@id":"_putwch_nolock","symbol_ids":["_putwch_nolock"]}
+{"@id":"_strncoll","symbol_ids":["_strncoll"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,char const * __ptr64,char * __ptr64,unsigned __int64),char const * __ptr64,char const * __ptr64,char * __ptr64,unsigned __int64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,char const * __ptr64,char * __ptr64,unsigned __int64),char const * __ptr64,char const * __ptr64,char * __ptr64,unsigned __int64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(double),double,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(double),double,int>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<int (__cdecl*)(float),float,int>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<long (__cdecl*)(double),double,long>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<long (__cdecl*)(float),float,long>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<long (__cdecl*)(long double),long double,long>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char * __ptr64,wchar_t const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64),char * __ptr64,wchar_t const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64,unsigned __int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char * __ptr64,wchar_t const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64),char * __ptr64,wchar_t const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64,unsigned __int64>'::`1'::fin$0"]}
+{"@id":"common_ftime_s<long,__timeb32>","symbol_ids":["common_ftime_s<long,__timeb32>"]}
+{"@id":"common_stat<_stat64>","symbol_ids":["common_stat<_stat64>"]}
+{"@id":"fegetexceptflag","symbol_ids":["fegetexceptflag"]}
+{"@id":"putwc","symbol_ids":["putwc"]}
