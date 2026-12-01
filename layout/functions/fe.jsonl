@@ -11,9 +11,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":298048,"/size":32,"@id":"_o__commit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300928,"/size":32,"@id":"_o__ftelli64_nolock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313504,"/size":32,"@id":"_o__strdup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315536,"/size":32,"@id":"_o__ungetch_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325104,"/size":32,"@id":"_o_nextafterf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510128,"/size":288,"@id":"_ungetc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315568,"/size":32,"@id":"_o__ungetch_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325136,"/size":32,"@id":"_o_nextafterf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510560,"/size":288,"@id":"_ungetc_nolock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645989,"/size":44,"@id":"`__crt_seh_guarded_call<unsigned short>::operator()<<lambda_9fda798407f8391327e99fec20084266>,<lambda_6e3e78bb6855d1e4040e022c1b427e22> & __ptr64,<lambda_5d54a80e00f5dcce6acfc22736ebf0cf> >'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273597,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char const * __ptr64,unsigned __int64),unsigned char const * __ptr64,unsigned __int64,int>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267430,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned int * __ptr64),unsigned int * __ptr64,int>'::`1'::fin$0"}
