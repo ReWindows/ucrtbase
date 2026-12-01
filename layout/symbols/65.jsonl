@@ -1,20 +1,20 @@
-{"/rva":480196,"/size":0,"/vaddr":6442931140,"@id":"??$type_case_integer_parse_into_buffer@_K@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_KI_N@Z"}
+{"/rva":479312,"/size":0,"/vaddr":6442930256,"@id":"??$type_case_integer_parse_into_buffer@_K@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_KI_N@Z"}
 {"/rva":128080,"/size":80,"/vaddr":6442579024,"@id":"??$wrapped_invoke@P6AJPEB_WPEAPEA_WH@ZPEB_WPEAPEA_WHJ@__crt_state_management@@YAJP6AJPEB_WPEAPEA_WH@Z01H@Z"}
 {"/rva":109148,"/size":0,"/vaddr":6442560092,"@id":"??$wrapped_invoke@P6APEAXXZ$$VPEAX@__crt_state_management@@YAPEAXP6APEAXXZ@Z"}
 {"/rva":783168,"/size":0,"/vaddr":6443234112,"@id":"??_C@_03PCKGMOPB@?$CG?$CG?5?$AA@"}
 {"/rva":803416,"/size":0,"/vaddr":6443254360,"@id":"??_C@_15NBKABECB@?$AAd?$AAe?$AA?$AA@"}
 {"/rva":800840,"/size":0,"/vaddr":6443251784,"@id":"??_C@_1M@EJALMLHM@?$AAa?$AAr?$AA?9?$AAl?$AAb?$AA?$AA@"}
-{"/rva":254976,"/size":3308,"/vaddr":6442705920,"@id":"?composeDeclaration@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
-{"/rva":494684,"/size":268,"/vaddr":6442945628,"@id":"?type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
+{"/rva":255040,"/size":3308,"/vaddr":6442705984,"@id":"?composeDeclaration@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/rva":586984,"/size":268,"/vaddr":6443037928,"@id":"?type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
 {"/rva":56928,"/size":0,"/vaddr":6442507872,"@id":"?type_case_integer@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NI_N@Z"}
 {"/rva":721944,"/size":0,"/vaddr":6443172888,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":720976,"/size":0,"/vaddr":6443171920,"@id":"__imp_SetFileTime"}
 {"/rva":817296,"/size":0,"/vaddr":6443268240,"@id":"__real@40200000"}
-{"/rva":696320,"/size":16,"/vaddr":6443147264,"@id":"_mbctokata"}
-{"/rva":375008,"/size":32,"/vaddr":6442825952,"@id":"_o__findfirst64i32"}
-{"/procedure_size":20,"/rva":367552,"/size":20,"/vaddr":6442818496,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char const * __ptr64,__crt_locale_pointers * __ptr64),char const * __ptr64,__crt_locale_pointers * __ptr64,__int64>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":289011,"/size":20,"/vaddr":6442739955,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(wchar_t * __ptr64),wchar_t * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
-{"/procedure_size":304,"/rva":618284,"/size":304,"/vaddr":6443069228,"@id":"common_find_next_wide<_wfinddata32i64_t>"}
-{"/rva":411824,"/size":16,"/vaddr":6442862768,"@id":"mbsrtowcs"}
+{"/rva":696400,"/size":16,"/vaddr":6443147344,"@id":"_mbctokata"}
+{"/rva":375088,"/size":32,"/vaddr":6442826032,"@id":"_o__findfirst64i32"}
+{"/procedure_size":20,"/rva":367504,"/size":20,"/vaddr":6442818448,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char const * __ptr64,__crt_locale_pointers * __ptr64),char const * __ptr64,__crt_locale_pointers * __ptr64,__int64>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":289075,"/size":20,"/vaddr":6442740019,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(wchar_t * __ptr64),wchar_t * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
+{"/procedure_size":304,"/rva":618364,"/size":304,"/vaddr":6443069308,"@id":"common_find_next_wide<_wfinddata32i64_t>"}
+{"/rva":411888,"/size":16,"/vaddr":6442862832,"@id":"mbsrtowcs"}
 {"/rva":148384,"/size":144,"/vaddr":6442599328,"@id":"strncmp"}
 {"/rva":721200,"/size":0,"/vaddr":6443172144,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}
