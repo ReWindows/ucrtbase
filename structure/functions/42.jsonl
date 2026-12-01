@@ -3,7 +3,7 @@
 {"@id":"_finite","symbol_ids":["_finite"]}
 {"@id":"_mbrtowc_internal","symbol_ids":["_mbrtowc_internal"]}
 {"@id":"_o__access_s","symbol_ids":["_o__access_s"]}
-{"@id":"_o__fgetc_nolock","symbol_ids":["_o__fgetc_nolock"]}
+{"@id":"_o__fgetc_nolock","symbol_ids":["_o__fgetc_nolock","_o__getc_nolock"]}
 {"@id":"_o__get_invalid_parameter_handler","symbol_ids":["_o__get_invalid_parameter_handler"]}
 {"@id":"_o__isctype_l","symbol_ids":["_o__isctype_l"]}
 {"@id":"_o__wcsicmp","symbol_ids":["_o__wcsicmp"]}

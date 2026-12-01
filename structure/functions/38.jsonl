@@ -2,7 +2,7 @@
 {"@id":"?length@?$format_string_parser@_W@__crt_stdio_input@@QEBA_KXZ","symbol_ids":["?length@?$format_string_parser@_W@__crt_stdio_input@@QEBA_KXZ"]}
 {"@id":"?unget@?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAAXD@Z","symbol_ids":["?unget@?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAAXD@Z"]}
 {"@id":"?validate@?$c_string_character_source@_W@__crt_strtox@@QEBA_NXZ","symbol_ids":["?validate@?$c_string_character_source@_W@__crt_strtox@@QEBA_NXZ"]}
-{"@id":"_fgetc_nolock","symbol_ids":["_fgetc_nolock"]}
+{"@id":"_fgetc_nolock","symbol_ids":["_fgetc_nolock","_getc_nolock"]}
 {"@id":"_fperrraise","symbol_ids":["_fperrraise"]}
 {"@id":"_mbsninc_l","symbol_ids":["_mbsninc_l"]}
 {"@id":"_mbsnlen_l","symbol_ids":["_mbsnlen_l"]}

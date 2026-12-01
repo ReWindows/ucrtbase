@@ -15,8 +15,7 @@
 {"@id":"_o__unlink","symbol_ids":["_o__unlink"]}
 {"@id":"_unlock_file","symbol_ids":["_unlock_file"]}
 {"@id":"_wsearchenv","symbol_ids":["_wsearchenv"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t *,unsigned __int64),wchar_t *,unsigned __int64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t *,unsigned __int64),wchar_t *,unsigned __int64,int>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<unsigned short (__cdecl*)(unsigned short),unsigned short,unsigned short>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned short (__cdecl*)(unsigned short),unsigned short,unsigned short>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<unsigned short (__cdecl*)(unsigned short),unsigned short,unsigned short>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned short (__cdecl*)(unsigned short),unsigned short,unsigned short>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<unsigned short (__cdecl*)(wchar_t),wchar_t,unsigned short>'::`1'::fin$0"]}
 {"@id":"`common_dupenv_s<wchar_t>'::`1'::fin$0","symbol_ids":["`common_dupenv_s<wchar_t>'::`1'::fin$0"]}
 {"@id":"clogl","symbol_ids":["clogl"]}
 {"@id":"compute_required_transform_buffer_count<wchar_t>","symbol_ids":["compute_required_transform_buffer_count<wchar_t>"]}

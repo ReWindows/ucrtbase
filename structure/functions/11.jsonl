@@ -18,6 +18,7 @@
 {"@id":"_strtoi64","symbol_ids":["_strtoi64","strtoimax","strtoll"]}
 {"@id":"_strtoui64_l","symbol_ids":["_strtoui64_l","_strtoull_l","_strtoumax_l"]}
 {"@id":"_wtmpnam_s","symbol_ids":["_wtmpnam_s"]}
+{"@id":"checkint#1","symbol_ids":["checkint"]}
 {"@id":"common_flush_and_write_nolock<char>","symbol_ids":["common_flush_and_write_nolock<char>"]}
 {"@id":"common_timespec_get<&__acrt_GetSystemTimePreciseAsFileTime,_timespec32>","symbol_ids":["common_timespec_get<&__acrt_GetSystemTimePreciseAsFileTime,_timespec32>"]}
 {"@id":"puts","symbol_ids":["puts"]}
