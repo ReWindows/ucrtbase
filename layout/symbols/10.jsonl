@@ -3,12 +3,12 @@
 {"/rva":737420,"/size":80,"/vaddr":6443188364,"@id":"??$wrapped_invoke@P6AHHJ@ZHJH@__crt_state_management@@YAHP6AHHJ@ZHJ@Z"}
 {"/rva":738260,"/size":0,"/vaddr":6443189204,"@id":"??$wrapped_invoke@P6AHI@ZIH@__crt_state_management@@YAHP6AHI@ZI@Z"}
 {"/rva":87200,"/size":0,"/vaddr":6442538144,"@id":"??$wrapped_invoke@P6AHPEAD_KPEBD@ZPEAD_KPEBDH@__crt_state_management@@YAHP6AHPEAD_KPEBD@Z012@Z"}
-{"/rva":1104824,"/size":0,"/vaddr":6443555768,"@id":"??_C@_15EKOFJABL@?$AAe?$AAu@"}
-{"/rva":1100576,"/size":0,"/vaddr":6443551520,"@id":"??_C@_1FK@FPHCKFIE@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@"}
-{"/rva":1108184,"/size":0,"/vaddr":6443559128,"@id":"??_C@_1M@JEHMIMFO@?$AAe?$AAn?$AA?9?$AAc?$AAa@"}
-{"/rva":1109880,"/size":0,"/vaddr":6443560824,"@id":"??_C@_1O@KOHBJJI@?$AAs?$AAy?$AAr?$AA?9?$AAs?$AAy@"}
+{"/rva":1104856,"/size":0,"/vaddr":6443555800,"@id":"??_C@_15EKOFJABL@?$AAe?$AAu@"}
+{"/rva":1100608,"/size":0,"/vaddr":6443551552,"@id":"??_C@_1FK@FPHCKFIE@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@"}
+{"/rva":1108216,"/size":0,"/vaddr":6443559160,"@id":"??_C@_1M@JEHMIMFO@?$AAe?$AAn?$AA?9?$AAc?$AAa@"}
+{"/rva":1109912,"/size":0,"/vaddr":6443560856,"@id":"??_C@_1O@KOHBJJI@?$AAs?$AAy?$AAr?$AA?9?$AAs?$AAy@"}
 {"/rva":66272,"/size":528,"/vaddr":6442517216,"@id":"?write_character@?$output_adapter_common@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@QEBAX_WQEAHAEAV__crt_cached_ptd_host@@@Z"}
-{"/rva":1133608,"/size":0,"/vaddr":6443584552,"@id":"__real@401110b460000000"}
+{"/rva":1133640,"/size":0,"/vaddr":6443584584,"@id":"__real@401110b460000000"}
 {"/rva":525472,"/size":0,"/vaddr":6442976416,"@id":"_atoi64"}
 {"/rva":844480,"/size":416,"/vaddr":6443295424,"@id":"_dsin"}
 {"/rva":832864,"/size":1128,"/vaddr":6443283808,"@id":"_ldexp"}
@@ -23,4 +23,4 @@
 {"/procedure_size":23,"/rva":979381,"/size":23,"/vaddr":6443430325,"@id":"`__crt_state_management::wrapped_invoke<unsigned long (__cdecl*)(char const *,char * *,int),char const *,char * *,int,unsigned long>'::`1'::fin$0"}
 {"/procedure_size":30,"/rva":978654,"/size":30,"/vaddr":6443429598,"@id":"`common_fdopen<char>'::`1'::fin$0"}
 {"/procedure_size":36,"/rva":923632,"/size":36,"/vaddr":6443374576,"@id":"cx32"}
-{"/rva":1033904,"/size":0,"/vaddr":6443484848,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":1033912,"/size":0,"/vaddr":6443484856,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
