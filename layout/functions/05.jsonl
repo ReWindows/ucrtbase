@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":376688,"/size":32,"@id":"_o_fgets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408672,"/size":16,"@id":"_wmakepath_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418800,"/size":16,"@id":"_wstat32i64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347356,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char * __ptr64),char * __ptr64,__int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347232,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char * __ptr64),char * __ptr64,__int64>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327962,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(__timeb32 * __ptr64),__timeb32 * __ptr64,int>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325495,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char * __ptr64,unsigned __int64,unsigned int,unsigned __int64,__crt_locale_pointers * __ptr64),unsigned char * __ptr64,unsigned __int64,unsigned int,unsigned __int64,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343063,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(void * __ptr64,unsigned __int64,unsigned __int64,_iobuf * __ptr64),void * __ptr64,unsigned __int64,unsigned __int64,_iobuf * __ptr64,unsigned __int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349747,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(void * __ptr64,unsigned __int64,unsigned __int64,_iobuf * __ptr64),void * __ptr64,unsigned __int64,unsigned __int64,_iobuf * __ptr64,unsigned __int64>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101344,"/size":202,"@id":"common_fsopen<char>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666264,"/size":659,"@id":"common_spawnv<char>"}

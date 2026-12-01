@@ -6,16 +6,16 @@
 {"/rva":331448,"/size":142,"/vaddr":6442782392,"@id":"??$wrapped_invoke@P6AHPEBDPEAD_K121212@ZPEBDPEAD_KPEAD_KPEAD_KPEAD_KH@__crt_state_management@@YAHP6AHPEBDPEAD_K121212@Z012121212@Z"}
 {"/rva":334524,"/size":53,"/vaddr":6442785468,"@id":"??$wrapped_invoke@P6AH_JPEAU_wfinddata64_t@@@Z_JPEAU1@H@__crt_state_management@@YAHP6AH_JPEAU_wfinddata64_t@@@Z01@Z"}
 {"/rva":347768,"/size":55,"/vaddr":6442798712,"@id":"??$wrapped_invoke@P6A_JPEBDPEAU_finddata32_t@@@ZPEBDPEAU1@_J@__crt_state_management@@YA_JP6A_JPEBDPEAU_finddata32_t@@@Z01@Z"}
-{"/rva":791264,"/size":0,"/vaddr":6443242208,"@id":"??_C@_0BK@JAEBMJJM@Resource?5deadlock?5avoided?$AA@"}
-{"/rva":796680,"/size":0,"/vaddr":6443247624,"@id":"??_C@_15BBFAICNG@?$AAu?$AAz?$AA?$AA@"}
-{"/rva":797808,"/size":0,"/vaddr":6443248752,"@id":"??_C@_1M@CDCLMGHI@?$AAk?$AAn?$AA?9?$AAI?$AAN?$AA?$AA@"}
+{"/rva":791248,"/size":0,"/vaddr":6443242192,"@id":"??_C@_0BK@JAEBMJJM@Resource?5deadlock?5avoided?$AA@"}
+{"/rva":796664,"/size":0,"/vaddr":6443247608,"@id":"??_C@_15BBFAICNG@?$AAu?$AAz?$AA?$AA@"}
+{"/rva":797792,"/size":0,"/vaddr":6443248736,"@id":"??_C@_1M@CDCLMGHI@?$AAk?$AAn?$AA?9?$AAI?$AAN?$AA?$AA@"}
 {"/rva":626040,"/size":0,"/vaddr":6443076984,"@id":"?type_case_Z@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
 {"/rva":83524,"/size":216,"/vaddr":6442534468,"@id":"?write_stored_string_tchar@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_ND@Z"}
 {"/procedure_size":125,"/rva":4732,"/size":125,"/vaddr":6442455676,"@id":"__crt_strtox::parse_floating_point<__crt_strtox::input_adapter_character_source<__crt_stdio_input::string_input_adapter<wchar_t> >,float>"}
 {"/rva":717848,"/size":0,"/vaddr":6443168792,"@id":"__imp_CreateDirectoryW"}
 {"/rva":401760,"/size":0,"/vaddr":6442852704,"@id":"__iswcsymf"}
 {"/rva":760636,"/size":0,"/vaddr":6443211580,"@id":"__real@3d678bdd"}
-{"/rva":821440,"/size":0,"/vaddr":6443272384,"@id":"__real@4003504816f0068e"}
+{"/rva":821424,"/size":0,"/vaddr":6443272368,"@id":"__real@4003504816f0068e"}
 {"/rva":173456,"/size":320,"/vaddr":6442624400,"@id":"__remainder_piby2_cw_forAsm"}
 {"/rva":116128,"/size":52,"/vaddr":6442567072,"@id":"_get_fmode"}
 {"/procedure_size":30,"/rva":467866,"/size":30,"/vaddr":6442918810,"@id":"_getw$fin$0"}
@@ -28,7 +28,7 @@
 {"/procedure_size":20,"/rva":322027,"/size":20,"/vaddr":6442772971,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned short,unsigned short),unsigned short,unsigned short,int>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":342119,"/size":20,"/vaddr":6442793063,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char const * __ptr64,unsigned __int64),unsigned char const * __ptr64,unsigned __int64,unsigned char * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":280814,"/size":20,"/vaddr":6442731758,"@id":"`__crt_state_management::wrapped_invoke<unsigned long (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,unsigned long>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":343781,"/size":20,"/vaddr":6442794725,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(int,wchar_t const * __ptr64),int,wchar_t const * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":343657,"/size":20,"/vaddr":6442794601,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(int,wchar_t const * __ptr64),int,wchar_t const * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":325,"/rva":403032,"/size":325,"/vaddr":6442853976,"@id":"common_find_first_wide<_wfinddata32_t>"}
 {"/procedure_size":223,"/rva":401368,"/size":223,"/vaddr":6442852312,"@id":"common_mbstrlen_l"}
 {"/procedure_size":140,"/rva":406068,"/size":140,"/vaddr":6442857012,"@id":"copy_wide_to_narrow_find_data<_wfinddata32i64_t,_finddata32i64_t>"}
