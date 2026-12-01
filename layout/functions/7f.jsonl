@@ -5,13 +5,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":291628,"/size":34,"@id":"??$wrapped_invoke@P6A_JXZ$$$V_J@__crt_state_management@@YA_JP6A_JXZ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462536,"/size":68,"@id":"??$write_floating_point@M@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NAEBM@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171056,"/size":160,"@id":"?__SehTransFilter@@YAHPEAU_EXCEPTION_POINTERS@@PEAUEHExceptionRecord@@PEA_KPEAU_CONTEXT@@PEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620856,"/size":548,"@id":"?type_case_a@?$output_processor@_WV?$console_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620300,"/size":548,"@id":"?type_case_a@?$output_processor@_WV?$console_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689408,"/size":16,"@id":"_mbctombb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682384,"/size":16,"@id":"_mbsncpy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299296,"/size":32,"@id":"_o__expand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304320,"/size":32,"@id":"_o__ismbcl1_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316240,"/size":32,"@id":"_o__wcsicoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326096,"/size":32,"@id":"_o_scalbln"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316208,"/size":32,"@id":"_o__wcsicoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326064,"/size":32,"@id":"_o_scalbln"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9376,"/size":12,"@id":"_recalloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273125,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,_stat64 * __ptr64),char const * __ptr64,_stat64 * __ptr64,int>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274453,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,_iobuf * __ptr64),wchar_t const * __ptr64,_iobuf * __ptr64,int>'::`1'::fin$0"}

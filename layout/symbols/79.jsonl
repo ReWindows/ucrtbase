@@ -2,8 +2,8 @@
 {"/rva":269788,"/size":74,"/vaddr":6442720732,"@id":"??$wrapped_invoke@P6AHPEAX_KPEBX1@ZPEAX_KPEBX_KH@__crt_state_management@@YAHP6AHPEAX_KPEBX1@Z0121@Z"}
 {"/rva":282660,"/size":54,"/vaddr":6442733604,"@id":"??$wrapped_invoke@P6APEADPEADH@ZPEADHPEAD@__crt_state_management@@YAPEADP6APEADPEADH@Z0H@Z"}
 {"/rva":763116,"/size":0,"/vaddr":6443214060,"@id":"??_C@_05BEFAKPML@void?5?$AA@"}
-{"/rva":771832,"/size":0,"/vaddr":6443222776,"@id":"??_C@_0O@OAMDNOCP@Improper?5link?$AA@"}
-{"/rva":779816,"/size":0,"/vaddr":6443230760,"@id":"??_C@_1M@IHBJJGG@?$AAn?$AAl?$AA?9?$AAN?$AAL?$AA?$AA@"}
+{"/rva":771816,"/size":0,"/vaddr":6443222760,"@id":"??_C@_0O@OAMDNOCP@Improper?5link?$AA@"}
+{"/rva":779800,"/size":0,"/vaddr":6443230744,"@id":"??_C@_1M@IHBJJGG@?$AAn?$AAl?$AA?9?$AAN?$AAL?$AA?$AA@"}
 {"/rva":378796,"/size":108,"/vaddr":6442829740,"@id":"__acrt_IsValidLocaleName"}
 {"/rva":115697,"/size":23,"/vaddr":6442566641,"@id":"__int64_cvttsd2si"}
 {"/rva":930696,"/size":0,"/vaddr":6443381640,"@id":"__pPurecall"}
@@ -17,6 +17,6 @@
 {"/procedure_size":20,"/rva":218515,"/size":20,"/vaddr":6442669459,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,wchar_t const * __ptr64,unsigned __int64),wchar_t const * __ptr64,wchar_t const * __ptr64,unsigned __int64,int>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":260922,"/size":20,"/vaddr":6442711866,"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(double),double,short>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":293127,"/size":20,"/vaddr":6442744071,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(void * __ptr64,unsigned __int64,unsigned __int64,unsigned __int64,_iobuf * __ptr64),void * __ptr64,unsigned __int64,unsigned __int64,unsigned __int64,_iobuf * __ptr64,unsigned __int64>'::`1'::fin$0"}
-{"/procedure_size":153,"/rva":519944,"/size":153,"/vaddr":6442970888,"@id":"common_ctime_s<__int64,char>"}
-{"/procedure_size":747,"/rva":525688,"/size":747,"/vaddr":6442976632,"@id":"common_mktime<long>"}
+{"/procedure_size":153,"/rva":519544,"/size":153,"/vaddr":6442970488,"@id":"common_ctime_s<__int64,char>"}
+{"/procedure_size":747,"/rva":525288,"/size":747,"/vaddr":6442976232,"@id":"common_mktime<long>"}
 {"/procedure_size":29,"/rva":412894,"/size":29,"/vaddr":6442863838,"@id":"signal$fin$0"}

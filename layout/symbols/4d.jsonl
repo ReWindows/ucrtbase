@@ -3,14 +3,14 @@
 {"/rva":266868,"/size":0,"/vaddr":6442717812,"@id":"??$wrapped_invoke@P6AHPEAH@ZPEAHH@__crt_state_management@@YAHP6AHPEAH@Z0@Z"}
 {"/rva":266868,"/size":0,"/vaddr":6442717812,"@id":"??$wrapped_invoke@P6AH_J@Z_JH@__crt_state_management@@YAHP6AH_J@Z0@Z"}
 {"/rva":291004,"/size":55,"/vaddr":6442741948,"@id":"??$wrapped_invoke@P6A_JPEBDPEAU_finddata32i64_t@@@ZPEBDPEAU1@_J@__crt_state_management@@YA_JP6A_JPEBDPEAU_finddata32i64_t@@@Z01@Z"}
-{"/rva":769724,"/size":0,"/vaddr":6443220668,"@id":"??_C@_03PDAGKDH@Mon?$AA@"}
+{"/rva":769708,"/size":0,"/vaddr":6443220652,"@id":"??_C@_03PDAGKDH@Mon?$AA@"}
 {"/rva":767136,"/size":0,"/vaddr":6443218080,"@id":"??_C@_0BN@NEEHBBPO@GetFileInformationByHandleEx?$AA@"}
 {"/rva":763144,"/size":0,"/vaddr":6443214088,"@id":"??_C@_0P@GCOCNKDM@std?3?3nullptr_t?$AA@"}
-{"/rva":768072,"/size":0,"/vaddr":6443219016,"@id":"?uppercase@?1???$parse_floating_point_possible_nan_is_snan@_WV?$input_adapter_character_source@V?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_NAEA_WAEAV?$input_adapter_character_source@V?$stream_input_adapter@_W@__crt_stdio_input@@@1@@Z@4QB_WB"}
+{"/rva":768056,"/size":0,"/vaddr":6443219000,"@id":"?uppercase@?1???$parse_floating_point_possible_nan_is_snan@_WV?$input_adapter_character_source@V?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_NAEA_WAEAV?$input_adapter_character_source@V?$stream_input_adapter@_W@__crt_stdio_input@@@1@@Z@4QB_WB"}
 {"/rva":45400,"/size":120,"/vaddr":6442496344,"@id":"__acrt_copy_locale_name"}
 {"/rva":697656,"/size":0,"/vaddr":6443148600,"@id":"__imp_Beep"}
-{"/rva":814456,"/size":0,"/vaddr":6443265400,"@id":"__real@3ede5bd8"}
-{"/rva":815588,"/size":0,"/vaddr":6443266532,"@id":"__real@bfc90fdb"}
+{"/rva":814440,"/size":0,"/vaddr":6443265384,"@id":"__real@3ede5bd8"}
+{"/rva":815572,"/size":0,"/vaddr":6443266516,"@id":"__real@bfc90fdb"}
 {"/rva":697824,"/size":0,"/vaddr":6443148768,"@id":"__xt_z"}
 {"/rva":217024,"/size":80,"/vaddr":6442667968,"@id":"_callnewh"}
 {"/rva":354624,"/size":0,"/vaddr":6442805568,"@id":"_iswupper_l"}
@@ -18,16 +18,16 @@
 {"/rva":301424,"/size":32,"/vaddr":6442752368,"@id":"_o__get_initial_wide_environment"}
 {"/rva":304160,"/size":32,"/vaddr":6442755104,"@id":"_o__ismbckata"}
 {"/rva":311008,"/size":32,"/vaddr":6442761952,"@id":"_o__mbstrnlen_l"}
-{"/rva":320912,"/size":32,"/vaddr":6442771856,"@id":"_o_ceilf"}
-{"/rva":324752,"/size":32,"/vaddr":6442775696,"@id":"_o_mbstowcs"}
+{"/rva":320880,"/size":32,"/vaddr":6442771824,"@id":"_o_ceilf"}
+{"/rva":324720,"/size":32,"/vaddr":6442775664,"@id":"_o_mbstowcs"}
 {"/rva":400592,"/size":243,"/vaddr":6442851536,"@id":"_open_osfhandle"}
-{"/rva":533200,"/size":42,"/vaddr":6442984144,"@id":"_tzset"}
+{"/rva":532800,"/size":42,"/vaddr":6442983744,"@id":"_tzset"}
 {"/rva":662128,"/size":64,"/vaddr":6443113072,"@id":"_wspawnlp"}
 {"/procedure_size":20,"/rva":219902,"/size":20,"/vaddr":6442670846,"@id":"`__crt_state_management::wrapped_invoke<lconv * __ptr64 (__cdecl*)(void),lconv * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":278489,"/size":20,"/vaddr":6442729433,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(long double,int),long double,int,long double>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":290810,"/size":20,"/vaddr":6442741754,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(wchar_t * __ptr64,__crt_locale_pointers * __ptr64),wchar_t * __ptr64,__crt_locale_pointers * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":81,"/rva":665304,"/size":81,"/vaddr":6443116248,"@id":"accumulate_inheritable_handles"}
-{"/rva":558000,"/size":96,"/vaddr":6443008944,"@id":"clog10l"}
+{"/rva":557600,"/size":96,"/vaddr":6443008544,"@id":"clog10l"}
 {"/procedure_size":349,"/rva":416604,"/size":349,"/vaddr":6442867548,"@id":"common_configure_argv<wchar_t>"}
-{"/procedure_size":277,"/rva":513532,"/size":277,"/vaddr":6442964476,"@id":"common_flush_and_write_nolock<wchar_t>"}
+{"/procedure_size":277,"/rva":513132,"/size":277,"/vaddr":6442964076,"@id":"common_flush_and_write_nolock<wchar_t>"}
 {"/procedure_size":143,"/rva":10712,"/size":143,"/vaddr":6442461656,"@id":"common_xtox<unsigned __int64,wchar_t>"}

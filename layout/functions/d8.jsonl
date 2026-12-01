@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":637372,"/size":120,"@id":"?process_literal_character_tchar@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_ND@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214416,"/size":80,"@id":"_CallSettingFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582840,"/size":1064,"@id":"_dquad"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582440,"/size":1064,"@id":"_dquad"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295008,"/size":48,"@id":"_o___conio_common_vcwprintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298208,"/size":32,"@id":"_o__cputs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300368,"/size":32,"@id":"_o__fpclass"}
@@ -12,11 +12,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265020,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char * __ptr64,unsigned __int64),char * __ptr64,unsigned __int64,int>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441243,"/size":30,"@id":"`common_gets<wchar_t>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138496,"/size":16,"@id":"ax32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519504,"/size":112,"@id":"clock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519776,"/size":162,"@id":"common_ctime_s<long,wchar_t>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519104,"/size":112,"@id":"clock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519376,"/size":162,"@id":"common_ctime_s<long,wchar_t>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650304,"/size":69,"@id":"common_putenv<wchar_t>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415748,"/size":379,"@id":"common_strerror_s<wchar_t>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663716,"/size":580,"@id":"execute_command<char>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434336,"/size":256,"@id":"fputs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586516,"/size":73,"@id":"get_acsize#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513816,"/size":260,"@id":"write_buffer_nolock<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586116,"/size":73,"@id":"get_acsize#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513416,"/size":260,"@id":"write_buffer_nolock<char>"}

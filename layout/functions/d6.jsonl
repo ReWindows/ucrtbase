@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":185144,"/size":144,"@id":"??YDName@@QEAAAEAV0@PEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115261,"/size":40,"@id":"__int_mulsd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601544,"/size":1824,"@id":"_ldpow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601144,"/size":1824,"@id":"_ldpow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675808,"/size":64,"@id":"_mbslwr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312416,"/size":32,"@id":"_o__seh_filter_exe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315408,"/size":48,"@id":"_o__ultow_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316128,"/size":32,"@id":"_o__wcserror_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320448,"/size":32,"@id":"_o_atanf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323504,"/size":32,"@id":"_o_iswpunct"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528016,"/size":48,"@id":"_strdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315376,"/size":48,"@id":"_o__ultow_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316096,"/size":32,"@id":"_o__wcserror_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320416,"/size":32,"@id":"_o_atanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323472,"/size":32,"@id":"_o_iswpunct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527616,"/size":48,"@id":"_strdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269680,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_timespec32 * __ptr64,int),_timespec32 * __ptr64,int,int>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276518,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64,char const * __ptr64,unsigned __int64,char const * __ptr64,__crt_locale_pointers * __ptr64,char * __ptr64),unsigned __int64,char const * __ptr64,unsigned __int64,char const * __ptr64,__crt_locale_pointers * __ptr64,char * __ptr64,int>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369020,"/size":448,"@id":"common_stat_handle_file_opened<_stat32>"}
