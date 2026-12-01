@@ -1,0 +1,35 @@
+{"/rva":698952,"/size":444,"/vaddr":6443149896,"@id":"??$type_case_integer@$07@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_N@Z"}
+{"/rva":513768,"/size":184,"/vaddr":6442964712,"@id":"??$type_case_integer_parse_into_buffer@I$09@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXI_N@Z"}
+{"/rva":699508,"/size":0,"/vaddr":6443150452,"@id":"??$type_case_integer_parse_into_buffer@_K$07@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_K_N@Z"}
+{"/rva":483984,"/size":0,"/vaddr":6442934928,"@id":"??$wrapped_invoke@P6AHPEAU_onexit_table_t@@@ZPEAU1@H@__crt_state_management@@YAHP6AHPEAU_onexit_table_t@@@Z0@Z"}
+{"/rva":255876,"/size":92,"/vaddr":6442706820,"@id":"??$wrapped_invoke@P6AOPEBDPEAPEAD@ZPEBDPEAPEADO@__crt_state_management@@YAOP6AOPEBDPEAPEAD@Z01@Z"}
+{"/rva":1150040,"/size":0,"/vaddr":6443600984,"@id":"??_C@_07EDHNAJHC@signed?5@"}
+{"/rva":1091552,"/size":0,"/vaddr":6443542496,"@id":"??_C@_15HPJPHDM@?$AAb?$AAe@"}
+{"/rva":1066476,"/size":0,"/vaddr":6443517420,"@id":"??_C@_15ODEHAHHF@?$AAA?$AAM@"}
+{"/rva":1153856,"/size":0,"/vaddr":6443604800,"@id":"??_R2charNode@@8"}
+{"/rva":789280,"/size":400,"/vaddr":6443240224,"@id":"?FrameUnwindToState@__FrameHandler3@@SAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
+{"/rva":732864,"/size":0,"/vaddr":6443183808,"@id":"_Exit"}
+{"/rva":1051632,"/size":0,"/vaddr":6443502576,"@id":"__acrt_clock_initializer"}
+{"/rva":1039200,"/size":0,"/vaddr":6443490144,"@id":"__crt_math_double_erfc_approx"}
+{"/procedure_size":1036,"/rva":300352,"/size":1036,"/vaddr":6442751296,"@id":"__crt_strtox::assemble_floating_point_value"}
+{"/procedure_size":160,"/rva":283164,"/size":160,"/vaddr":6442734108,"@id":"__crt_strtox::parse_floating_point<__crt_strtox::c_string_character_source<wchar_t>,float>"}
+{"/rva":1067756,"/size":0,"/vaddr":6443518700,"@id":"__real@3abfbc9e"}
+{"/rva":1070120,"/size":0,"/vaddr":6443521064,"@id":"__real@3f56c16c16c212e5"}
+{"/rva":533584,"/size":16,"/vaddr":6442984528,"@id":"_fdsign"}
+{"/rva":823712,"/size":32,"/vaddr":6443274656,"@id":"_o__atof_l"}
+{"/rva":520064,"/size":16,"/vaddr":6442971008,"@id":"_o__free_locale"}
+{"/rva":835840,"/size":32,"/vaddr":6443286784,"@id":"_o__putw"}
+{"/rva":538896,"/size":32,"/vaddr":6442989840,"@id":"_o__wcslwr_s"}
+{"/rva":478864,"/size":28,"/vaddr":6442929808,"@id":"_o_wcstoll"}
+{"/rva":847728,"/size":96,"/vaddr":6443298672,"@id":"_wcstoul_l"}
+{"/rva":920512,"/size":12,"/vaddr":6443371456,"@id":"_wutime32"}
+{"/procedure_size":24,"/rva":1003360,"/size":24,"/vaddr":6443454304,"@id":"`__crt_state_management::wrapped_invoke<long (__cdecl*)(double),double,long>'::`1'::fin$0"}
+{"/procedure_size":23,"/rva":1006770,"/size":23,"/vaddr":6443457714,"@id":"`__crt_state_management::wrapped_invoke<long (__cdecl*)(wchar_t const *,wchar_t * *,int,__crt_locale_pointers *),wchar_t const *,wchar_t * *,int,__crt_locale_pointers *,long>'::`1'::fin$0"}
+{"/procedure_size":23,"/rva":1006770,"/size":23,"/vaddr":6443457714,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char const *,unsigned __int64,__crt_locale_pointers *),char const *,unsigned __int64,__crt_locale_pointers *,unsigned __int64>'::`1'::fin$0"}
+{"/procedure_size":35,"/rva":1005505,"/size":35,"/vaddr":6443456449,"@id":"`_rewind_internal'::`1'::fin$0"}
+{"/procedure_size":206,"/rva":174664,"/size":206,"/vaddr":6442625608,"@id":"common_getpath<wchar_t>"}
+{"/procedure_size":71,"/rva":161964,"/size":71,"/vaddr":6442612908,"@id":"common_gmtime<long>"}
+{"/procedure_size":31,"/rva":941072,"/size":31,"/vaddr":6443392016,"@id":"dx8"}
+{"/rva":855920,"/size":32,"/vaddr":6443306864,"@id":"freopen_s"}
+{"/rva":408320,"/size":160,"/vaddr":6442859264,"@id":"islower"}
+{"/rva":499408,"/size":112,"/vaddr":6442950352,"@id":"wcrtomb_s"}
