@@ -3,6 +3,7 @@
 {"@id":"??$wrapped_invoke@P6AFO@ZOF@__crt_state_management@@YAFP6AFO@ZO@Z","symbol_ids":["??$wrapped_invoke@P6AFO@ZOF@__crt_state_management@@YAFP6AFO@ZO@Z"]}
 {"@id":"??$wrapped_invoke@P6AHPEBDPEAU__crt_locale_pointers@@@ZPEBDPEAU1@H@__crt_state_management@@YAHP6AHPEBDPEAU__crt_locale_pointers@@@Z01@Z","symbol_ids":["??$wrapped_invoke@P6AHPEBDPEAU__crt_locale_pointers@@@ZPEBDPEAU1@H@__crt_state_management@@YAHP6AHPEBDPEAU__crt_locale_pointers@@@Z01@Z","??$wrapped_invoke@P6AJPEBDPEAU__crt_locale_pointers@@@ZPEBDPEAU1@J@__crt_state_management@@YAJP6AJPEBDPEAU__crt_locale_pointers@@@Z01@Z"]}
 {"@id":"??$wrapped_invoke@P6APEA_WPEB_J@ZPEB_JPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEB_J@Z0@Z","symbol_ids":["??$wrapped_invoke@P6APEA_WPEB_J@ZPEB_JPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEB_J@Z0@Z"]}
+{"@id":"_CallSettingFrame_NotifyContinuationAddr","symbol_ids":["_CallSettingFrame_NotifyContinuationAddr"]}
 {"@id":"__RTtypeid","symbol_ids":["__RTtypeid"]}
 {"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_8c7fe0501b21a3d651df18af1281dd99>,<lambda_1e7e4d1273646f0421e1a651ace3f6b8> &,<lambda_c9c67eda4188d8fc3f34e64078023a71> >","symbol_ids":["__crt_seh_guarded_call<int>::operator()<<lambda_8c7fe0501b21a3d651df18af1281dd99>,<lambda_1e7e4d1273646f0421e1a651ace3f6b8> &,<lambda_c9c67eda4188d8fc3f34e64078023a71> >"]}
 {"@id":"_ismbbkalnum_l","symbol_ids":["_ismbbkalnum_l"]}
@@ -11,7 +12,7 @@
 {"@id":"_strtime","symbol_ids":["_strtime"]}
 {"@id":"_timespec64_get","symbol_ids":["_timespec64_get"]}
 {"@id":"_wgetdcwd","symbol_ids":["_wgetdcwd"]}
-{"@id":"`__crt_state_management::wrapped_invoke<void * (__cdecl*)(unsigned __int64,unsigned __int64),unsigned __int64,unsigned __int64,void *>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<void * (__cdecl*)(unsigned __int64,unsigned __int64),unsigned __int64,unsigned __int64,void *>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<void * (__cdecl*)(void *,unsigned __int64),void *,unsigned __int64,void *>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<void * (__cdecl*)(unsigned __int64,unsigned __int64),unsigned __int64,unsigned __int64,void *>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<void * (__cdecl*)(unsigned __int64,unsigned __int64),unsigned __int64,unsigned __int64,void *>'::`1'::fin$0"]}
 {"@id":"fread_s","symbol_ids":["fread_s"]}
 {"@id":"strrchr","symbol_ids":["strrchr"]}
 {"@id":"tgammal","symbol_ids":["tgammal"]}

@@ -1,16 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":625804,"/size":80,"@id":"?is_character_allowed_in_string@?$input_processor@_WV?$console_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254032,"/size":368,"@id":"__RTDynamicCast"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527928,"/size":96,"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_d265a56fd53178511ad8d53ccbe8cacc>,<lambda_e7c03df1dbe441d4546fa0d4addf2a3b> &,<lambda_2bb2bbfcf70780ed7695a5eb217f139a> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85792,"/size":112,"@id":"__stdio_common_vswprintf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462496,"/size":16,"@id":"_fseek_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702992,"/size":112,"@id":"_ismbbkana_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629748,"/size":428,"@id":"_kbhit_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369088,"/size":32,"@id":"_o__endthread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387248,"/size":32,"@id":"_o__wmktemp_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337166,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(long double *,long),long double *,long,short>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575072,"/size":128,"@id":"fmax"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56432,"/size":208,"@id":"isspace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282544,"/size":48,"@id":"memchr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588272,"/size":456,"@id":"remquof"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157248,"/size":16,"@id":"strxfrm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192384,"/size":1680,"@id":"tanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132664,"/size":40,"@id":"??1?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639004,"/size":80,"@id":"?is_character_allowed_in_string@?$input_processor@_WV?$console_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266992,"/size":368,"@id":"__RTDynamicCast"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541560,"/size":96,"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_d265a56fd53178511ad8d53ccbe8cacc>,<lambda_e7c03df1dbe441d4546fa0d4addf2a3b> &,<lambda_2bb2bbfcf70780ed7695a5eb217f139a> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34048,"/size":112,"@id":"__stdio_common_vswprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482400,"/size":16,"@id":"_fseek_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715248,"/size":112,"@id":"_ismbbkana_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642964,"/size":428,"@id":"_kbhit_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393376,"/size":32,"@id":"_o__endthread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411472,"/size":32,"@id":"_o__wmktemp_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362434,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(long double *,long),long double *,long,short>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588432,"/size":128,"@id":"fmax"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113312,"/size":176,"@id":"isspace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295472,"/size":48,"@id":"memchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601616,"/size":456,"@id":"remquof"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162064,"/size":16,"@id":"strxfrm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198144,"/size":1680,"@id":"tanf"}

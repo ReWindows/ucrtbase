@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 38 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 39 member(s).
 class UnDecorator {
 public:
     // Category: Method | Source: PDB Internal
@@ -99,11 +99,14 @@ private:
     // Symbol: ?getTemplateArgumentList@UnDecorator@@CA?AVDName@@XZ
     static DName getTemplateArgumentList();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?getTemplateConstant@UnDecorator@@CA?AVDName@@XZ
-    static DName getTemplateConstant();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?getTemplateName@UnDecorator@@CA?AVDName@@_N@Z
     static DName getTemplateName(bool);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getTemplateNonTypeArgument@UnDecorator@@CA?AVDName@@XZ
+    static DName getTemplateNonTypeArgument();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getTemplateTypeArgument@UnDecorator@@CA?AVDName@@XZ
+    static DName getTemplateTypeArgument();
     // Category: Method | Source: PDB Internal
     // Symbol: ?getThrowTypes@UnDecorator@@CA?AVDName@@XZ
     static DName getThrowTypes();

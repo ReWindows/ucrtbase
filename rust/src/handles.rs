@@ -8,7 +8,22 @@ pub struct DName { _opaque: [u8; 0] }
 pub struct DNameStatusNode { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct FH4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct FH4_HandlerMap4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct FH4_TryBlockMap4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct FH4_UWMap4 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct FrameHandler3 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct FrameHandler4 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct HeapManager { _opaque: [u8; 0] }
@@ -38,13 +53,7 @@ pub struct crt_char_traits_wchar_t { _opaque: [u8; 0] }
 pub struct crt_deferred_errno_cache { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct crt_errno_guard { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct crt_mbstring { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_scoped_get_last_error_reset { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_state_management { _opaque: [u8; 0] }
@@ -245,9 +254,6 @@ pub struct crt_strtox_c_string_character_source_char { _opaque: [u8; 0] }
 pub struct crt_strtox_c_string_character_source_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct crt_strtox_floating_point_value { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct crt_strtox_input_adapter_character_source_class___crt_stdio_input__console_input_adapter_char { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -264,18 +270,6 @@ pub struct crt_strtox_input_adapter_character_source_class___crt_stdio_input__st
 
 #[repr(C)]
 pub struct crt_strtox_input_adapter_character_source_class___crt_stdio_input__string_input_adapter_wchar_t { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_unique_heap_ptr_char__struct___crt_internal_free_policy { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_unique_heap_ptr_struct___acrt_ptd__struct___crt_internal_free_policy { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_unique_heap_ptr_struct___crt_lc_time_data__struct___crt_internal_free_policy { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_unique_heap_ptr_struct___crt_multibyte_data__struct___crt_internal_free_policy { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_win32_buffer_char__struct___crt_win32_buffer_internal_dynamic_resizing { _opaque: [u8; 0] }
