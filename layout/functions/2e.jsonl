@@ -1,16 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":140756,"/size":79,"@id":"??$__crt_time_is_leap_year@_J@@YA_N_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140356,"/size":79,"@id":"??$__crt_time_is_leap_year@_J@@YA_N_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12248,"/size":56,"@id":"??$wrapped_invoke@P6AMPEBD@ZPEBDM@__crt_state_management@@YAMP6AMPEBD@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369676,"/size":55,"@id":"??$wrapped_invoke@P6APEADPEAD_K@ZPEAD_KPEAD@__crt_state_management@@YAPEADP6APEADPEAD_K@Z01@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372724,"/size":69,"@id":"??$wrapped_invoke@P6APEA_WKPEA_WH@ZKPEA_WHPEA_W@__crt_state_management@@YAPEA_WP6APEA_WKPEA_WH@ZK0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252668,"/size":136,"@id":"??0DName@@QEAA@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529500,"/size":340,"@id":"?type_case_integer@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NI_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244516,"/size":210,"@id":"IsInExceptionSpec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400224,"/size":32,"@id":"_o__wctime32_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405488,"/size":32,"@id":"_o_llroundl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369996,"/size":55,"@id":"??$wrapped_invoke@P6APEADPEAD_K@ZPEAD_KPEAD@__crt_state_management@@YAPEADP6APEADPEAD_K@Z01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372752,"/size":69,"@id":"??$wrapped_invoke@P6APEA_WKPEA_WH@ZKPEA_WHPEA_W@__crt_state_management@@YAPEA_WP6APEA_WKPEA_WH@ZK0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252268,"/size":136,"@id":"??0DName@@QEAA@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530144,"/size":340,"@id":"?type_case_integer@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NI_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244136,"/size":210,"@id":"IsInExceptionSpec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400448,"/size":32,"@id":"_o__wctime32_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405744,"/size":32,"@id":"_o_llroundl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12240,"/size":8,"@id":"_o_nanf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463164,"/size":324,"@id":"_setmode_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463292,"/size":324,"@id":"_setmode_nolock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11952,"/size":64,"@id":"_wcstoi64_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288144,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64,wchar_t * __ptr64,unsigned __int64,wchar_t const * __ptr64,__crt_locale_pointers * __ptr64,char * __ptr64),unsigned __int64,wchar_t * __ptr64,unsigned __int64,wchar_t const * __ptr64,__crt_locale_pointers * __ptr64,char * __ptr64,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73232,"/size":277,"@id":"create_environment<wchar_t>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278640,"/size":224,"@id":"memcmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116896,"/size":208,"@id":"strspn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286360,"/size":44,"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_d265a56fd53178511ad8d53ccbe8cacc>,<lambda_e7c03df1dbe441d4546fa0d4addf2a3b> & __ptr64,<lambda_2bb2bbfcf70780ed7695a5eb217f139a> >'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287984,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64,wchar_t * __ptr64,unsigned __int64,wchar_t const * __ptr64,__crt_locale_pointers * __ptr64,char * __ptr64),unsigned __int64,wchar_t * __ptr64,unsigned __int64,wchar_t const * __ptr64,__crt_locale_pointers * __ptr64,char * __ptr64,int>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61296,"/size":277,"@id":"create_environment<wchar_t>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278240,"/size":224,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116912,"/size":208,"@id":"strspn"}
