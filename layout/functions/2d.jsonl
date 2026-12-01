@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":604960,"/size":524,"@id":"?process@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119992,"/size":160,"@id":"__acrt_lowio_set_os_handle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189029,"/size":40,"@id":"__int_divsd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128288,"/size":64,"@id":"_fdtest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366368,"/size":32,"@id":"_o___p___argv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371696,"/size":32,"@id":"_o__get_thread_local_invalid_parameter_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387200,"/size":32,"@id":"_o__wgetenv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387888,"/size":48,"@id":"_o__wsopen_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726848,"/size":32,"@id":"_wgetcwd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292500,"/size":33,"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_fe5404e9642edbb7c8ae71e1dcfa4018>,<lambda_36eeb330e99a4f0bf8a7da86d0894cb9> &,<lambda_2fa474834de80dc12f7a3c6eddd7a366> >'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210784,"/size":36,"@id":"bx32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144152,"/size":40,"@id":"common_flush_all_should_try_to_flush_stream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604800,"/size":520,"@id":"?process@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120456,"/size":160,"@id":"__acrt_lowio_set_os_handle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189829,"/size":40,"@id":"__int_divsd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128848,"/size":64,"@id":"_fdtest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366160,"/size":32,"@id":"_o___p___argv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371488,"/size":32,"@id":"_o__get_thread_local_invalid_parameter_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386992,"/size":32,"@id":"_o__wgetenv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387680,"/size":48,"@id":"_o__wsopen_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726688,"/size":32,"@id":"_wgetcwd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296423,"/size":33,"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_fe5404e9642edbb7c8ae71e1dcfa4018>,<lambda_36eeb330e99a4f0bf8a7da86d0894cb9> &,<lambda_2fa474834de80dc12f7a3c6eddd7a366> >'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211584,"/size":36,"@id":"bx32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144952,"/size":40,"@id":"common_flush_all_should_try_to_flush_stream"}
