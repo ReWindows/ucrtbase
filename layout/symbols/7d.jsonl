@@ -1,21 +1,21 @@
-{"/rva":261264,"/size":56,"/vaddr":6442712208,"@id":"??$wrapped_invoke@P6AFPEANF@ZPEANFF@__crt_state_management@@YAFP6AFPEANF@Z0F@Z"}
-{"/rva":270520,"/size":74,"/vaddr":6442721464,"@id":"??$wrapped_invoke@P6AHPEA_KPEA_W_KPEB_W@ZPEA_KPEA_W_KPEB_WH@__crt_state_management@@YAHP6AHPEA_KPEA_W_KPEB_W@Z0123@Z"}
-{"/rva":274056,"/size":53,"/vaddr":6442725000,"@id":"??$wrapped_invoke@P6AHPEB_WPEAU_stat32@@@ZPEB_WPEAU1@H@__crt_state_management@@YAHP6AHPEB_WPEAU_stat32@@@Z01@Z"}
+{"/rva":261248,"/size":56,"/vaddr":6442712192,"@id":"??$wrapped_invoke@P6AFPEANF@ZPEANFF@__crt_state_management@@YAFP6AFPEANF@Z0F@Z"}
+{"/rva":270500,"/size":74,"/vaddr":6442721444,"@id":"??$wrapped_invoke@P6AHPEA_KPEA_W_KPEB_W@ZPEA_KPEA_W_KPEB_WH@__crt_state_management@@YAHP6AHPEA_KPEA_W_KPEB_W@Z0123@Z"}
+{"/rva":274052,"/size":53,"/vaddr":6442724996,"@id":"??$wrapped_invoke@P6AHPEB_WPEAU_stat32@@@ZPEB_WPEAU1@H@__crt_state_management@@YAHP6AHPEB_WPEAU_stat32@@@Z01@Z"}
 {"/rva":75032,"/size":0,"/vaddr":6442525976,"@id":"??$wrapped_invoke@P6AMM@ZMM@__crt_state_management@@YAMP6AMM@ZM@Z"}
-{"/rva":771608,"/size":0,"/vaddr":6443222552,"@id":"??_C@_0BC@HKPNECK@Exec?5format?5error?$AA@"}
-{"/rva":774840,"/size":0,"/vaddr":6443225784,"@id":"??_C@_15HEJOKEHO@?$AA?$DP?$AA?$CK?$AA?$AA@"}
-{"/rva":781808,"/size":0,"/vaddr":6443232752,"@id":"??_C@_1M@JLANABKE@?$AAa?$AAr?$AA?9?$AAS?$AAY?$AA?$AA@"}
-{"/rva":782640,"/size":0,"/vaddr":6443233584,"@id":"??_C@_1M@NNDGDNGA@?$AAd?$AAe?$AA?9?$AAa?$AAt?$AA?$AA@"}
-{"/rva":180512,"/size":32,"/vaddr":6442631456,"@id":"_NLG_Notify"}
+{"/rva":771592,"/size":0,"/vaddr":6443222536,"@id":"??_C@_0BC@HKPNECK@Exec?5format?5error?$AA@"}
+{"/rva":774824,"/size":0,"/vaddr":6443225768,"@id":"??_C@_15HEJOKEHO@?$AA?$DP?$AA?$CK?$AA?$AA@"}
+{"/rva":781792,"/size":0,"/vaddr":6443232736,"@id":"??_C@_1M@JLANABKE@?$AAa?$AAr?$AA?9?$AAS?$AAY?$AA?$AA@"}
+{"/rva":782624,"/size":0,"/vaddr":6443233568,"@id":"??_C@_1M@NNDGDNGA@?$AAd?$AAe?$AA?9?$AAa?$AAt?$AA?$AA@"}
+{"/rva":180448,"/size":32,"/vaddr":6442631392,"@id":"_NLG_Notify"}
 {"/rva":23328,"/size":272,"/vaddr":6442474272,"@id":"__acrt_locale_free_monetary"}
-{"/rva":46720,"/size":1264,"/vaddr":6442497664,"@id":"__acrt_locale_initialize_monetary"}
+{"/rva":46704,"/size":1264,"/vaddr":6442497648,"@id":"__acrt_locale_initialize_monetary"}
 {"/rva":752768,"/size":0,"/vaddr":6443203712,"@id":"__real@3e9058e0"}
 {"/rva":109984,"/size":352,"/vaddr":6442560928,"@id":"__remainder_piby2d2f_forAsm"}
-{"/rva":388572,"/size":404,"/vaddr":6442839516,"@id":"_chsize_nolock"}
-{"/rva":669792,"/size":32,"/vaddr":6443120736,"@id":"_ismbbkpunct_l"}
-{"/rva":304768,"/size":32,"/vaddr":6442755712,"@id":"_o__iswctype_l"}
-{"/rva":322480,"/size":32,"/vaddr":6442773424,"@id":"_o_gets_s"}
-{"/rva":323888,"/size":32,"/vaddr":6442774832,"@id":"_o_log2"}
-{"/procedure_size":20,"/rva":267410,"/size":20,"/vaddr":6442718354,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned long * __ptr64),unsigned long * __ptr64,int>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":286356,"/size":20,"/vaddr":6442737300,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(int,wchar_t * __ptr64,int),int,wchar_t * __ptr64,int,wchar_t * __ptr64>'::`1'::fin$0"}
+{"/rva":388828,"/size":404,"/vaddr":6442839772,"@id":"_chsize_nolock"}
+{"/rva":669856,"/size":32,"/vaddr":6443120800,"@id":"_ismbbkpunct_l"}
+{"/rva":304672,"/size":32,"/vaddr":6442755616,"@id":"_o__iswctype_l"}
+{"/rva":322400,"/size":32,"/vaddr":6442773344,"@id":"_o_gets_s"}
+{"/rva":323808,"/size":32,"/vaddr":6442774752,"@id":"_o_log2"}
+{"/procedure_size":20,"/rva":267390,"/size":20,"/vaddr":6442718334,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned long * __ptr64),unsigned long * __ptr64,int>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":286544,"/size":20,"/vaddr":6442737488,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(int,wchar_t * __ptr64,int),int,wchar_t * __ptr64,int,wchar_t * __ptr64>'::`1'::fin$0"}
 {"/rva":697200,"/size":0,"/vaddr":6443148144,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}
