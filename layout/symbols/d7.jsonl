@@ -5,7 +5,7 @@
 {"/rva":761216,"/size":0,"/vaddr":6443212160,"@id":"??_C@_0BO@OBMKPJIG@?$GAdefault?5constructor?5closure?8?$AA@"}
 {"/rva":773560,"/size":0,"/vaddr":6443224504,"@id":"??_R2DNameStatusNode@@8"}
 {"/rva":773408,"/size":0,"/vaddr":6443224352,"@id":"??_R3pDNameNode@@8"}
-{"/rva":638000,"/size":192,"/vaddr":6443088944,"@id":"?write_character@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NQEAD_KAEAPEADAEA_K_W@Z"}
+{"/rva":470704,"/size":192,"/vaddr":6442921648,"@id":"?write_character@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NQEAD_KAEAPEADAEA_K_W@Z"}
 {"/rva":917944,"/size":0,"/vaddr":6443368888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":378240,"/size":96,"/vaddr":6442829184,"@id":"__acrt_GetSystemTimePreciseAsFileTime"}
 {"/rva":380080,"/size":216,"/vaddr":6442831024,"@id":"__acrt_is_interactive"}
@@ -15,11 +15,11 @@
 {"/rva":815780,"/size":0,"/vaddr":6443266724,"@id":"__real@df000000"}
 {"/rva":359008,"/size":48,"/vaddr":6442809952,"@id":"_findclose"}
 {"/rva":672256,"/size":16,"/vaddr":6443123200,"@id":"_ismbcl1"}
-{"/rva":589952,"/size":464,"/vaddr":6443040896,"@id":"_ldlog"}
+{"/rva":590384,"/size":464,"/vaddr":6443041328,"@id":"_ldlog"}
 {"/rva":298688,"/size":16,"/vaddr":6442749632,"@id":"_o__dtest"}
 {"/rva":303760,"/size":32,"/vaddr":6442754704,"@id":"_o__ismbcalnum"}
 {"/rva":311104,"/size":32,"/vaddr":6442762048,"@id":"_o__mbsupr_s"}
-{"/procedure_size":29,"/rva":532378,"/size":29,"/vaddr":6442983322,"@id":"_tzset$fin$0"}
+{"/procedure_size":29,"/rva":532810,"/size":29,"/vaddr":6442983754,"@id":"_tzset$fin$0"}
 {"/rva":352384,"/size":32,"/vaddr":6442803328,"@id":"_ultow_s"}
 {"/rva":665504,"/size":32,"/vaddr":6443116448,"@id":"_wexecv"}
 {"/procedure_size":20,"/rva":291758,"/size":20,"/vaddr":6442742702,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(void (__cdecl*)(void * __ptr64),unsigned int,void * __ptr64),void (__cdecl*)(void * __ptr64),unsigned int,void * __ptr64,unsigned __int64>'::`1'::fin$0"}

@@ -4,7 +4,7 @@
 {"/rva":761248,"/size":0,"/vaddr":6443212192,"@id":"??_C@_0BN@IMDCHIKM@?$GAscalar?5deleting?5destructor?8?$AA@"}
 {"/rva":783360,"/size":0,"/vaddr":6443234304,"@id":"??_C@_1M@KDHIHAEC@?$AAf?$AAr?$AA?9?$AAc?$AAh?$AA?$AA@"}
 {"/rva":189676,"/size":580,"/vaddr":6442640620,"@id":"?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
-{"/rva":620676,"/size":0,"/vaddr":6443071620,"@id":"?type_case_c_tchar@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_W@Z"}
+{"/rva":621424,"/size":0,"/vaddr":6443072368,"@id":"?type_case_c_tchar@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_W@Z"}
 {"/rva":697120,"/size":0,"/vaddr":6443148064,"@id":"__imp_FreeEnvironmentStringsW"}
 {"/rva":697168,"/size":0,"/vaddr":6443148112,"@id":"__imp_GetStdHandle"}
 {"/rva":814632,"/size":0,"/vaddr":6443265576,"@id":"__real@3f503fa081572e11"}
@@ -25,8 +25,8 @@
 {"/procedure_size":20,"/rva":287054,"/size":20,"/vaddr":6442737998,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(wchar_t * __ptr64,int,_iobuf * __ptr64),wchar_t * __ptr64,int,_iobuf * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":172,"/rva":355152,"/size":172,"/vaddr":6442806096,"@id":"common_find_first_narrow<_wfinddata64_t,__finddata64_t>"}
 {"/procedure_size":249,"/rva":366408,"/size":249,"/vaddr":6442817352,"@id":"common_fstat<_stat64>"}
-{"/rva":566576,"/size":560,"/vaddr":6443017520,"@id":"erfc"}
+{"/rva":567008,"/size":560,"/vaddr":6443017952,"@id":"erfc"}
 {"/rva":63552,"/size":48,"/vaddr":6442514496,"@id":"free"}
-{"/rva":588960,"/size":112,"/vaddr":6443039904,"@id":"llroundl"}
+{"/rva":589392,"/size":112,"/vaddr":6443040336,"@id":"llroundl"}
 {"/rva":435184,"/size":16,"/vaddr":6442886128,"@id":"putwchar"}
 {"/procedure_size":68,"/rva":375708,"/size":68,"/vaddr":6442826652,"@id":"try_walk"}

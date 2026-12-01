@@ -8,10 +8,10 @@
 {"/rva":784416,"/size":0,"/vaddr":6443235360,"@id":"??_C@_1M@NGFJLMAC@?$AAs?$AAv?$AA?9?$AAf?$AAi?$AA?$AA@"}
 {"/rva":784048,"/size":0,"/vaddr":6443234992,"@id":"??_C@_1O@BHHPIGDN@?$AAq?$AAu?$AAz?$AA?9?$AAe?$AAc?$AA?$AA@"}
 {"/rva":214268,"/size":16,"/vaddr":6442665212,"@id":"?__StateFromControlPc@@YAHPEBU_s_FuncInfo@@PEAU_xDISPATCHER_CONTEXT@@@Z"}
-{"/rva":768024,"/size":0,"/vaddr":6443218968,"@id":"?lowercase@?1???$parse_floating_point_possible_nan_is_ind@DV?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_NAEADAEAV?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@1@@Z@4QBDB"}
+{"/rva":768032,"/size":0,"/vaddr":6443218976,"@id":"?lowercase@?1???$parse_floating_point_possible_nan_is_ind@DV?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_NAEADAEAV?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@1@@Z@4QBDB"}
 {"/procedure_size":214,"/rva":382064,"/size":214,"/vaddr":6442833008,"@id":"CountryEnumProc"}
 {"/procedure_size":230,"/rva":180632,"/size":230,"/vaddr":6442631576,"@id":"FindSITargetTypeInstance"}
-{"/rva":559200,"/size":80,"/vaddr":6443010144,"@id":"_LCmulcc"}
+{"/rva":559632,"/size":80,"/vaddr":6443010576,"@id":"_LCmulcc"}
 {"/rva":60644,"/size":76,"/vaddr":6442511588,"@id":"__acrt_stdio_flush_nolock"}
 {"/rva":814896,"/size":0,"/vaddr":6443265840,"@id":"__real@3fc00000"}
 {"/rva":815492,"/size":0,"/vaddr":6443266436,"@id":"__real@46c90000"}
@@ -19,7 +19,7 @@
 {"/rva":295552,"/size":32,"/vaddr":6442746496,"@id":"_o___p__mbctype"}
 {"/rva":296864,"/size":32,"/vaddr":6442747808,"@id":"_o__access"}
 {"/rva":307744,"/size":32,"/vaddr":6442758688,"@id":"_o__mbsicoll"}
-{"/rva":325936,"/size":32,"/vaddr":6442776880,"@id":"_o_rintl"}
+{"/rva":325968,"/size":32,"/vaddr":6442776912,"@id":"_o_rintl"}
 {"/rva":667424,"/size":12,"/vaddr":6443118368,"@id":"_wspawnvpe"}
 {"/procedure_size":55,"/rva":365852,"/size":55,"/vaddr":6442816796,"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_ea456262a28e719ec1e8c3a7cb6c6f4b>,<lambda_1e97dae7105e175c293dc81b380c71db> & __ptr64,<lambda_d20325d394560dd55ff0bcd7de6956fe> >'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":279748,"/size":20,"/vaddr":6442730692,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(int,double),int,double,double>'::`1'::fin$0"}
