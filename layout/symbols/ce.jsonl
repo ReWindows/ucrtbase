@@ -1,18 +1,18 @@
 {"/rva":762048,"/size":0,"/vaddr":6443212992,"@id":"??_7pcharNode@@6B@"}
-{"/rva":770112,"/size":0,"/vaddr":6443221056,"@id":"??_C@_1DI@GCIAAENM@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAf?$AAi?$AAl?$AAe?$AA?9?$AAl?$AA2?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
-{"/rva":782816,"/size":0,"/vaddr":6443233760,"@id":"??_C@_1M@BNFIGBKG@?$AAe?$AAn?$AA?9?$AAg?$AAb?$AA?$AA@"}
+{"/rva":770096,"/size":0,"/vaddr":6443221040,"@id":"??_C@_1DI@GCIAAENM@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAf?$AAi?$AAl?$AAe?$AA?9?$AAl?$AA2?$AA?9?$AA1?$AA?9?$AA1?$AA?$AA@"}
+{"/rva":782800,"/size":0,"/vaddr":6443233744,"@id":"??_C@_1M@BNFIGBKG@?$AAe?$AAn?$AA?9?$AAg?$AAb?$AA?$AA@"}
 {"/rva":696576,"/size":0,"/vaddr":6443147520,"@id":"__imp_GetFileAttributesExW"}
 {"/rva":697440,"/size":0,"/vaddr":6443148384,"@id":"__imp_GetStringTypeW"}
-{"/rva":814096,"/size":0,"/vaddr":6443265040,"@id":"__real@2ec23000"}
-{"/rva":815016,"/size":0,"/vaddr":6443265960,"@id":"__real@3fdacfe390c97d69"}
-{"/rva":670016,"/size":32,"/vaddr":6443120960,"@id":"_ismbbtrail_l"}
-{"/rva":686752,"/size":16,"/vaddr":6443137696,"@id":"_mbsspn"}
-{"/rva":302144,"/size":32,"/vaddr":6442753088,"@id":"_o__gmtime32"}
-{"/rva":311856,"/size":32,"/vaddr":6442762800,"@id":"_o__recalloc"}
-{"/rva":323696,"/size":32,"/vaddr":6442774640,"@id":"_o_log"}
-{"/procedure_size":20,"/rva":290458,"/size":20,"/vaddr":6442741402,"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(char const * __ptr64),char const * __ptr64,char * __ptr64>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":268265,"/size":20,"/vaddr":6442719209,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_CRT_DOUBLE * __ptr64,char * __ptr64),_CRT_DOUBLE * __ptr64,char * __ptr64,int>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":272934,"/size":20,"/vaddr":6442723878,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,char const * __ptr64,unsigned __int64),char const * __ptr64,char const * __ptr64,unsigned __int64,int>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":291036,"/size":20,"/vaddr":6442741980,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,unsigned __int64>'::`1'::fin$0"}
-{"/rva":354304,"/size":16,"/vaddr":6442805248,"@id":"iswupper"}
+{"/rva":814084,"/size":0,"/vaddr":6443265028,"@id":"__real@2ec23000"}
+{"/rva":815000,"/size":0,"/vaddr":6443265944,"@id":"__real@3fdacfe390c97d69"}
+{"/rva":670080,"/size":32,"/vaddr":6443121024,"@id":"_ismbbtrail_l"}
+{"/rva":686816,"/size":16,"/vaddr":6443137760,"@id":"_mbsspn"}
+{"/rva":302048,"/size":32,"/vaddr":6442752992,"@id":"_o__gmtime32"}
+{"/rva":311808,"/size":32,"/vaddr":6442762752,"@id":"_o__recalloc"}
+{"/rva":323616,"/size":32,"/vaddr":6442774560,"@id":"_o_log"}
+{"/procedure_size":20,"/rva":285318,"/size":20,"/vaddr":6442736262,"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(char const * __ptr64),char const * __ptr64,char * __ptr64>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":268245,"/size":20,"/vaddr":6442719189,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_CRT_DOUBLE * __ptr64,char * __ptr64),_CRT_DOUBLE * __ptr64,char * __ptr64,int>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":270982,"/size":20,"/vaddr":6442721926,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,char const * __ptr64,unsigned __int64),char const * __ptr64,char const * __ptr64,unsigned __int64,int>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":293772,"/size":20,"/vaddr":6442744716,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,unsigned __int64>'::`1'::fin$0"}
+{"/rva":354352,"/size":16,"/vaddr":6442805296,"@id":"iswupper"}
 {"/procedure_size":49,"/rva":15456,"/size":49,"/vaddr":6442466400,"@id":"uninitialize_c"}
