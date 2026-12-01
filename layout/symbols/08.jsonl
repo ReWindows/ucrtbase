@@ -6,16 +6,16 @@
 {"/rva":752136,"/size":0,"/vaddr":6443203080,"@id":"__real@3e45798ee2308c3a"}
 {"/rva":823200,"/size":0,"/vaddr":6443274144,"@id":"__real@4004000000000000"}
 {"/rva":820168,"/size":0,"/vaddr":6443271112,"@id":"_d_max"}
-{"/rva":681856,"/size":160,"/vaddr":6443132800,"@id":"_mbsdec_l"}
-{"/rva":682560,"/size":208,"/vaddr":6443133504,"@id":"_mbsicoll_l"}
-{"/rva":322656,"/size":32,"/vaddr":6442773600,"@id":"_o__ctime64_s"}
-{"/rva":323760,"/size":32,"/vaddr":6442774704,"@id":"_o__fdlog"}
-{"/rva":326512,"/size":32,"/vaddr":6442777456,"@id":"_o__getws_s"}
-{"/rva":333952,"/size":32,"/vaddr":6442784896,"@id":"_o__mbsnicoll"}
-{"/rva":343120,"/size":48,"/vaddr":6442794064,"@id":"_o__wspawnve"}
-{"/procedure_size":20,"/rva":299685,"/size":20,"/vaddr":6442750629,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,_stat64 * __ptr64),wchar_t const * __ptr64,_stat64 * __ptr64,int>'::`1'::fin$0"}
-{"/procedure_size":29,"/rva":655453,"/size":29,"/vaddr":6443106397,"@id":"`common_dupenv_s<char>'::`1'::fin$0"}
-{"/procedure_size":1852,"/rva":435584,"/size":1852,"/vaddr":6442886528,"@id":"common_assert_to_message_box_build_string<char>"}
-{"/procedure_size":85,"/rva":655488,"/size":85,"/vaddr":6443106432,"@id":"common_dupenv_s<wchar_t>"}
-{"/procedure_size":105,"/rva":699032,"/size":105,"/vaddr":6443149976,"@id":"common_getdcwd_user_buffer<char>"}
-{"/rva":601504,"/size":0,"/vaddr":6443052448,"@id":"scalblnl"}
+{"/rva":682112,"/size":160,"/vaddr":6443133056,"@id":"_mbsdec_l"}
+{"/rva":682816,"/size":208,"/vaddr":6443133760,"@id":"_mbsicoll_l"}
+{"/rva":322800,"/size":32,"/vaddr":6442773744,"@id":"_o__ctime64_s"}
+{"/rva":323936,"/size":32,"/vaddr":6442774880,"@id":"_o__fdlog"}
+{"/rva":326688,"/size":32,"/vaddr":6442777632,"@id":"_o__getws_s"}
+{"/rva":334096,"/size":32,"/vaddr":6442785040,"@id":"_o__mbsnicoll"}
+{"/rva":343200,"/size":48,"/vaddr":6442794144,"@id":"_o__wspawnve"}
+{"/procedure_size":20,"/rva":299701,"/size":20,"/vaddr":6442750645,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,_stat64 * __ptr64),wchar_t const * __ptr64,_stat64 * __ptr64,int>'::`1'::fin$0"}
+{"/procedure_size":29,"/rva":655709,"/size":29,"/vaddr":6443106653,"@id":"`common_dupenv_s<char>'::`1'::fin$0"}
+{"/procedure_size":1852,"/rva":435968,"/size":1852,"/vaddr":6442886912,"@id":"common_assert_to_message_box_build_string<char>"}
+{"/procedure_size":85,"/rva":655744,"/size":85,"/vaddr":6443106688,"@id":"common_dupenv_s<wchar_t>"}
+{"/procedure_size":105,"/rva":699288,"/size":105,"/vaddr":6443150232,"@id":"common_getdcwd_user_buffer<char>"}
+{"/rva":603808,"/size":0,"/vaddr":6443054752,"@id":"scalblnl"}
