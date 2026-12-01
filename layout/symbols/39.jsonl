@@ -1,12 +1,12 @@
 {"/rva":441872,"/size":71,"/vaddr":6442892816,"@id":"??$?RV<lambda_c01e8233c1997d6cc4b8f1fd672e07e5>@@AEAV<lambda_3a6204444a8bad05601fdaf7664f6f17>@@V<lambda_b6ae1896c9cebd71befa8310523e5efb>@@@?$__crt_seh_guarded_call@H@@QEAAH$$QEAV<lambda_c01e8233c1997d6cc4b8f1fd672e07e5>@@AEAV<lambda_3a6204444a8bad05601fdaf7664f6f17>@@$$QEAV<lambda_b6ae1896c9cebd71befa8310523e5efb>@@@Z"}
 {"/rva":289636,"/size":35,"/vaddr":6442740580,"@id":"??$wrapped_invoke@P6AXPEB_W@ZPEB_WX@__crt_state_management@@YAXP6AXPEB_W@Z0@Z"}
 {"/rva":767360,"/size":0,"/vaddr":6443218304,"@id":"??_C@_0BE@KINNKFDA@LocateXStateFeature?$AA@"}
-{"/rva":783072,"/size":0,"/vaddr":6443234016,"@id":"??_C@_1M@GKGFPKAP@?$AAe?$AAs?$AA?9?$AAe?$AAs?$AA?$AA@"}
+{"/rva":783056,"/size":0,"/vaddr":6443234000,"@id":"??_C@_1M@GKGFPKAP@?$AAe?$AAs?$AA?9?$AAe?$AAs?$AA?$AA@"}
 {"/rva":180160,"/size":0,"/vaddr":6442631104,"@id":"??_Eexception@std@@UEAAPEAXI@Z"}
 {"/rva":214132,"/size":48,"/vaddr":6442665076,"@id":"?__GetUnwindTryBlock@@YAHPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@@Z"}
 {"/rva":650064,"/size":136,"/vaddr":6443101008,"@id":"__dcrt_get_wide_environment_from_os"}
 {"/rva":696680,"/size":0,"/vaddr":6443147624,"@id":"__imp_LockFileEx"}
-{"/rva":815168,"/size":0,"/vaddr":6443266112,"@id":"__real@3ff20dd750429b6d"}
+{"/rva":815152,"/size":0,"/vaddr":6443266096,"@id":"__real@3ff20dd750429b6d"}
 {"/rva":638464,"/size":48,"/vaddr":6443089408,"@id":"_getch"}
 {"/rva":66664,"/size":72,"/vaddr":6442517608,"@id":"_ischartype_l"}
 {"/rva":37776,"/size":304,"/vaddr":6442488720,"@id":"_ismbblead"}
@@ -16,8 +16,8 @@
 {"/rva":312240,"/size":32,"/vaddr":6442763184,"@id":"_o__scalb"}
 {"/rva":312496,"/size":32,"/vaddr":6442763440,"@id":"_o__set_errno"}
 {"/rva":313376,"/size":32,"/vaddr":6442764320,"@id":"_o__stat64i32"}
-{"/rva":317376,"/size":16,"/vaddr":6442768320,"@id":"_o__wctime64"}
-{"/rva":320144,"/size":16,"/vaddr":6442771088,"@id":"_o_asctime"}
+{"/rva":317344,"/size":16,"/vaddr":6442768288,"@id":"_o__wctime64"}
+{"/rva":320112,"/size":16,"/vaddr":6442771056,"@id":"_o_asctime"}
 {"/rva":87904,"/size":48,"/vaddr":6442538848,"@id":"_wcsnset"}
 {"/rva":374096,"/size":48,"/vaddr":6442825040,"@id":"_wmkdir"}
 {"/procedure_size":20,"/rva":288887,"/size":20,"/vaddr":6442739831,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(__timeb32 * __ptr64),__timeb32 * __ptr64,void>'::`1'::fin$0"}

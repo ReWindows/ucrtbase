@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":297184,"/size":48,"@id":"_o__aligned_recalloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301312,"/size":32,"@id":"_o__get_errno"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306688,"/size":32,"@id":"_o__mbcjmstojis_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315504,"/size":32,"@id":"_o__ungetc_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325040,"/size":32,"@id":"_o_nearbyint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315472,"/size":32,"@id":"_o__ungetc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325008,"/size":32,"@id":"_o_nearbyint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327760,"/size":48,"@id":"_o_wcsrtombs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519440,"/size":16,"@id":"_wasctime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519040,"/size":16,"@id":"_wasctime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282991,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(char * __ptr64,char const * __ptr64,char * __ptr64 * __ptr64),char * __ptr64,char const * __ptr64,char * __ptr64 * __ptr64,char * __ptr64>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13424,"/size":51,"@id":"find_end_of_double_null_terminated_sequence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94688,"/size":1344,"@id":"log"}

@@ -1,16 +1,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":474304,"/size":148,"@id":"??$extract_argument_from_va_list@C_J@?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623128,"/size":152,"@id":"?write_string@?$console_output_adapter@_W@__crt_stdio_output@@QEBAXQEB_WHQEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623132,"/size":148,"@id":"?write_string@?$console_output_adapter@_W@__crt_stdio_output@@QEBAXQEB_WHQEAH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387771,"/size":29,"@id":"_free_locale$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669024,"/size":48,"@id":"_ismbbblank_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678992,"/size":448,"@id":"_mbsnbicmp_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296288,"/size":80,"@id":"_o___stdio_common_vsnprintf_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298480,"/size":16,"@id":"_o__difftime32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298784,"/size":32,"@id":"_o__dup2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324368,"/size":32,"@id":"_o_lround"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324336,"/size":32,"@id":"_o_lround"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654384,"/size":16,"@id":"_searchenv_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84784,"/size":240,"@id":"_wcsicoll_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285483,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<_iobuf * __ptr64 (__cdecl*)(wchar_t const * __ptr64,wchar_t const * __ptr64,int),wchar_t const * __ptr64,wchar_t const * __ptr64,int,_iobuf * __ptr64>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264131,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__int64),int,__int64,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553216,"/size":112,"@id":"catan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552816,"/size":112,"@id":"catan"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93888,"/size":704,"@id":"expf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401344,"/size":556,"@id":"translate_text_mode_nolock<wchar_t>"}
