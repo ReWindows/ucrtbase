@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":330156,"/size":69,"@id":"??$wrapped_invoke@P6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@ZPEAU1@PEADPEAU2@H@__crt_state_management@@YAHP6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@Z012@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266084,"/size":104,"@id":"__vcrt_InitializeCriticalSectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266248,"/size":68,"@id":"__vcrt_uninitialize_winapi_thunks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123200,"/size":312,"@id":"_d_int"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33216,"/size":228,"@id":"_initterm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7600,"/size":16,"@id":"_iswdigit_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362368,"/size":32,"@id":"_o__ismbcgraph"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374096,"/size":32,"@id":"_o__wcscoll_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8144,"/size":48,"@id":"_set_errno_from_matherr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134304,"/size":384,"@id":"_strxfrm_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73060,"/size":529,"@id":"_wcstombs_l_helper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352387,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t * __ptr64,char const * __ptr64,unsigned __int64),wchar_t * __ptr64,char const * __ptr64,unsigned __int64,unsigned __int64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344303,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64),unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64,unsigned char * __ptr64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466612,"/size":305,"@id":"common_freopen<char>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427080,"/size":132,"@id":"get_cached_win_policy<`__acrt_get_windowing_model_policy'::`2'::windowing_model_policy_properties>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327872,"/size":69,"@id":"??$wrapped_invoke@P6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@ZPEAU1@PEADPEAU2@H@__crt_state_management@@YAHP6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@Z012@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276228,"/size":104,"@id":"__vcrt_InitializeCriticalSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276392,"/size":68,"@id":"__vcrt_uninitialize_winapi_thunks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133600,"/size":312,"@id":"_d_int"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79984,"/size":240,"@id":"_initterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9808,"/size":16,"@id":"_iswdigit_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360240,"/size":32,"@id":"_o__ismbcgraph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371936,"/size":32,"@id":"_o__wcscoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10352,"/size":48,"@id":"_set_errno_from_matherr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144560,"/size":384,"@id":"_strxfrm_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36624,"/size":529,"@id":"_wcstombs_l_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350251,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t * __ptr64,char const * __ptr64,unsigned __int64),wchar_t * __ptr64,char const * __ptr64,unsigned __int64,unsigned __int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342067,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64),unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64,unsigned char * __ptr64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464484,"/size":305,"@id":"common_freopen<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425016,"/size":132,"@id":"get_cached_win_policy<`__acrt_get_windowing_model_policy'::`2'::windowing_model_policy_properties>"}
