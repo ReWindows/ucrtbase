@@ -1,4 +1,5 @@
 {"@id":"??$process_string_specifier_tchar@D@?$input_processor@_WV?$console_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NW4conversion_mode@1@D@Z","symbol_ids":["??$process_string_specifier_tchar@D@?$input_processor@_WV?$console_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NW4conversion_mode@1@D@Z"]}
+{"@id":"??$type_case_integer_parse_into_buffer@_K$0BA@@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_K_N@Z","symbol_ids":["??$type_case_integer_parse_into_buffer@_K$0BA@@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_K_N@Z"]}
 {"@id":"?CxxCallCatchBlock@__FrameHandler3@@SAPEAXPEAU_EXCEPTION_RECORD@@@Z","symbol_ids":["?CxxCallCatchBlock@__FrameHandler3@@SAPEAXPEAU_EXCEPTION_RECORD@@@Z"]}
 {"@id":"?process_string_specifier@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NW4conversion_mode@2@@Z","symbol_ids":["?process_string_specifier@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NW4conversion_mode@2@@Z"]}
 {"@id":"?state_case_size@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ","symbol_ids":["?state_case_size@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"]}
@@ -8,6 +9,8 @@
 {"@id":"_fgetwchar","symbol_ids":["_fgetwchar","getwchar"]}
 {"@id":"_o__strftime_l","symbol_ids":["_o__strftime_l"]}
 {"@id":"_o__wsearchenv","symbol_ids":["_o__wsearchenv"]}
+{"@id":"_rotl","symbol_ids":["_rotl"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int *),int *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int *),int *,int>'::`1'::fin$0"]}
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int *,wchar_t const *,int,int,int),int *,wchar_t const *,int,int,int,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int *,wchar_t const *,int,int,int),int *,wchar_t const *,int,int,int,int>'::`1'::fin$0"]}
 {"@id":"acosf","symbol_ids":["acosf"]}
 {"@id":"modff","symbol_ids":["modff"]}

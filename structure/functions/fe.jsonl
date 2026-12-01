@@ -1,3 +1,4 @@
+{"@id":"<lambda_84e9765dc95e3bd10daf0706c0bd69e1>::operator()","symbol_ids":["<lambda_84e9765dc95e3bd10daf0706c0bd69e1>::operator()"]}
 {"@id":"??$wrapped_invoke@P6AH_JPEAU_wfinddata64i32_t@@@Z_JPEAU1@H@__crt_state_management@@YAHP6AH_JPEAU_wfinddata64i32_t@@@Z01@Z","symbol_ids":["??$wrapped_invoke@P6AH_JPEAU_wfinddata64i32_t@@@Z_JPEAU1@H@__crt_state_management@@YAHP6AH_JPEAU_wfinddata64i32_t@@@Z01@Z"]}
 {"@id":"??$wrapped_invoke@P6AKPEBDPEAPEADHPEAU__crt_locale_pointers@@@ZPEBDPEAPEADHPEAU1@K@__crt_state_management@@YAKP6AKPEBDPEAPEADHPEAU__crt_locale_pointers@@@Z01H2@Z","symbol_ids":["??$wrapped_invoke@P6AKPEBDPEAPEADHPEAU__crt_locale_pointers@@@ZPEBDPEAPEADHPEAU1@K@__crt_state_management@@YAKP6AKPEBDPEAPEADHPEAU__crt_locale_pointers@@@Z01H2@Z"]}
 {"@id":"??$wrapped_invoke@P6APEA_WJPEA_WH@ZJPEA_WHPEA_W@__crt_state_management@@YAPEA_WP6APEA_WJPEA_WH@ZJ0H@Z","symbol_ids":["??$wrapped_invoke@P6APEA_WJPEA_WH@ZJPEA_WHPEA_W@__crt_state_management@@YAPEA_WP6APEA_WJPEA_WH@ZJ0H@Z"]}
@@ -13,5 +14,8 @@
 {"@id":"_o__ungetch_nolock","symbol_ids":["_o__ungetch_nolock"]}
 {"@id":"_o_nextafterf","symbol_ids":["_o_nextafterf"]}
 {"@id":"_ungetc_nolock","symbol_ids":["_ungetc_nolock"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const *,__crt_locale_pointers *),char const *,__crt_locale_pointers *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const *,__crt_locale_pointers *),char const *,__crt_locale_pointers *,int>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<long (__cdecl*)(char const *,__crt_locale_pointers *),char const *,__crt_locale_pointers *,long>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const *,__crt_locale_pointers *),char const *,__crt_locale_pointers *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const *,__crt_locale_pointers *),char const *,__crt_locale_pointers *,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<tm * (__cdecl*)(__int64 const *),__int64 const *,tm *>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<tm * (__cdecl*)(__int64 const *),__int64 const *,tm *>'::`1'::fin$0"]}
 {"@id":"`anonymous namespace'::argument_list<char>::expand_if_necessary","symbol_ids":["`anonymous namespace'::argument_list<char>::expand_if_necessary","`anonymous namespace'::argument_list<wchar_t>::expand_if_necessary"]}
+{"@id":"iswalnum","symbol_ids":["iswalnum"]}
+{"@id":"iswgraph","symbol_ids":["iswgraph"]}

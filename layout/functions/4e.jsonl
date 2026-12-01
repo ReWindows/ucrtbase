@@ -1,17 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369360,"/size":69,"@id":"??$wrapped_invoke@P6AHPEAU_LDOUBLE@@PEADPEAU__crt_locale_pointers@@@ZPEAU1@PEADPEAU2@H@__crt_state_management@@YAHP6AHPEAU_LDOUBLE@@PEADPEAU__crt_locale_pointers@@@Z012@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385488,"/size":40,"@id":"??$wrapped_invoke@P6AXPEAU__crt_locale_pointers@@@ZPEAU1@X@__crt_state_management@@YAXP6AXPEAU__crt_locale_pointers@@@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455296,"/size":211,"@id":"CountryEnumProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267972,"/size":313,"@id":"FindSITargetTypeInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96432,"/size":128,"@id":"__acrt_stdio_flush_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714912,"/size":32,"@id":"_ismbbalnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390832,"/size":32,"@id":"_o___p__mbctype"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391600,"/size":32,"@id":"_o__access"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401552,"/size":32,"@id":"_o__mbsicoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417408,"/size":32,"@id":"_o_rintl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713504,"/size":12,"@id":"_wspawnvpe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377534,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(int,double),int,double,double>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383998,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * (__cdecl*)(wchar_t *,int,_iobuf *),wchar_t *,int,_iobuf *,wchar_t *>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208400,"/size":144,"@id":"ceilf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674740,"/size":244,"@id":"common_lseek<long>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142312,"/size":88,"@id":"free_crt_array_internal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429232,"/size":12,"@id":"mbrtoc32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408932,"/size":69,"@id":"??$wrapped_invoke@P6AHPEAU_LDOUBLE@@PEADPEAU__crt_locale_pointers@@@ZPEAU1@PEADPEAU2@H@__crt_state_management@@YAHP6AHPEAU_LDOUBLE@@PEADPEAU__crt_locale_pointers@@@Z012@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428416,"/size":40,"@id":"??$wrapped_invoke@P6AXPEAU__crt_locale_pointers@@@ZPEAU1@X@__crt_state_management@@YAXP6AXPEAU__crt_locale_pointers@@@Z0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502208,"/size":211,"@id":"CountryEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286548,"/size":312,"@id":"FindSITargetTypeInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625024,"/size":80,"@id":"_LCmulcc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94056,"/size":152,"@id":"__acrt_stdio_flush_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773632,"/size":32,"@id":"_ismbbalnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436496,"/size":32,"@id":"_o___p__mbctype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437328,"/size":32,"@id":"_o__access"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447312,"/size":32,"@id":"_o__mbsicoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772208,"/size":12,"@id":"_wspawnvpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591031,"/size":33,"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_fc2382660a312a46173d7300a9caaf44>,<lambda_34ad6a46747705821290be2b1cd1dbdc> &,<lambda_4d0eb55cd786f6eb279e305ec112a8f3> >'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419228,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(int,double),int,double,double>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335488,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * (__cdecl*)(wchar_t *,int,_iobuf *),wchar_t *,int,_iobuf *,wchar_t *>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226256,"/size":144,"@id":"ceilf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733380,"/size":293,"@id":"common_lseek<long>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160284,"/size":50,"@id":"free_crt_array_internal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475712,"/size":76,"@id":"mbrtoc32"}

@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 39 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 46 member(s).
 class UnDecorator {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UScore@UnDecorator@@SA?AUStringLiteral@@W4Tokens@@@Z
+    static StringLiteral UScore(int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getUndecoratedName@UnDecorator@@QEAAPEADPEADH@Z
     char * getUndecoratedName(char *, int);
@@ -18,6 +21,9 @@ private:
     // Symbol: ?getArgumentTypes@UnDecorator@@CA?AVDName@@XZ
     static DName getArgumentTypes();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?getArrayObject@UnDecorator@@CA?AVDName@@XZ
+    static DName getArrayObject();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z
     static DName getArrayType(DName const &);
     // Category: Method | Source: PDB Internal
@@ -30,8 +36,8 @@ private:
     // Symbol: ?getCallingConvention@UnDecorator@@CA?AVDName@@XZ
     static DName getCallingConvention();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?getDataIndirectType@UnDecorator@@CA?AVDName@@AEBV2@PEBD0H@Z
-    static DName getDataIndirectType(DName const &, char const *, DName const &, int);
+    // Symbol: ?getDataIndirectType@UnDecorator@@CA?AVDName@@AEBV2@W4IndirectionKind@@0H@Z
+    static DName getDataIndirectType(DName const &, int, DName const &, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getDataType@UnDecorator@@CA?AVDName@@PEAV2@@Z
     static DName getDataType(DName *);
@@ -48,11 +54,14 @@ private:
     // Symbol: ?getEnumType@UnDecorator@@CA?AVDName@@XZ
     static DName getEnumType();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?getExtendedDataIndirectType@UnDecorator@@CA?AVDName@@AEAPEBDAEA_NH@Z
-    static DName getExtendedDataIndirectType(char const * &, bool &, int);
+    // Symbol: ?getExtendedDataIndirectType@UnDecorator@@CA?AVDName@@AEAW4IndirectionKind@@AEA_NH@Z
+    static DName getExtendedDataIndirectType(int &, bool &, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getExternalDataType@UnDecorator@@CA?AVDName@@AEBV2@@Z
     static DName getExternalDataType(DName const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getFloatingPoint@UnDecorator@@CA?AVDName@@H@Z
+    static DName getFloatingPoint(int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getFunctionIndirectType@UnDecorator@@CA?AVDName@@AEBV2@@Z
     static DName getFunctionIndirectType(DName const &);
@@ -75,8 +84,8 @@ private:
     // Symbol: ?getPtrRefDataType@UnDecorator@@CA?AVDName@@AEBV2@H@Z
     static DName getPtrRefDataType(DName const &, int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?getPtrRefType@UnDecorator@@CA?AVDName@@AEBV2@0PEBD@Z
-    static DName getPtrRefType(DName const &, DName const &, char const *);
+    // Symbol: ?getPtrRefType@UnDecorator@@CA?AVDName@@AEBV2@0W4IndirectionKind@@@Z
+    static DName getPtrRefType(DName const &, DName const &, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getReturnType@UnDecorator@@CA?AVDName@@PEAV2@@Z
     static DName getReturnType(DName *);
@@ -90,8 +99,11 @@ private:
     // Symbol: ?getSignedDimension@UnDecorator@@CA?AVDName@@XZ
     static DName getSignedDimension();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?getStringEncoding@UnDecorator@@CA?AVDName@@PEBDH@Z
-    static DName getStringEncoding(char const *, int);
+    // Symbol: ?getStringEncoding@UnDecorator@@CA?AVDName@@W4PrefixKind@@H@Z
+    static DName getStringEncoding(int, int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getStringObject@UnDecorator@@CA?AVDName@@XZ
+    static DName getStringObject();
     // Category: Method | Source: PDB Internal
     // Symbol: ?getSymbolName@UnDecorator@@CA?AVDName@@XZ
     static DName getSymbolName();
@@ -113,6 +125,15 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?getTypeEncoding@UnDecorator@@CAHXZ
     static int getTypeEncoding();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getVCallThunkType@UnDecorator@@CA?AVDName@@XZ
+    static DName getVCallThunkType();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getValueObject@UnDecorator@@CA?AVDName@@XZ
+    static DName getValueObject();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getVdispMapType@UnDecorator@@CA?AVDName@@AEBV2@@Z
+    static DName getVdispMapType(DName const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getVfTableType@UnDecorator@@CA?AVDName@@AEBV2@@Z
     static DName getVfTableType(DName const &);

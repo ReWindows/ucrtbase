@@ -5,6 +5,6 @@
 class _HeapManager {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?getMemory@_HeapManager@@QEAAPEAX_KH@Z
-    void * getMemory(uint64_t, int);
+    // Symbol: ?getMemoryWithBuffer@_HeapManager@@QEAAPEAX_K@Z
+    void * getMemoryWithBuffer(uint64_t);
 };

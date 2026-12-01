@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 4 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 6 member(s).
 class pcharNode {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,7 +13,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?length@pcharNode@@UEBAHXZ
     virtual int length() const;
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0pcharNode@@QEAA@PEBDH@Z
-    pcharNode(char const *, int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?raw_length@pcharNode@@UEBAHXZ
+    virtual int raw_length() const;
 };

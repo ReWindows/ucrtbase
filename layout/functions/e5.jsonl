@@ -1,21 +1,24 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":380812,"/size":71,"@id":"??$wrapped_invoke@P6APEAD_KPEADH@Z_KPEADHPEAD@__crt_state_management@@YAPEADP6APEAD_KPEADH@Z01H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":728,"@id":"?advance@?$format_string_parser@_W@__crt_stdio_input@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54672,"/size":576,"@id":"__acrt_add_locale_ref"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198072,"/size":26,"@id":"__int_cvtss2sd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442752,"/size":512,"@id":"_aligned_realloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141184,"/size":32,"@id":"_get_initial_wide_environment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615088,"/size":16,"@id":"_ldunscale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151520,"/size":80,"@id":"_localtime64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390704,"/size":32,"@id":"_o___p__acmdln"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390864,"/size":32,"@id":"_o___p__pgmptr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401632,"/size":32,"@id":"_o__mbsinc_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403440,"/size":32,"@id":"_o__mbsnextc_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412864,"/size":32,"@id":"_o_acosh"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143168,"/size":32,"@id":"_o_ceil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459460,"/size":100,"@id":"_updatetlocinfoEx_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21256,"/size":134,"@id":"common_wincmdln<unsigned char>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132064,"/size":16,"@id":"exit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591344,"/size":80,"@id":"ilogb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150620,"/size":584,"@id":"store_winword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94960,"/size":288,"@id":"towlower"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435152,"/size":124,"@id":"wctype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423084,"/size":71,"@id":"??$wrapped_invoke@P6APEAD_KPEADH@Z_KPEADHPEAD@__crt_state_management@@YAPEADP6APEAD_KPEADH@Z01H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549352,"/size":408,"@id":"?advance@?$format_string_parser@_W@__crt_stdio_input@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69856,"/size":564,"@id":"__acrt_add_locale_ref"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215896,"/size":26,"@id":"__int_cvtss2sd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491856,"/size":480,"@id":"_aligned_realloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159712,"/size":48,"@id":"_get_initial_wide_environment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674816,"/size":16,"@id":"_ldunscale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347136,"/size":78,"@id":"_localtime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436368,"/size":32,"@id":"_o___p__acmdln"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436528,"/size":32,"@id":"_o___p__pgmptr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447392,"/size":32,"@id":"_o__mbsinc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449168,"/size":32,"@id":"_o__mbsnextc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458448,"/size":32,"@id":"_o_acosh"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103616,"/size":24,"@id":"_o_ceil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462640,"/size":32,"@id":"_o_scalbnf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67816,"/size":104,"@id":"_updatetlocinfoEx_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334816,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const *,wchar_t const *),wchar_t const *,wchar_t const *,int>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333216,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * (__cdecl*)(void),wchar_t *>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143688,"/size":134,"@id":"common_wincmdln<unsigned char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106304,"/size":16,"@id":"exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648672,"/size":80,"@id":"ilogb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751668,"/size":1273,"@id":"store_winword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36976,"/size":304,"@id":"towlower"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483520,"/size":128,"@id":"wctype"}

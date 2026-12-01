@@ -97,18 +97,26 @@ namespace windissect_vcalls {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int8_t charNode_vslot_1_getLastChar(const void* self) {
-    using Fn = std::int8_t (*)(const void*);
+[[nodiscard]] inline std::int32_t charNode_vslot_1_raw_length(const void* self) {
+    using Fn = std::int32_t (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
     return function_ptr(self);
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* charNode_vslot_2_getString(const void* self, void* p0, void* p1) {
-    using Fn = void* (*)(const void*, void*, void*);
+[[nodiscard]] inline std::int8_t charNode_vslot_2_getLastChar(const void* self) {
+    using Fn = std::int8_t (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* charNode_vslot_3_getString(const void* self, void* p0, void* p1) {
+    using Fn = void* (*)(const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
     return function_ptr(self, p0, p1);
 }
 
@@ -121,18 +129,26 @@ namespace windissect_vcalls {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int8_t pcharNode_vslot_1_getLastChar(const void* self) {
-    using Fn = std::int8_t (*)(const void*);
+[[nodiscard]] inline std::int32_t pcharNode_vslot_1_raw_length(const void* self) {
+    using Fn = std::int32_t (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
     return function_ptr(self);
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* pcharNode_vslot_2_getString(const void* self, void* p0, void* p1) {
-    using Fn = void* (*)(const void*, void*, void*);
+[[nodiscard]] inline std::int8_t pcharNode_vslot_2_getLastChar(const void* self) {
+    using Fn = std::int8_t (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* pcharNode_vslot_3_getString(const void* self, void* p0, void* p1) {
+    using Fn = void* (*)(const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
     return function_ptr(self, p0, p1);
 }
 
@@ -145,18 +161,26 @@ namespace windissect_vcalls {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int8_t pDNameNode_vslot_1_getLastChar(const void* self) {
-    using Fn = std::int8_t (*)(const void*);
+[[nodiscard]] inline std::int32_t pDNameNode_vslot_1_raw_length(const void* self) {
+    using Fn = std::int32_t (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
     return function_ptr(self);
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* pDNameNode_vslot_2_getString(const void* self, void* p0, void* p1) {
-    using Fn = void* (*)(const void*, void*, void*);
+[[nodiscard]] inline std::int8_t pDNameNode_vslot_2_getLastChar(const void* self) {
+    using Fn = std::int8_t (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* pDNameNode_vslot_3_getString(const void* self, void* p0, void* p1) {
+    using Fn = void* (*)(const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
     return function_ptr(self, p0, p1);
 }
 
@@ -169,18 +193,26 @@ namespace windissect_vcalls {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int8_t DNameStatusNode_vslot_1_getLastChar(const void* self) {
-    using Fn = std::int8_t (*)(const void*);
+[[nodiscard]] inline std::int32_t DNameStatusNode_vslot_1_raw_length(const void* self) {
+    using Fn = std::int32_t (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
     return function_ptr(self);
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* DNameStatusNode_vslot_2_getString(const void* self, void* p0, void* p1) {
-    using Fn = void* (*)(const void*, void*, void*);
+[[nodiscard]] inline std::int8_t DNameStatusNode_vslot_2_getLastChar(const void* self) {
+    using Fn = std::int8_t (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* DNameStatusNode_vslot_3_getString(const void* self, void* p0, void* p1) {
+    using Fn = void* (*)(const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
     return function_ptr(self, p0, p1);
 }
 
@@ -193,18 +225,26 @@ namespace windissect_vcalls {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int8_t pairNode_vslot_1_getLastChar(const void* self) {
-    using Fn = std::int8_t (*)(const void*);
+[[nodiscard]] inline std::int32_t pairNode_vslot_1_raw_length(const void* self) {
+    using Fn = std::int32_t (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
     return function_ptr(self);
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* pairNode_vslot_2_getString(const void* self, void* p0, void* p1) {
-    using Fn = void* (*)(const void*, void*, void*);
+[[nodiscard]] inline std::int8_t pairNode_vslot_2_getLastChar(const void* self) {
+    using Fn = std::int8_t (*)(const void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* pairNode_vslot_3_getString(const void* self, void* p0, void* p1) {
+    using Fn = void* (*)(const void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
     return function_ptr(self, p0, p1);
 }
 

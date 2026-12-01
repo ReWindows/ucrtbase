@@ -1,16 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":497752,"/size":688,"@id":"??$parse_integer@_KV?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_KQEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@0@H_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367384,"/size":68,"@id":"??$wrapped_invoke@P6AHPEAHIH@ZPEAHIHH@__crt_state_management@@YAHP6AHPEAHIH@Z0IH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301308,"/size":48,"@id":"?GetUnwindTryBlock@__FrameHandler3@@SAHPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236936,"/size":6488,"@id":"_XMMI2_FP_Emulation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116720,"/size":72,"@id":"__acrt_initialize_lowio"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656224,"/size":144,"@id":"_findnext32i64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14464,"/size":64,"@id":"_get_timezone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13920,"/size":60,"@id":"_isindst"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719696,"/size":16,"@id":"_mbscoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83584,"/size":16,"@id":"_o___acrt_iob_func"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408864,"/size":32,"@id":"_o__ungetwch_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410848,"/size":32,"@id":"_o__wfindnext32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137792,"/size":20,"@id":"_o__wfsopen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386700,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(int,char const *,char const * const *),int,char const *,char const * const *,__int64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374629,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_finddata32_t *),__int64,_finddata32_t *,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297840,"/size":992,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566456,"/size":168,"@id":"??$type_case_integer_parse_into_buffer@I$0BA@@?$output_processor@_WV?$console_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXI_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407048,"/size":68,"@id":"??$wrapped_invoke@P6AHPEAHIH@ZPEAHIHH@__crt_state_management@@YAHP6AHPEAHIH@Z0IH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121700,"/size":60,"@id":"??$wrapped_invoke@P6APEAHXZ$$VPEAH@__crt_state_management@@YAPEAHP6APEAHXZ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323676,"/size":48,"@id":"?GetUnwindTryBlock@__FrameHandler3@@SAHPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255472,"/size":6484,"@id":"_XMMI2_FP_Emulation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139936,"/size":72,"@id":"__acrt_initialize_lowio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718048,"/size":144,"@id":"_findnext32i64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109488,"/size":64,"@id":"_get_timezone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108944,"/size":60,"@id":"_isindst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778240,"/size":16,"@id":"_mbscoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116064,"/size":16,"@id":"_o___acrt_iob_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454496,"/size":32,"@id":"_o__ungetwch_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456448,"/size":32,"@id":"_o__wfindnext32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125696,"/size":20,"@id":"_o__wfsopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429730,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(int,char const *,char const * const *),int,char const *,char const * const *,__int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415085,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_finddata32_t *),__int64,_finddata32_t *,int>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335644,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned char const * (__cdecl*)(unsigned char const *,unsigned char const *),unsigned char const *,unsigned char const *,unsigned char const *>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320192,"/size":992,"@id":"memcpy"}

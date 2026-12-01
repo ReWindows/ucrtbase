@@ -14,11 +14,13 @@
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char *,unsigned __int64,int *,unsigned char const *,__crt_locale_pointers *),unsigned char *,unsigned __int64,int *,unsigned char const *,__crt_locale_pointers *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char *,unsigned __int64,int *,unsigned char const *,__crt_locale_pointers *),unsigned char *,unsigned __int64,int *,unsigned char const *,__crt_locale_pointers *,int>'::`1'::fin$0"]}
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned int *),unsigned int *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned int *),unsigned int *,int>'::`1'::fin$0"]}
 {"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t *,char const *,unsigned __int64),wchar_t *,char const *,unsigned __int64,unsigned __int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t *,char const *,unsigned __int64),wchar_t *,char const *,unsigned __int64,unsigned __int64>'::`1'::fin$0"]}
-{"@id":"cimag","symbol_ids":["cimag","cimagl"]}
-{"@id":"clog","symbol_ids":["clog","clogl"]}
+{"@id":"cimag","symbol_ids":["cimag"]}
+{"@id":"clog","symbol_ids":["clog"]}
 {"@id":"common_atodbl_l<float,char>","symbol_ids":["common_atodbl_l<float,char>"]}
 {"@id":"construct_command_line<wchar_t>","symbol_ids":["construct_command_line<wchar_t>"]}
 {"@id":"getenv","symbol_ids":["getenv"]}
 {"@id":"is_valid_drive","symbol_ids":["is_valid_drive"]}
+{"@id":"lgamma_big#2","symbol_ids":["lgamma_big"]}
+{"@id":"scalbnf","symbol_ids":["scalbnf"]}
 {"@id":"sib8","symbol_ids":["sib8"]}
 {"@id":"tzset_os_copy_to_tzname","symbol_ids":["tzset_os_copy_to_tzname"]}

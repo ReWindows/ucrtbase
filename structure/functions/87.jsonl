@@ -1,7 +1,10 @@
+{"@id":"<lambda_53fb32cd781704b5fd5007fea1c00cf5>::operator()","symbol_ids":["<lambda_53fb32cd781704b5fd5007fea1c00cf5>::operator()"]}
 {"@id":"??$wrapped_invoke@P6AHPEBDPEAU__utimbuf64@@@ZPEBDPEAU1@H@__crt_state_management@@YAHP6AHPEBDPEAU__utimbuf64@@@Z01@Z","symbol_ids":["??$wrapped_invoke@P6AHPEBDPEAU__utimbuf64@@@ZPEBDPEAU1@H@__crt_state_management@@YAHP6AHPEBDPEAU__utimbuf64@@@Z01@Z"]}
+{"@id":"??$wrapped_invoke@P6A_KPEBDPEAPEADHPEAU__crt_locale_pointers@@@ZPEBDPEAPEADHPEAU1@_K@__crt_state_management@@YA_KP6A_KPEBDPEAPEADHPEAU__crt_locale_pointers@@@Z01H2@Z","symbol_ids":["??$wrapped_invoke@P6A_KPEBDPEAPEADHPEAU__crt_locale_pointers@@@ZPEBDPEAPEADHPEAU1@_K@__crt_state_management@@YA_KP6A_KPEBDPEAPEADHPEAU__crt_locale_pointers@@@Z01H2@Z"]}
+{"@id":"??$wrapped_invoke@P6A_KPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@ZPEB_WPEAPEA_WHPEAU1@_K@__crt_state_management@@YA_KP6A_KPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@Z01H2@Z","symbol_ids":["??$wrapped_invoke@P6A_KPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@ZPEB_WPEAPEA_WHPEAU1@_K@__crt_state_management@@YA_KP6A_KPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@Z01H2@Z"]}
 {"@id":"??$write_floating_point@M@?$input_processor@_WV?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NAEBM@Z","symbol_ids":["??$write_floating_point@M@?$input_processor@_WV?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NAEBM@Z"]}
+{"@id":"??R<lambda_74a2d8e426d717992967bf549d0b1d46>@@QEBA_NXZ","symbol_ids":["??R<lambda_74a2d8e426d717992967bf549d0b1d46>@@QEBA_NXZ","??R<lambda_b2e4b863da30a29f1a9fc7ecc6d00735>@@QEBA_NXZ","??R<lambda_c728f12739a3597330a783bb0930d4cc>@@QEBA_NXZ"]}
 {"@id":"?get@?$console_input_adapter@_W@__crt_stdio_input@@QEAAGXZ","symbol_ids":["?get@?$console_input_adapter@_W@__crt_stdio_input@@QEAAGXZ"]}
-{"@id":"?state_case_size@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ","symbol_ids":["?state_case_size@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"]}
 {"@id":"__acrt_GetTimeFormatEx","symbol_ids":["__acrt_GetTimeFormatEx"]}
 {"@id":"__dcrt_multibyte_check_type","symbol_ids":["__dcrt_multibyte_check_type"]}
 {"@id":"_mbsncmp","symbol_ids":["_mbsncmp"]}
@@ -12,7 +15,8 @@
 {"@id":"_stricmp","symbol_ids":["_stricmp"]}
 {"@id":"_strset_s","symbol_ids":["_strset_s"]}
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 *),int,__utimbuf64 *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 *),int,__utimbuf64 *,int>'::`1'::fin$0"]}
-{"@id":"acosh","symbol_ids":["acosh","acoshl"]}
+{"@id":"acosh","symbol_ids":["acosh"]}
 {"@id":"cacosf","symbol_ids":["cacosf"]}
+{"@id":"csqrtl","symbol_ids":["csqrtl"]}
 {"@id":"qsort","symbol_ids":["qsort"]}
 {"@id":"sinhf","symbol_ids":["sinhf"]}
