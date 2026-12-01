@@ -8,7 +8,7 @@
 {"/rva":769304,"/size":0,"/vaddr":6443220248,"@id":"??_C@_1O@IHNHDHPB@?$AAS?$AAu?$AAn?$AAd?$AAa?$AAy?$AA?$AA@"}
 {"/rva":780696,"/size":0,"/vaddr":6443231640,"@id":"??_C@_1O@MKEKBLAH@?$AAd?$AAi?$AAv?$AA?9?$AAM?$AAV?$AA?$AA@"}
 {"/rva":197936,"/size":80,"/vaddr":6442648880,"@id":"?getLastChar@pDNameNode@@UEBADXZ"}
-{"/rva":764592,"/size":0,"/vaddr":6443215536,"@id":"?large_power_indices@?1??multiply_by_power_of_ten@__crt_strtox@@YA_NAEAUbig_integer@2@I@Z@4QBUunpack_index@?1??12@YA_N0I@Z@B"}
+{"/rva":764608,"/size":0,"/vaddr":6443215552,"@id":"?large_power_indices@?1??multiply_by_power_of_ten@__crt_strtox@@YA_NAEAUbig_integer@2@I@Z@4QBUunpack_index@?1??12@YA_N0I@Z@B"}
 {"/rva":612020,"/size":0,"/vaddr":6443062964,"@id":"?parse_int_from_format_string@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z"}
 {"/rva":917788,"/size":0,"/vaddr":6443368732,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":15148,"/size":244,"/vaddr":6442466092,"@id":"__dcrt_get_narrow_environment_from_os"}
@@ -28,7 +28,7 @@
 {"/rva":36704,"/size":76,"/vaddr":6442487648,"@id":"_register_onexit_function"}
 {"/rva":517408,"/size":20,"/vaddr":6442968352,"@id":"_rotr64"}
 {"/rva":68384,"/size":32,"/vaddr":6442519328,"@id":"_set_app_type"}
-{"/procedure_size":20,"/rva":281312,"/size":20,"/vaddr":6442732256,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,double,int * __ptr64),double,double,int * __ptr64,double>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":281204,"/size":20,"/vaddr":6442732148,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,double,int * __ptr64),double,double,int * __ptr64,double>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":264768,"/size":20,"/vaddr":6442715712,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(long double),long double,int>'::`1'::fin$0"}
 {"/procedure_size":241,"/rva":438228,"/size":241,"/vaddr":6442889172,"@id":"common_fseek_nolock"}
 {"/procedure_size":134,"/rva":534488,"/size":134,"/vaddr":6442985432,"@id":"common_utime<long,wchar_t,__utimbuf32>"}

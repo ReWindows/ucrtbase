@@ -24,6 +24,7 @@
 {"/procedure_size":20,"/rva":292108,"/size":20,"/vaddr":6442743052,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char * __ptr64,wchar_t,_Mbstatet * __ptr64),char * __ptr64,wchar_t,_Mbstatet * __ptr64,unsigned __int64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":283679,"/size":20,"/vaddr":6442734623,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char * __ptr64,unsigned char const * __ptr64),unsigned char * __ptr64,unsigned char const * __ptr64,unsigned char * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":31,"/rva":438824,"/size":31,"/vaddr":6442889768,"@id":"`common_ftell<__int64>'::`1'::fin$0"}
+{"/procedure_size":613,"/rva":363148,"/size":613,"/vaddr":6442814092,"@id":"common_splitpath_internal<wchar_t,<lambda_7c4125f272d5bc24edf72e8d1d01a0b0>,<lambda_757a72f3dc54381c3852fe0901c23b2c> >"}
 {"/procedure_size":562,"/rva":415400,"/size":562,"/vaddr":6442866344,"@id":"common_strerror<wchar_t>#1"}
 {"/procedure_size":274,"/rva":658204,"/size":274,"/vaddr":6443109148,"@id":"construct_command_line<char>"}
 {"/rva":354448,"/size":16,"/vaddr":6442805392,"@id":"iswprint"}

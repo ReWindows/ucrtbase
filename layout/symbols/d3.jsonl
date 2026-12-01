@@ -11,7 +11,7 @@
 {"/rva":928720,"/size":0,"/vaddr":6443379664,"@id":"??_R0?AVpairNode@@@8"}
 {"/rva":772856,"/size":0,"/vaddr":6443223800,"@id":"??_R1A@?0A@EA@bad_typeid@std@@8"}
 {"/rva":932056,"/size":0,"/vaddr":6443383000,"@id":"?_timezone@@3V?$dual_state_global@J@__crt_state_management@@A"}
-{"/rva":767972,"/size":0,"/vaddr":6443218916,"@id":"?ccs@?BL@???$__acrt_stdio_parse_mode@_W@@YA?AU__acrt_stdio_stream_mode@@QEB_W@Z@4QB_WB"}
+{"/rva":767988,"/size":0,"/vaddr":6443218932,"@id":"?ccs@?BL@???$__acrt_stdio_parse_mode@_W@@YA?AU__acrt_stdio_stream_mode@@QEB_W@Z@4QB_WB"}
 {"/rva":636772,"/size":256,"/vaddr":6443087716,"@id":"?process@?$input_processor@_WV?$console_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@QEAAHXZ"}
 {"/rva":216932,"/size":124,"/vaddr":6442667876,"@id":"__GSHandlerCheckCommon"}
 {"/rva":179232,"/size":336,"/vaddr":6442630176,"@id":"__TypeMatch"}
@@ -26,7 +26,7 @@
 {"/rva":319920,"/size":32,"/vaddr":6442770864,"@id":"_o_asinh"}
 {"/rva":325440,"/size":32,"/vaddr":6442776384,"@id":"_o_remove"}
 {"/procedure_size":44,"/rva":219392,"/size":44,"/vaddr":6442670336,"@id":"`__crt_seh_guarded_call<void>::operator()<<lambda_72d1df2b273a38828b1ce30cbf4cdab5>,<lambda_876a65b173b8412d3a47c70a915b0cf4> & __ptr64,<lambda_41932305e351933ebe8f8be3ed8bb5dc> >'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":281211,"/size":20,"/vaddr":6442732155,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,double,double),double,double,double,double>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":281103,"/size":20,"/vaddr":6442732047,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,double,double),double,double,double,double>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":284511,"/size":20,"/vaddr":6442735455,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 * __ptr64 * __ptr64 (__cdecl*)(void),wchar_t * __ptr64 * __ptr64 * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":327,"/rva":657548,"/size":327,"/vaddr":6443108492,"@id":"common_capture_argv<char>"}
 {"/procedure_size":327,"/rva":657548,"/size":327,"/vaddr":6443108492,"@id":"common_capture_argv<wchar_t>"}

@@ -1,6 +1,6 @@
 {"/procedure_size":321,"/rva":477708,"/size":321,"/vaddr":6442928652,"@id":"<lambda_0a64b6a4deda75c01876f29c44fc5eb3>::operator()"}
 {"/rva":264452,"/size":57,"/vaddr":6442715396,"@id":"??$wrapped_invoke@P6AJO@ZOJ@__crt_state_management@@YAJP6AJO@ZO@Z"}
-{"/rva":281516,"/size":0,"/vaddr":6442732460,"@id":"??$wrapped_invoke@P6ANPEBDPEAPEADPEAU__crt_locale_pointers@@@ZPEBDPEAPEADPEAU1@N@__crt_state_management@@YANP6ANPEBDPEAPEADPEAU__crt_locale_pointers@@@Z012@Z"}
+{"/rva":281408,"/size":0,"/vaddr":6442732352,"@id":"??$wrapped_invoke@P6ANPEBDPEAPEADPEAU__crt_locale_pointers@@@ZPEBDPEAPEADPEAU1@N@__crt_state_management@@YANP6ANPEBDPEAPEADPEAU__crt_locale_pointers@@@Z012@Z"}
 {"/rva":184984,"/size":540,"/vaddr":6442635928,"@id":"??BUnDecorator@@QEAAPEADXZ"}
 {"/rva":759520,"/size":0,"/vaddr":6443210464,"@id":"??_C@_02DHLNPPGH@?$HM?$DN?$AA@"}
 {"/rva":778500,"/size":0,"/vaddr":6443229444,"@id":"??_C@_15GMFIMNFM@?$AAu?$AAs?$AA?$AA@"}
@@ -22,6 +22,6 @@
 {"/procedure_size":20,"/rva":220131,"/size":20,"/vaddr":6442671075,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf * __ptr64,char * __ptr64 * __ptr64 * __ptr64,char * __ptr64 * __ptr64 * __ptr64,int * __ptr64 * __ptr64),_iobuf * __ptr64,char * __ptr64 * __ptr64 * __ptr64,char * __ptr64 * __ptr64 * __ptr64,int * __ptr64 * __ptr64,int>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":271588,"/size":20,"/vaddr":6442722532,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,unsigned __int64,wchar_t,unsigned __int64),wchar_t * __ptr64,unsigned __int64,wchar_t,unsigned __int64,int>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":276990,"/size":20,"/vaddr":6442727934,"@id":"`__crt_state_management::wrapped_invoke<long (__cdecl*)(int),int,long>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":281411,"/size":20,"/vaddr":6442732355,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(long double,long double const * __ptr64,int),long double,long double const * __ptr64,int,long double>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":281303,"/size":20,"/vaddr":6442732247,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(long double,long double const * __ptr64,int),long double,long double const * __ptr64,int,long double>'::`1'::fin$0"}
 {"/rva":562192,"/size":320,"/vaddr":6443013136,"@id":"csinhf"}
 {"/rva":604496,"/size":48,"/vaddr":6443055440,"@id":"truncf"}

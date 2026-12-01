@@ -19,7 +19,7 @@
 {"/rva":529264,"/size":48,"/vaddr":6442980208,"@id":"_strtime"}
 {"/rva":529776,"/size":16,"/vaddr":6442980720,"@id":"_timespec64_get"}
 {"/rva":692784,"/size":32,"/vaddr":6443143728,"@id":"_wgetdcwd"}
-{"/procedure_size":20,"/rva":281211,"/size":20,"/vaddr":6442732155,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(long double,long double,long double),long double,long double,long double,long double>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":281103,"/size":20,"/vaddr":6442732047,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(long double,long double,long double),long double,long double,long double,long double>'::`1'::fin$0"}
 {"/rva":436704,"/size":170,"/vaddr":6442887648,"@id":"fread_s"}
 {"/rva":212512,"/size":336,"/vaddr":6442663456,"@id":"strrchr"}
 {"/rva":603920,"/size":576,"/vaddr":6443054864,"@id":"tgammal"}

@@ -17,5 +17,4 @@
 {"/rva":346592,"/size":64,"/vaddr":6442797536,"@id":"_strtol_l"}
 {"/rva":86352,"/size":16,"/vaddr":6442537296,"@id":"_wcslwr_s"}
 {"/procedure_size":20,"/rva":271486,"/size":20,"/vaddr":6442722430,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,unsigned __int64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64),wchar_t * __ptr64,unsigned __int64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,int>'::`1'::fin$0"}
-{"/procedure_size":613,"/rva":363784,"/size":613,"/vaddr":6442814728,"@id":"common_splitpath_internal<wchar_t,<lambda_c229a0b646a370ca4b37f1030c886ff3>,<lambda_5eb5ddee34f72eb47cac00d7fa99831c> >"}
 {"/procedure_size":429,"/rva":473840,"/size":429,"/vaddr":6442924784,"@id":"common_vsprintf<__crt_stdio_output::positional_parameter_base,wchar_t>"}
