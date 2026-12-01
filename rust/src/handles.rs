@@ -35,7 +35,13 @@ pub struct crt_char_traits_wchar_t { _opaque: [u8; 0] }
 pub struct crt_deferred_errno_cache { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct crt_errno_guard { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct crt_mbstring { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_scoped_get_last_error_reset { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_state_management { _opaque: [u8; 0] }
