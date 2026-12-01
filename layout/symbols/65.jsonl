@@ -1,20 +1,20 @@
-{"/rva":499532,"/size":0,"/vaddr":6442950476,"@id":"??$type_case_integer_parse_into_buffer@_K@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_KI_N@Z"}
-{"/rva":110976,"/size":80,"/vaddr":6442561920,"@id":"??$wrapped_invoke@P6AJPEB_WPEAPEA_WH@ZPEB_WPEAPEA_WHJ@__crt_state_management@@YAJP6AJPEB_WPEAPEA_WH@Z01H@Z"}
+{"/rva":499380,"/size":0,"/vaddr":6442950324,"@id":"??$type_case_integer_parse_into_buffer@_K@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_KI_N@Z"}
+{"/rva":110960,"/size":80,"/vaddr":6442561904,"@id":"??$wrapped_invoke@P6AJPEB_WPEAPEA_WH@ZPEB_WPEAPEA_WHJ@__crt_state_management@@YAJP6AJPEB_WPEAPEA_WH@Z01H@Z"}
 {"/rva":37648,"/size":96,"/vaddr":6442488592,"@id":"??$wrapped_invoke@P6APEAXXZ$$VPEAX@__crt_state_management@@YAPEAXP6APEAXXZ@Z"}
 {"/rva":804960,"/size":0,"/vaddr":6443255904,"@id":"??_C@_03PCKGMOPB@?$CG?$CG?5?$AA@"}
 {"/rva":818272,"/size":0,"/vaddr":6443269216,"@id":"??_C@_15NBKABECB@?$AAd?$AAe?$AA?$AA@"}
 {"/rva":821504,"/size":0,"/vaddr":6443272448,"@id":"??_C@_1M@EJALMLHM@?$AAa?$AAr?$AA?9?$AAl?$AAb?$AA?$AA@"}
-{"/rva":240452,"/size":3404,"/vaddr":6442691396,"@id":"?composeDeclaration@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
-{"/rva":513396,"/size":132,"/vaddr":6442964340,"@id":"?type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
+{"/rva":240420,"/size":3404,"/vaddr":6442691364,"@id":"?composeDeclaration@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/rva":512976,"/size":132,"/vaddr":6442963920,"@id":"?type_case_Z@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
 {"/rva":73248,"/size":0,"/vaddr":6442524192,"@id":"?type_case_integer@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NI_N@Z"}
 {"/rva":742400,"/size":0,"/vaddr":6443193344,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":741528,"/size":0,"/vaddr":6443192472,"@id":"__imp_SetFileTime"}
 {"/rva":837664,"/size":0,"/vaddr":6443288608,"@id":"__real@40200000"}
-{"/rva":718160,"/size":16,"/vaddr":6443169104,"@id":"_mbctokata"}
-{"/rva":377904,"/size":32,"/vaddr":6442828848,"@id":"_o__findfirst64i32"}
-{"/procedure_size":20,"/rva":365832,"/size":20,"/vaddr":6442816776,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char const * __ptr64,__crt_locale_pointers * __ptr64),char const * __ptr64,__crt_locale_pointers * __ptr64,__int64>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":285841,"/size":20,"/vaddr":6442736785,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(wchar_t * __ptr64),wchar_t * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
-{"/procedure_size":304,"/rva":639584,"/size":304,"/vaddr":6443090528,"@id":"common_find_next_wide<_wfinddata32i64_t>"}
-{"/rva":417728,"/size":16,"/vaddr":6442868672,"@id":"mbsrtowcs"}
-{"/rva":132784,"/size":144,"/vaddr":6442583728,"@id":"strncmp"}
+{"/rva":718176,"/size":16,"/vaddr":6443169120,"@id":"_mbctokata"}
+{"/rva":377840,"/size":32,"/vaddr":6442828784,"@id":"_o__findfirst64i32"}
+{"/procedure_size":20,"/rva":363772,"/size":20,"/vaddr":6442814716,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char const * __ptr64,__crt_locale_pointers * __ptr64),char const * __ptr64,__crt_locale_pointers * __ptr64,__int64>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":285809,"/size":20,"/vaddr":6442736753,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(wchar_t * __ptr64),wchar_t * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
+{"/procedure_size":304,"/rva":639632,"/size":304,"/vaddr":6443090576,"@id":"common_find_next_wide<_wfinddata32i64_t>"}
+{"/rva":417744,"/size":16,"/vaddr":6442868688,"@id":"mbsrtowcs"}
+{"/rva":132752,"/size":144,"/vaddr":6442583696,"@id":"strncmp"}
 {"/rva":741720,"/size":0,"/vaddr":6443192664,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}
