@@ -15,7 +15,7 @@
 #include "utilities/pairNode.h"
 #include "utilities/formatting_buffer.h"
 #include "utilities/Replicator.h"
+#include "utilities/LocaleUpdate.h"
 #include "utilities/scoped_global_state_reset.h"
 #include "utilities/HeapManager.h"
-#include "utilities/LocaleUpdate.h"
 #include "utilities/floating_point_value.h"
