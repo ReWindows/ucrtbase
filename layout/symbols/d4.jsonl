@@ -8,15 +8,15 @@
 {"/rva":697368,"/size":0,"/vaddr":6443148312,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":814172,"/size":0,"/vaddr":6443265116,"@id":"__real@3bd07f1f"}
 {"/rva":739872,"/size":0,"/vaddr":6443190816,"@id":"__real@43d0dc0000000000"}
-{"/rva":358896,"/size":16,"/vaddr":6442809840,"@id":"_findfirst64"}
-{"/rva":436016,"/size":592,"/vaddr":6442886960,"@id":"_fread_nolock_s"}
-{"/rva":530160,"/size":220,"/vaddr":6442981104,"@id":"_get_tzname"}
+{"/rva":359008,"/size":16,"/vaddr":6442809952,"@id":"_findfirst64"}
+{"/rva":436128,"/size":592,"/vaddr":6442887072,"@id":"_fread_nolock_s"}
+{"/rva":529344,"/size":220,"/vaddr":6442980288,"@id":"_get_tzname"}
 {"/rva":132548,"/size":316,"/vaddr":6442583492,"@id":"_handle_errorf"}
 {"/rva":671808,"/size":16,"/vaddr":6443122752,"@id":"_ismbcupper"}
-{"/rva":306208,"/size":32,"/vaddr":6442757152,"@id":"_o__mbccpy"}
-{"/rva":311984,"/size":32,"/vaddr":6442762928,"@id":"_o__rmtmp"}
-{"/rva":319504,"/size":32,"/vaddr":6442770448,"@id":"_o__wunlink"}
-{"/rva":321616,"/size":32,"/vaddr":6442772560,"@id":"_o_fmaf"}
-{"/procedure_size":20,"/rva":279903,"/size":20,"/vaddr":6442730847,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,long double),double,long double,double>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":263319,"/size":20,"/vaddr":6442714263,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 * __ptr64),int,__utimbuf64 * __ptr64,int>'::`1'::fin$0"}
+{"/rva":306176,"/size":32,"/vaddr":6442757120,"@id":"_o__mbccpy"}
+{"/rva":311952,"/size":32,"/vaddr":6442762896,"@id":"_o__rmtmp"}
+{"/rva":319536,"/size":32,"/vaddr":6442770480,"@id":"_o__wunlink"}
+{"/rva":321648,"/size":32,"/vaddr":6442772592,"@id":"_o_fmaf"}
+{"/procedure_size":20,"/rva":279875,"/size":20,"/vaddr":6442730819,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,long double),double,long double,double>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":263291,"/size":20,"/vaddr":6442714235,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 * __ptr64),int,__utimbuf64 * __ptr64,int>'::`1'::fin$0"}
 {"/rva":74208,"/size":32,"/vaddr":6442525152,"@id":"isdigit"}
