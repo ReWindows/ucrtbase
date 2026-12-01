@@ -1,13 +1,15 @@
 {"@id":"??$wrapped_invoke@P6AHPEBE_K@ZPEBE_KH@__crt_state_management@@YAHP6AHPEBE_K@Z01@Z","symbol_ids":["??$wrapped_invoke@P6AHPEBE_K@ZPEBE_KH@__crt_state_management@@YAHP6AHPEBE_K@Z01@Z"]}
+{"@id":"?validate@?$stream_output_adapter@_W@__crt_stdio_output@@QEBA_NXZ","symbol_ids":["?validate@?$stream_output_adapter@_W@__crt_stdio_output@@QEBA_NXZ"]}
 {"@id":"__NLG_Dispatch2","symbol_ids":["__NLG_Dispatch2"]}
 {"@id":"__crt_debugger_hook","symbol_ids":["__crt_debugger_hook"]}
 {"@id":"__stdio_common_vswscanf","symbol_ids":["__stdio_common_vswscanf"]}
 {"@id":"_o__ismbcsymbol","symbol_ids":["_o__ismbcsymbol"]}
 {"@id":"_o__searchenv","symbol_ids":["_o__searchenv"]}
 {"@id":"_o_isdigit","symbol_ids":["_o_isdigit"]}
-{"@id":"_o_wcstod","symbol_ids":["_o_wcstod","_o_wcstold"]}
+{"@id":"_o_wcstod","symbol_ids":["_o_wcstod"]}
 {"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(void),__int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(void),__int64>'::`1'::fin$0"]}
 {"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64),wchar_t const * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64,void>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<void (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64),wchar_t const * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64,wchar_t * __ptr64,void>'::`1'::fin$0"]}
 {"@id":"`__crt_state_management::wrapped_invoke<void * __ptr64 (__cdecl*)(void const * __ptr64,void const * __ptr64,unsigned __int64,unsigned __int64,int (__cdecl*)(void * __ptr64,void const * __ptr64,void const * __ptr64),void * __ptr64),void const * __ptr64,void const * __ptr64,unsigned __int64,unsigned __int64,int (__cdecl*)(void * __ptr64,void const * __ptr64,void const * __ptr64),void * __ptr64,void * __ptr64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<void * __ptr64 (__cdecl*)(void const * __ptr64,void const * __ptr64,unsigned __int64,unsigned __int64,int (__cdecl*)(void * __ptr64,void const * __ptr64,void const * __ptr64),void * __ptr64),void const * __ptr64,void const * __ptr64,unsigned __int64,unsigned __int64,int (__cdecl*)(void * __ptr64,void const * __ptr64,void const * __ptr64),void * __ptr64,void * __ptr64>'::`1'::fin$0"]}
 {"@id":"common_vsscanf<wchar_t>","symbol_ids":["common_vsscanf<wchar_t>"]}
+{"@id":"convert_filetime_to_time_t<__int64>","symbol_ids":["convert_filetime_to_time_t<__int64>"]}
 {"@id":"system","symbol_ids":["system"]}

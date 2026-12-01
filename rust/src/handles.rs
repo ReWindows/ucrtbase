@@ -38,6 +38,9 @@ pub struct crt_char_traits_char { _opaque: [u8; 0] }
 pub struct crt_char_traits_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct crt_errno_guard { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct crt_seh_guarded_call_bool { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -246,9 +249,6 @@ pub struct crt_strtox_c_string_character_source_char { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_strtox_c_string_character_source_wchar_t { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_strtox_floating_point_value { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_strtox_input_adapter_character_source_class___crt_stdio_input__console_input_adapter_char { _opaque: [u8; 0] }

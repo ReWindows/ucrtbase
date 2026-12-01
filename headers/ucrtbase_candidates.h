@@ -18,4 +18,4 @@
 #include "utilities/LocaleUpdate.h"
 #include "utilities/scoped_global_state_reset.h"
 #include "utilities/HeapManager.h"
-#include "utilities/floating_point_value.h"
+#include "utilities/crt_errno_guard.h"

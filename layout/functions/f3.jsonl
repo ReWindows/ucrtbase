@@ -1,17 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474732,"/size":112,"@id":"??0?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAA@AEBV?$string_output_adapter@_W@1@_KQEB_WQEAU__crt_locale_pointers@@QEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468532,"/size":56,"@id":"?unget@?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAAXD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227622,"/size":32,"@id":"__RTDynamicCast$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222500,"/size":92,"@id":"__vcrt_FlsGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597368,"/size":388,"@id":"_fdtgamma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677952,"/size":256,"@id":"_mbsnbset_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351984,"/size":64,"@id":"_mbstrnlen_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300016,"/size":32,"@id":"_o__gmtime64_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311232,"/size":32,"@id":"_o__stricmp_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311648,"/size":48,"@id":"_o__strnicoll_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312112,"/size":48,"@id":"_o__strtoui64_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315248,"/size":32,"@id":"_o__wexecvpe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319104,"/size":32,"@id":"_o_fclose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96320,"/size":532,"@id":"_wcsupr_s_l_stat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290425,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(void * __ptr64,unsigned int,unsigned int (__cdecl*)(void * __ptr64),void * __ptr64,unsigned int,unsigned int * __ptr64),void * __ptr64,unsigned int,unsigned int (__cdecl*)(void * __ptr64),void * __ptr64,unsigned int,unsigned int * __ptr64,unsigned __int64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530272,"/size":546,"@id":"common_futime<long,__utimbuf32>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647180,"/size":103,"@id":"common_getenv_s<wchar_t>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484876,"/size":204,"@id":"??$extract_argument_from_va_list@F_J@?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14852,"/size":112,"@id":"??0?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAA@AEBV?$string_output_adapter@_W@1@_KQEB_WQEAU__crt_locale_pointers@@QEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481004,"/size":56,"@id":"?unget@?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAAXD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242515,"/size":32,"@id":"__RTDynamicCast$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236884,"/size":92,"@id":"__vcrt_FlsGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608392,"/size":388,"@id":"_fdtgamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687200,"/size":256,"@id":"_mbsnbset_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373504,"/size":64,"@id":"_mbstrnlen_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326768,"/size":32,"@id":"_o__gmtime64_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337904,"/size":32,"@id":"_o__stricmp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338320,"/size":48,"@id":"_o__strnicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338752,"/size":48,"@id":"_o__strtoui64_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341760,"/size":32,"@id":"_o__wexecvpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345568,"/size":32,"@id":"_o_fclose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110240,"/size":532,"@id":"_wcsupr_s_l_stat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317489,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(void * __ptr64,unsigned int,unsigned int (__cdecl*)(void * __ptr64),void * __ptr64,unsigned int,unsigned int * __ptr64),void * __ptr64,unsigned int,unsigned int (__cdecl*)(void * __ptr64),void * __ptr64,unsigned int,unsigned int * __ptr64,unsigned __int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541584,"/size":546,"@id":"common_futime<long,__utimbuf32>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656824,"/size":103,"@id":"common_getenv_s<wchar_t>"}

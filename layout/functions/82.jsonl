@@ -1,14 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":258580,"/size":55,"@id":"??$wrapped_invoke@P6AFPEAFPEAO@ZPEAFPEAOF@__crt_state_management@@YAFP6AFPEAFPEAO@Z01@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289320,"/size":76,"@id":"??$wrapped_invoke@P6A_KPEADPEBD_KPEAU__crt_locale_pointers@@@ZPEADPEBD_KPEAU1@_K@__crt_state_management@@YA_KP6A_KPEADPEBD_KPEAU__crt_locale_pointers@@@Z0123@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633556,"/size":68,"@id":"??$write_floating_point@N@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NAEBN@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197588,"/size":1044,"@id":"?getBasicDataType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24188,"/size":546,"@id":"?state_case_type@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182512,"/size":496,"@id":"__BuildCatchObjectHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683328,"/size":16,"@id":"_mbspbrk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294576,"/size":32,"@id":"_o__aligned_offset_malloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310960,"/size":32,"@id":"_o__strcoll_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316224,"/size":32,"@id":"_o__wremove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319744,"/size":32,"@id":"_o_fputws"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94736,"/size":80,"@id":"_wcsnicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274602,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned int (__cdecl*)(unsigned int,unsigned int),unsigned int,unsigned int,unsigned int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286054,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(char * __ptr64,char * __ptr64,int),char * __ptr64,char * __ptr64,int,void>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286100,"/size":55,"@id":"??$wrapped_invoke@P6AFPEAFPEAO@ZPEAFPEAOF@__crt_state_management@@YAFP6AFPEAFPEAO@Z01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316384,"/size":76,"@id":"??$wrapped_invoke@P6A_KPEADPEBD_KPEAU__crt_locale_pointers@@@ZPEADPEBD_KPEAU1@_K@__crt_state_management@@YA_KP6A_KPEADPEBD_KPEAU__crt_locale_pointers@@@Z0123@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643756,"/size":68,"@id":"??$write_floating_point@N@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NAEBN@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211972,"/size":1044,"@id":"?getBasicDataType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51888,"/size":115,"@id":"?get_current_state_index@__crt_state_management@@YA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32372,"/size":418,"@id":"?state_case_type@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196928,"/size":496,"@id":"__BuildCatchObjectHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692576,"/size":16,"@id":"_mbspbrk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321392,"/size":32,"@id":"_o__aligned_offset_malloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337632,"/size":32,"@id":"_o__strcoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342736,"/size":32,"@id":"_o__wremove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346208,"/size":32,"@id":"_o_fputws"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108496,"/size":160,"@id":"_wcsnicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301574,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned int (__cdecl*)(unsigned int,unsigned int),unsigned int,unsigned int,unsigned int>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312962,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(char * __ptr64,char * __ptr64,int),char * __ptr64,char * __ptr64,int,void>'::`1'::fin$0"}
