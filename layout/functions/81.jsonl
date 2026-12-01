@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":354780,"/size":69,"@id":"??$wrapped_invoke@P6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@ZPEAU1@PEADPEAU2@H@__crt_state_management@@YAHP6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@Z012@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292164,"/size":100,"@id":"__vcrt_InitializeCriticalSectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292332,"/size":64,"@id":"__vcrt_uninitialize_winapi_thunks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125136,"/size":304,"@id":"_d_int"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92288,"/size":240,"@id":"_initterm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140064,"/size":16,"@id":"_iswdigit_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384848,"/size":32,"@id":"_o__ismbcgraph"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396240,"/size":32,"@id":"_o__wcscoll_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11672,"/size":56,"@id":"_set_errno_from_matherr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161552,"/size":384,"@id":"_strxfrm_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81896,"/size":636,"@id":"_wcstombs_l_helper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375575,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t * __ptr64,char const * __ptr64,unsigned __int64),wchar_t * __ptr64,char const * __ptr64,unsigned __int64,unsigned __int64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367867,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64),unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64,unsigned char * __ptr64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484080,"/size":270,"@id":"common_freopen<char>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444884,"/size":151,"@id":"get_cached_win_policy<`__acrt_get_windowing_model_policy'::`2'::windowing_model_policy_properties>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357640,"/size":69,"@id":"??$wrapped_invoke@P6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@ZPEAU1@PEADPEAU2@H@__crt_state_management@@YAHP6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@Z012@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283412,"/size":100,"@id":"__vcrt_InitializeCriticalSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283580,"/size":64,"@id":"__vcrt_uninitialize_winapi_thunks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116592,"/size":320,"@id":"_d_int"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83504,"/size":240,"@id":"_initterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130400,"/size":16,"@id":"_iswdigit_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387360,"/size":32,"@id":"_o__ismbcgraph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398832,"/size":32,"@id":"_o__wcscoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12024,"/size":56,"@id":"_set_errno_from_matherr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152592,"/size":384,"@id":"_strxfrm_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75768,"/size":636,"@id":"_wcstombs_l_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378015,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t * __ptr64,char const * __ptr64,unsigned __int64),wchar_t * __ptr64,char const * __ptr64,unsigned __int64,unsigned __int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370459,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64),unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64,unsigned char * __ptr64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486288,"/size":270,"@id":"common_freopen<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447024,"/size":151,"@id":"get_cached_win_policy<`__acrt_get_windowing_model_policy'::`2'::windowing_model_policy_properties>"}
