@@ -1,17 +1,17 @@
-{"/rva":485348,"/size":116,"/vaddr":6442936292,"@id":"??$process_floating_point_specifier_t@M@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"}
-{"/rva":345484,"/size":38,"/vaddr":6442796428,"@id":"??$wrapped_invoke@P6AGH@ZHG@__crt_state_management@@YAGP6AGH@ZH@Z"}
-{"/rva":498940,"/size":112,"/vaddr":6442949884,"@id":"??$write_multiple_characters@V?$stream_output_adapter@_W@__crt_stdio_output@@D@__crt_stdio_output@@YAXAEBV?$stream_output_adapter@_W@0@DHQEAH@Z"}
-{"/rva":101892,"/size":0,"/vaddr":6442552836,"@id":"??1?$__crt_unique_heap_ptr@U__acrt_ptd@@U__crt_internal_free_policy@@@@QEAA@XZ"}
-{"/rva":815168,"/size":0,"/vaddr":6443266112,"@id":"??_C@_0BA@BIBLIOEK@Resource?5device?$AA@"}
-{"/rva":813256,"/size":0,"/vaddr":6443264200,"@id":"??_C@_1BK@LIMINNMN@?$AAg?$AAe?$AAr?$AAm?$AAa?$AAn?$AA?9?$AAs?$AAw?$AAi?$AAs?$AAs?$AA?$AA@"}
-{"/rva":815912,"/size":0,"/vaddr":6443266856,"@id":"??_R3exception@std@@8"}
-{"/rva":946112,"/size":0,"/vaddr":6443397056,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
-{"/procedure_size":315,"/rva":23612,"/size":315,"/vaddr":6442474556,"@id":"__crt_stdio_output::output_processor<char,__crt_stdio_output::string_output_adapter<char>,__crt_stdio_output::format_validation_base<char,__crt_stdio_output::string_output_adapter<char> > >::type_case_a"}
-{"/rva":809752,"/size":0,"/vaddr":6443260696,"@id":"__real@0000000000000000"}
-{"/rva":837800,"/size":0,"/vaddr":6443288744,"@id":"__real@4020000000000000"}
-{"/rva":111712,"/size":8,"/vaddr":6442562656,"@id":"_o__crt_atexit"}
-{"/rva":399280,"/size":32,"/vaddr":6442850224,"@id":"_o_logbl"}
-{"/rva":520784,"/size":112,"/vaddr":6442971728,"@id":"_putws"}
-{"/procedure_size":20,"/rva":286435,"/size":20,"/vaddr":6442737379,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char * __ptr64,wchar_t const * __ptr64,unsigned __int64),char * __ptr64,wchar_t const * __ptr64,unsigned __int64,unsigned __int64>'::`1'::fin$0"}
-{"/procedure_size":401,"/rva":666940,"/size":401,"/vaddr":6443117884,"@id":"common_ftime_s<__int64,__timeb64>"}
-{"/rva":75632,"/size":856,"/vaddr":6442526576,"@id":"qsort_s"}
+{"/rva":484256,"/size":116,"/vaddr":6442935200,"@id":"??$process_floating_point_specifier_t@M@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"}
+{"/rva":344596,"/size":38,"/vaddr":6442795540,"@id":"??$wrapped_invoke@P6AGH@ZHG@__crt_state_management@@YAGP6AGH@ZH@Z"}
+{"/rva":498016,"/size":112,"/vaddr":6442948960,"@id":"??$write_multiple_characters@V?$stream_output_adapter@_W@__crt_stdio_output@@D@__crt_stdio_output@@YAXAEBV?$stream_output_adapter@_W@0@DHQEAH@Z"}
+{"/rva":99972,"/size":0,"/vaddr":6442550916,"@id":"??1?$__crt_unique_heap_ptr@U__acrt_ptd@@U__crt_internal_free_policy@@@@QEAA@XZ"}
+{"/rva":811056,"/size":0,"/vaddr":6443262000,"@id":"??_C@_0BA@BIBLIOEK@Resource?5device?$AA@"}
+{"/rva":809144,"/size":0,"/vaddr":6443260088,"@id":"??_C@_1BK@LIMINNMN@?$AAg?$AAe?$AAr?$AAm?$AAa?$AAn?$AA?9?$AAs?$AAw?$AAi?$AAs?$AAs?$AA?$AA@"}
+{"/rva":811800,"/size":0,"/vaddr":6443262744,"@id":"??_R3exception@std@@8"}
+{"/rva":941152,"/size":0,"/vaddr":6443392096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/procedure_size":315,"/rva":13072,"/size":315,"/vaddr":6442464016,"@id":"__crt_stdio_output::output_processor<char,__crt_stdio_output::string_output_adapter<char>,__crt_stdio_output::format_validation_base<char,__crt_stdio_output::string_output_adapter<char> > >::type_case_a"}
+{"/rva":805680,"/size":0,"/vaddr":6443256624,"@id":"__real@0000000000000000"}
+{"/rva":833688,"/size":0,"/vaddr":6443284632,"@id":"__real@4020000000000000"}
+{"/rva":118704,"/size":8,"/vaddr":6442569648,"@id":"_o__crt_atexit"}
+{"/rva":398384,"/size":32,"/vaddr":6442849328,"@id":"_o_logbl"}
+{"/rva":520720,"/size":112,"/vaddr":6442971664,"@id":"_putws"}
+{"/procedure_size":20,"/rva":294237,"/size":20,"/vaddr":6442745181,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char * __ptr64,wchar_t const * __ptr64,unsigned __int64),char * __ptr64,wchar_t const * __ptr64,unsigned __int64,unsigned __int64>'::`1'::fin$0"}
+{"/procedure_size":401,"/rva":665836,"/size":401,"/vaddr":6443116780,"@id":"common_ftime_s<__int64,__timeb64>"}
+{"/rva":76832,"/size":856,"/vaddr":6442527776,"@id":"qsort_s"}
