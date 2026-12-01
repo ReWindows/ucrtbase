@@ -9,15 +9,15 @@
 {"/rva":705568,"/size":0,"/vaddr":6443156512,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":822108,"/size":0,"/vaddr":6443273052,"@id":"__real@3bd07f1f"}
 {"/rva":749792,"/size":0,"/vaddr":6443200736,"@id":"__real@43d0dc0000000000"}
-{"/rva":378464,"/size":16,"/vaddr":6442829408,"@id":"_findfirst64"}
+{"/rva":378448,"/size":16,"/vaddr":6442829392,"@id":"_findfirst64"}
 {"/rva":450656,"/size":560,"/vaddr":6442901600,"@id":"_fread_nolock_s"}
-{"/rva":538528,"/size":208,"/vaddr":6442989472,"@id":"_get_tzname"}
+{"/rva":538288,"/size":208,"/vaddr":6442989232,"@id":"_get_tzname"}
 {"/rva":153428,"/size":316,"/vaddr":6442604372,"@id":"_handle_errorf"}
 {"/rva":678736,"/size":16,"/vaddr":6443129680,"@id":"_ismbcupper"}
-{"/rva":330688,"/size":32,"/vaddr":6442781632,"@id":"_o__mbccpy"}
-{"/rva":336464,"/size":32,"/vaddr":6442787408,"@id":"_o__rmtmp"}
-{"/rva":343872,"/size":32,"/vaddr":6442794816,"@id":"_o__wunlink"}
-{"/rva":345920,"/size":32,"/vaddr":6442796864,"@id":"_o_fmaf"}
-{"/procedure_size":20,"/rva":304883,"/size":20,"/vaddr":6442755827,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,long double),double,long double,double>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":288519,"/size":20,"/vaddr":6442739463,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 * __ptr64),int,__utimbuf64 * __ptr64,int>'::`1'::fin$0"}
+{"/rva":330672,"/size":32,"/vaddr":6442781616,"@id":"_o__mbccpy"}
+{"/rva":336448,"/size":32,"/vaddr":6442787392,"@id":"_o__rmtmp"}
+{"/rva":343856,"/size":32,"/vaddr":6442794800,"@id":"_o__wunlink"}
+{"/rva":345936,"/size":32,"/vaddr":6442796880,"@id":"_o_fmaf"}
+{"/procedure_size":20,"/rva":304875,"/size":20,"/vaddr":6442755819,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,long double),double,long double,double>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":288503,"/size":20,"/vaddr":6442739447,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 * __ptr64),int,__utimbuf64 * __ptr64,int>'::`1'::fin$0"}
 {"/rva":6576,"/size":48,"/vaddr":6442457520,"@id":"isdigit"}
