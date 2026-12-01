@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":327900,"/size":69,"@id":"??$wrapped_invoke@P6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@ZPEAU1@PEADPEAU2@H@__crt_state_management@@YAHP6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@Z012@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276260,"/size":104,"@id":"__vcrt_InitializeCriticalSectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276424,"/size":68,"@id":"__vcrt_uninitialize_winapi_thunks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133568,"/size":312,"@id":"_d_int"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79952,"/size":240,"@id":"_initterm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9808,"/size":16,"@id":"_iswdigit_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360256,"/size":32,"@id":"_o__ismbcgraph"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371968,"/size":32,"@id":"_o__wcscoll_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10352,"/size":48,"@id":"_set_errno_from_matherr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144528,"/size":384,"@id":"_strxfrm_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36592,"/size":529,"@id":"_wcstombs_l_helper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350487,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t * __ptr64,char const * __ptr64,unsigned __int64),wchar_t * __ptr64,char const * __ptr64,unsigned __int64,unsigned __int64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342211,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64),unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64,unsigned char * __ptr64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464516,"/size":305,"@id":"common_freopen<char>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425048,"/size":132,"@id":"get_cached_win_policy<`__acrt_get_windowing_model_policy'::`2'::windowing_model_policy_properties>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327476,"/size":69,"@id":"??$wrapped_invoke@P6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@ZPEAU1@PEADPEAU2@H@__crt_state_management@@YAHP6AHPEAU_CRT_DOUBLE@@PEADPEAU__crt_locale_pointers@@@Z012@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276772,"/size":104,"@id":"__vcrt_InitializeCriticalSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276936,"/size":68,"@id":"__vcrt_uninitialize_winapi_thunks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134080,"/size":312,"@id":"_d_int"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75136,"/size":240,"@id":"_initterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9632,"/size":16,"@id":"_iswdigit_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359936,"/size":32,"@id":"_o__ismbcgraph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371648,"/size":32,"@id":"_o__wcscoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10020,"/size":44,"@id":"_set_errno_from_matherr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145040,"/size":384,"@id":"_strxfrm_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34160,"/size":529,"@id":"_wcstombs_l_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350035,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t * __ptr64,char const * __ptr64,unsigned __int64),wchar_t * __ptr64,char const * __ptr64,unsigned __int64,unsigned __int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341783,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64),unsigned char * __ptr64,unsigned char const * __ptr64,__crt_locale_pointers * __ptr64,unsigned char * __ptr64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464068,"/size":305,"@id":"common_freopen<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424600,"/size":132,"@id":"get_cached_win_policy<`__acrt_get_windowing_model_policy'::`2'::windowing_model_policy_properties>"}

@@ -19,3 +19,4 @@
 #include "utilities/scoped_global_state_reset.h"
 #include "utilities/HeapManager.h"
 #include "utilities/crt_deferred_errno_cache.h"
+#include "utilities/crt_errno_guard.h"
