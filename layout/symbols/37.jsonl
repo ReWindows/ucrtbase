@@ -1,4 +1,4 @@
-{"/rva":343100,"/size":38,"/vaddr":6442794044,"@id":"??$wrapped_invoke@P6AHPEAK@ZPEAKH@__crt_state_management@@YAHP6AHPEAK@Z0@Z"}
+{"/rva":343116,"/size":38,"/vaddr":6442794060,"@id":"??$wrapped_invoke@P6AHPEAK@ZPEAKH@__crt_state_management@@YAHP6AHPEAK@Z0@Z"}
 {"/rva":94968,"/size":72,"/vaddr":6442545912,"@id":"??$wrapped_invoke@P6AJN@ZNJ@__crt_state_management@@YAJP6AJN@ZN@Z"}
 {"/rva":822848,"/size":0,"/vaddr":6443273792,"@id":"??_C@_15GLJCBFMD@?$AAr?$AAo@"}
 {"/rva":829488,"/size":0,"/vaddr":6443280432,"@id":"??_C@_1HK@POCJMFGK@?$AA?$CI?$AAP?$AAr?$AAe?$AAs?$AAs?$AA?5?$AAR?$AAe?$AAt?$AAr?$AAy?$AA?5?$AAt?$AAo@"}
@@ -8,21 +8,21 @@
 {"/rva":826936,"/size":0,"/vaddr":6443277880,"@id":"??_C@_1M@PBNONODE@?$AAf?$AAa?$AA?9?$AAi?$AAr@"}
 {"/rva":962144,"/size":0,"/vaddr":6443413088,"@id":"?__WinRTOutOfMemoryExceptionCallback@@3P6APEAXXZEA"}
 {"/rva":819664,"/size":0,"/vaddr":6443270608,"@id":"?inf_lowercase@?1???$parse_floating_point_possible_infinity@_WV?$input_adapter_character_source@V?$string_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@_K@__crt_strtox@@YA?AW4floating_point_parse_result@1@AEA_WAEAV?$input_adapter_character_source@V?$string_input_adapter@_W@__crt_stdio_input@@@1@_K@Z@4QB_WB"}
-{"/rva":520192,"/size":0,"/vaddr":6442971136,"@id":"?type_case_n@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
+{"/rva":520208,"/size":0,"/vaddr":6442971152,"@id":"?type_case_n@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
 {"/rva":812120,"/size":0,"/vaddr":6443263064,"@id":"?uppercase@?1???$parse_floating_point_possible_nan_is_ind@_WV?$c_string_character_source@_W@__crt_strtox@@@__crt_strtox@@YA_NAEA_WAEAV?$c_string_character_source@_W@1@@Z@4QB_WB"}
-{"/procedure_size":173,"/rva":433844,"/size":173,"/vaddr":6442884788,"@id":"GetLcidFromLangCountry"}
+{"/procedure_size":173,"/rva":433860,"/size":173,"/vaddr":6442884804,"@id":"GetLcidFromLangCountry"}
 {"/rva":836560,"/size":0,"/vaddr":6443287504,"@id":"__crt_math_float_lgamma_sr06"}
 {"/rva":746752,"/size":0,"/vaddr":6443197696,"@id":"__imp_GetSystemTimeAsFileTime"}
-{"/rva":440640,"/size":32,"/vaddr":6442891584,"@id":"__p__mbcasemap"}
+{"/rva":440656,"/size":32,"/vaddr":6442891600,"@id":"__p__mbcasemap"}
 {"/rva":813944,"/size":0,"/vaddr":6443264888,"@id":"__real@41dfffffffc00000"}
-{"/rva":221864,"/size":36,"/vaddr":6442672808,"@id":"_clrfp"}
-{"/rva":725648,"/size":220,"/vaddr":6443176592,"@id":"_getdiskfree"}
-{"/rva":443520,"/size":48,"/vaddr":6442894464,"@id":"_invalid_parameter_noinfo_noreturn"}
-{"/rva":388512,"/size":0,"/vaddr":6442839456,"@id":"_o__wtoi_l"}
-{"/rva":393568,"/size":32,"/vaddr":6442844512,"@id":"_o_scalblnl"}
-{"/procedure_size":513,"/rva":155248,"/size":513,"/vaddr":6442606192,"@id":"_strupr_s_l_stat"}
-{"/procedure_size":20,"/rva":360685,"/size":20,"/vaddr":6442811629,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(char *,char const *,char const *,char const *,char const *),char *,char const *,char const *,char const *,char const *,void>'::`1'::fin$0"}
-{"/rva":543040,"/size":32,"/vaddr":6442993984,"@id":"cabs"}
-{"/rva":556416,"/size":224,"/vaddr":6443007360,"@id":"cpowl"}
+{"/rva":221880,"/size":36,"/vaddr":6442672824,"@id":"_clrfp"}
+{"/rva":725664,"/size":220,"/vaddr":6443176608,"@id":"_getdiskfree"}
+{"/rva":443536,"/size":48,"/vaddr":6442894480,"@id":"_invalid_parameter_noinfo_noreturn"}
+{"/rva":388528,"/size":0,"/vaddr":6442839472,"@id":"_o__wtoi_l"}
+{"/rva":393584,"/size":32,"/vaddr":6442844528,"@id":"_o_scalblnl"}
+{"/procedure_size":513,"/rva":155264,"/size":513,"/vaddr":6442606208,"@id":"_strupr_s_l_stat"}
+{"/procedure_size":20,"/rva":360701,"/size":20,"/vaddr":6442811645,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(char *,char const *,char const *,char const *,char const *),char *,char const *,char const *,char const *,char const *,void>'::`1'::fin$0"}
+{"/rva":543056,"/size":32,"/vaddr":6442994000,"@id":"cabs"}
+{"/rva":556432,"/size":224,"/vaddr":6443007376,"@id":"cpowl"}
 {"/rva":32464,"/size":128,"/vaddr":6442483408,"@id":"fwrite"}
-{"/procedure_size":69,"/rva":582420,"/size":69,"/vaddr":6443033364,"@id":"get_acsize"}
+{"/procedure_size":69,"/rva":582436,"/size":69,"/vaddr":6443033380,"@id":"get_acsize"}
