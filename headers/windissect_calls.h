@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 4126938531U || rva >= image_size) return nullptr;
+if (live_timestamp != 159152460U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "8d94bc5dc3d9d01058bb5f7fd05d851ee02974ece4fd0c8f19e92f96507a544a"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "4b7d70e3bd0937d5ff0a3bdda6b8679f474210e01dfa8ba7ac1f8613a0fbc5e4"; }
 
 // RVA 0x160C; ??$__acrt_convert_wcs_mbs_cp@D_WV<lambda_7c9dea7b4ca7285d2cdb541a38da6275>@@U__crt_win32_buffer_internal_dynamic_resizing@@@@YAHQEBDAEAV?$__crt_win32_buffer@_WU__crt_win32_buffer_internal_dynamic_resizing@@@@AEBV<lambda_7c9dea7b4ca7285d2cdb541a38da6275>@@I@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global___acrt_convert_wcs_mbs_cp_char__wchar_t__class__lambda_7c9dea7b4ca7285d2_1b77172cd6760f0a(const void* p0, void* p1, const void* p2, std::uint32_t p3) {

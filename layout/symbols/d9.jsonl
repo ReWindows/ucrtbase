@@ -39,6 +39,6 @@
 {"/procedure_size":20,"/rva":351037,"/size":20,"/vaddr":6442801981,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * (__cdecl*)(wchar_t *),wchar_t *,wchar_t *>'::`1'::fin$0"}
 {"/rva":616960,"/size":112,"/vaddr":6443067904,"@id":"casinf"}
 {"/procedure_size":409,"/rva":605092,"/size":409,"/vaddr":6443056036,"@id":"common_refill_and_read_nolock<wchar_t>"}
-{"/procedure_size":81,"/rva":113264,"/size":81,"/vaddr":6442564208,"@id":"exit_or_terminate_process"}
+{"/procedure_size":81,"/rva":113352,"/size":81,"/vaddr":6442564296,"@id":"exit_or_terminate_process"}
 {"/procedure_size":157,"/rva":677772,"/size":157,"/vaddr":6443128716,"@id":"fperrraise_with"}
 {"/rva":194224,"/size":256,"/vaddr":6442645168,"@id":"wcsncat_s"}
