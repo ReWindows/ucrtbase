@@ -2,7 +2,7 @@
 {"/rva":338928,"/size":74,"/vaddr":6442789872,"@id":"??$wrapped_invoke@P6AJPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@ZPEB_WPEAPEA_WHPEAU1@J@__crt_state_management@@YAJP6AJPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@Z01H2@Z"}
 {"/rva":809724,"/size":0,"/vaddr":6443260668,"@id":"??_C@_04PDIFKINK@acos?$AA@"}
 {"/rva":805032,"/size":0,"/vaddr":6443255976,"@id":"??_C@_06FIEBOLOH@Line?3?5?$AA@"}
-{"/rva":782104,"/size":0,"/vaddr":6443233048,"@id":"??_C@_0BL@CNOONJFP@?$GAplacement?5delete?5closure?8?$AA@"}
+{"/rva":782120,"/size":0,"/vaddr":6443233064,"@id":"??_C@_0BL@CNOONJFP@?$GAplacement?5delete?5closure?8?$AA@"}
 {"/rva":805668,"/size":0,"/vaddr":6443256612,"@id":"?inf_lowercase@?1???$parse_floating_point_possible_infinity@DV?$c_string_character_source@D@__crt_strtox@@PEBD@__crt_strtox@@YA?AW4floating_point_parse_result@1@AEADAEAV?$c_string_character_source@D@1@PEBD@Z@4QBDB"}
 {"/procedure_size":193,"/rva":223828,"/size":193,"/vaddr":6442674772,"@id":"CatchIt"}
 {"/rva":227568,"/size":80,"/vaddr":6442678512,"@id":"__CxxDetectRethrow"}
@@ -22,7 +22,7 @@
 {"/procedure_size":52,"/rva":269430,"/size":52,"/vaddr":6442720374,"@id":"_read$fin$0"}
 {"/rva":436208,"/size":64,"/vaddr":6442887152,"@id":"_wcreat"}
 {"/rva":138832,"/size":160,"/vaddr":6442589776,"@id":"_wcsnicoll"}
-{"/procedure_size":20,"/rva":350623,"/size":20,"/vaddr":6442801567,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64,__int64>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":350959,"/size":20,"/vaddr":6442801903,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64,__int64>'::`1'::fin$0"}
 {"/procedure_size":237,"/rva":414816,"/size":237,"/vaddr":6442865760,"@id":"common_fstat<_stat32>"}
 {"/procedure_size":258,"/rva":446112,"/size":258,"/vaddr":6442897056,"@id":"common_show_message_box<char>"}
 {"/rva":568240,"/size":48,"/vaddr":6443019184,"@id":"conjl"}

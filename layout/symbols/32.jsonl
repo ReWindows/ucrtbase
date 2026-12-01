@@ -4,7 +4,7 @@
 {"/rva":334604,"/size":0,"/vaddr":6442785548,"@id":"??$wrapped_invoke@P6AHPEBDPEAU__crt_locale_pointers@@@ZPEBDPEAU1@H@__crt_state_management@@YAHP6AHPEBDPEAU__crt_locale_pointers@@@Z01@Z"}
 {"/rva":339028,"/size":53,"/vaddr":6442789972,"@id":"??$wrapped_invoke@P6AJPEB_WPEAU__crt_locale_pointers@@@ZPEB_WPEAU1@J@__crt_state_management@@YAJP6AJPEB_WPEAU__crt_locale_pointers@@@Z01@Z"}
 {"/rva":347576,"/size":40,"/vaddr":6442798520,"@id":"??$wrapped_invoke@P6APEA_WPEB_J@ZPEB_JPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEB_J@Z0@Z"}
-{"/rva":782760,"/size":0,"/vaddr":6443233704,"@id":"??_C@_08GHMPAG@__pascal?$AA@"}
+{"/rva":782776,"/size":0,"/vaddr":6443233720,"@id":"??_C@_08GHMPAG@__pascal?$AA@"}
 {"/rva":796968,"/size":0,"/vaddr":6443247912,"@id":"??_C@_1BM@NNCFBAEE@?$AAi?$AAt?$AAa?$AAl?$AAi?$AAa?$AAn?$AA?9?$AAs?$AAw?$AAi?$AAs?$AAs?$AA?$AA@"}
 {"/rva":802840,"/size":0,"/vaddr":6443253784,"@id":"??_C@_1M@FAPLLOPF@?$AAg?$AAl?$AA?9?$AAe?$AAs?$AA?$AA@"}
 {"/rva":803864,"/size":0,"/vaddr":6443254808,"@id":"??_C@_1M@MPNDHLFK@?$AAs?$AAw?$AA?9?$AAk?$AAe?$AA?$AA@"}
@@ -19,7 +19,7 @@
 {"/rva":541280,"/size":48,"/vaddr":6442992224,"@id":"_strtime"}
 {"/rva":541424,"/size":16,"/vaddr":6442992368,"@id":"_timespec64_get"}
 {"/rva":699568,"/size":32,"/vaddr":6443150512,"@id":"_wgetdcwd"}
-{"/procedure_size":20,"/rva":341971,"/size":20,"/vaddr":6442792915,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(long double,long double,long double),long double,long double,long double,long double>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":342063,"/size":20,"/vaddr":6442793007,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(long double,long double,long double),long double,long double,long double,long double>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":352924,"/size":20,"/vaddr":6442803868,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char32_t * __ptr64,char const * __ptr64,unsigned __int64,_Mbstatet * __ptr64),char32_t * __ptr64,char const * __ptr64,unsigned __int64,_Mbstatet * __ptr64,unsigned __int64>'::`1'::fin$0"}
 {"/rva":21344,"/size":160,"/vaddr":6442472288,"@id":"fread_s"}
 {"/rva":262832,"/size":336,"/vaddr":6442713776,"@id":"strrchr"}
