@@ -1,24 +1,24 @@
-{"/rva":349328,"/size":52,"/vaddr":6442800272,"@id":"??$wrapped_invoke@P6AH_JH@Z_JHH@__crt_state_management@@YAHP6AH_JH@Z0H@Z"}
-{"/rva":353728,"/size":65,"/vaddr":6442804672,"@id":"??$wrapped_invoke@P6ANPEBDPEAU__crt_locale_pointers@@@ZPEBDPEAU1@N@__crt_state_management@@YANP6ANPEBDPEAU__crt_locale_pointers@@@Z01@Z"}
+{"/rva":349344,"/size":52,"/vaddr":6442800288,"@id":"??$wrapped_invoke@P6AH_JH@Z_JHH@__crt_state_management@@YAHP6AH_JH@Z0H@Z"}
+{"/rva":353744,"/size":65,"/vaddr":6442804688,"@id":"??$wrapped_invoke@P6ANPEBDPEAU__crt_locale_pointers@@@ZPEBDPEAU1@N@__crt_state_management@@YANP6ANPEBDPEAU__crt_locale_pointers@@@Z01@Z"}
 {"/rva":807072,"/size":0,"/vaddr":6443258016,"@id":"??_C@_02EHCHHCKH@?$DM?$DN@"}
 {"/rva":807148,"/size":0,"/vaddr":6443258092,"@id":"??_C@_02MHEGNOJ@?$FO?$DN@"}
 {"/rva":806168,"/size":0,"/vaddr":6443257112,"@id":"??_C@_04KGLCPMCP@log2@"}
 {"/rva":808368,"/size":0,"/vaddr":6443259312,"@id":"??_C@_0BN@MECKDCOJ@?5Class?5Hierarchy?5Descriptor?8@"}
 {"/rva":808792,"/size":0,"/vaddr":6443259736,"@id":"??_C@_0CB@KJDOOODE@?$GAlocal?5static?5destructor?5helper@"}
 {"/rva":826160,"/size":0,"/vaddr":6443277104,"@id":"??_C@_1M@PCMGMCGC@?$AAb?$AAg?$AA?9?$AAb?$AAg@"}
-{"/rva":508460,"/size":376,"/vaddr":6442959404,"@id":"?state_case_size@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
-{"/rva":524080,"/size":304,"/vaddr":6442975024,"@id":"?write_stored_string_tchar@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_ND@Z"}
+{"/rva":508476,"/size":376,"/vaddr":6442959420,"@id":"?state_case_size@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
+{"/rva":524096,"/size":304,"/vaddr":6442975040,"@id":"?write_stored_string_tchar@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_ND@Z"}
 {"/rva":88800,"/size":12,"/vaddr":6442539744,"@id":"_Getdays"}
 {"/rva":746800,"/size":0,"/vaddr":6443197744,"@id":"__imp_FileTimeToSystemTime"}
 {"/rva":840800,"/size":0,"/vaddr":6443291744,"@id":"__real@3c085413"}
 {"/rva":789880,"/size":0,"/vaddr":6443240824,"@id":"__real@3f0951665d321061"}
 {"/rva":842520,"/size":0,"/vaddr":6443293464,"@id":"__real@c044000000000000"}
-{"/rva":661376,"/size":16,"/vaddr":6443112320,"@id":"_filelength"}
-{"/rva":707200,"/size":224,"/vaddr":6443158144,"@id":"_mbschr_l"}
-{"/rva":365920,"/size":48,"/vaddr":6442816864,"@id":"_o___conio_common_vcprintf_p"}
-{"/rva":380384,"/size":32,"/vaddr":6442831328,"@id":"_o__mbsstr_l"}
-{"/rva":381760,"/size":32,"/vaddr":6442832704,"@id":"_o__read"}
-{"/rva":390048,"/size":32,"/vaddr":6442840992,"@id":"_o_ferror"}
+{"/rva":661392,"/size":16,"/vaddr":6443112336,"@id":"_filelength"}
+{"/rva":707216,"/size":224,"/vaddr":6443158160,"@id":"_mbschr_l"}
+{"/rva":365936,"/size":48,"/vaddr":6442816880,"@id":"_o___conio_common_vcprintf_p"}
+{"/rva":380400,"/size":32,"/vaddr":6442831344,"@id":"_o__mbsstr_l"}
+{"/rva":381776,"/size":32,"/vaddr":6442832720,"@id":"_o__read"}
+{"/rva":390064,"/size":32,"/vaddr":6442841008,"@id":"_o_ferror"}
 {"/rva":97248,"/size":36,"/vaddr":6442548192,"@id":"_o_wcsftime"}
-{"/procedure_size":20,"/rva":337126,"/size":20,"/vaddr":6442788070,"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(double *,long),double *,long,short>'::`1'::fin$0"}
-{"/procedure_size":29,"/rva":684885,"/size":29,"/vaddr":6443135829,"@id":"`common_putenv<char>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":337142,"/size":20,"/vaddr":6442788086,"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(double *,long),double *,long,short>'::`1'::fin$0"}
+{"/procedure_size":29,"/rva":684901,"/size":29,"/vaddr":6443135845,"@id":"`common_putenv<char>'::`1'::fin$0"}
