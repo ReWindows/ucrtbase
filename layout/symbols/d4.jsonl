@@ -8,15 +8,15 @@
 {"/rva":697368,"/size":0,"/vaddr":6443148312,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":814156,"/size":0,"/vaddr":6443265100,"@id":"__real@3bd07f1f"}
 {"/rva":741408,"/size":0,"/vaddr":6443192352,"@id":"__real@43d0dc0000000000"}
-{"/rva":359152,"/size":16,"/vaddr":6442810096,"@id":"_findfirst64"}
-{"/rva":435488,"/size":592,"/vaddr":6442886432,"@id":"_fread_nolock_s"}
-{"/rva":529872,"/size":220,"/vaddr":6442980816,"@id":"_get_tzname"}
+{"/rva":359088,"/size":16,"/vaddr":6442810032,"@id":"_findfirst64"}
+{"/rva":435440,"/size":592,"/vaddr":6442886384,"@id":"_fread_nolock_s"}
+{"/rva":529408,"/size":220,"/vaddr":6442980352,"@id":"_get_tzname"}
 {"/rva":131908,"/size":316,"/vaddr":6442582852,"@id":"_handle_errorf"}
-{"/rva":671280,"/size":16,"/vaddr":6443122224,"@id":"_ismbcupper"}
+{"/rva":671296,"/size":16,"/vaddr":6443122240,"@id":"_ismbcupper"}
 {"/rva":306432,"/size":32,"/vaddr":6442757376,"@id":"_o__mbccpy"}
 {"/rva":312208,"/size":32,"/vaddr":6442763152,"@id":"_o__rmtmp"}
 {"/rva":319728,"/size":32,"/vaddr":6442770672,"@id":"_o__wunlink"}
-{"/rva":321808,"/size":32,"/vaddr":6442772752,"@id":"_o_fmaf"}
-{"/procedure_size":20,"/rva":280011,"/size":20,"/vaddr":6442730955,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,long double),double,long double,double>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":263439,"/size":20,"/vaddr":6442714383,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 * __ptr64),int,__utimbuf64 * __ptr64,int>'::`1'::fin$0"}
+{"/rva":321840,"/size":32,"/vaddr":6442772784,"@id":"_o_fmaf"}
+{"/procedure_size":20,"/rva":280223,"/size":20,"/vaddr":6442731167,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,long double),double,long double,double>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":263535,"/size":20,"/vaddr":6442714479,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 * __ptr64),int,__utimbuf64 * __ptr64,int>'::`1'::fin$0"}
 {"/rva":73568,"/size":32,"/vaddr":6442524512,"@id":"isdigit"}
