@@ -8,15 +8,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":296624,"/size":64,"@id":"_o___stdio_common_vswprintf_p"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318528,"/size":32,"@id":"_o__wputenv"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318928,"/size":32,"@id":"_o__wspawnv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322912,"/size":32,"@id":"_o_isalpha"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322880,"/size":32,"@id":"_o_isalpha"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408880,"/size":560,"@id":"_seh_filter_exe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517456,"/size":16,"@id":"_wasctime_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518560,"/size":16,"@id":"_wasctime_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265657,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char * __ptr64,unsigned __int64,long const * __ptr64),char * __ptr64,unsigned __int64,long const * __ptr64,int>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266026,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char * __ptr64,wchar_t,__crt_locale_pointers * __ptr64),char * __ptr64,wchar_t,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289310,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(char const * __ptr64,char const * __ptr64,char * __ptr64),char const * __ptr64,char const * __ptr64,char * __ptr64,void>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287624,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(tm const * __ptr64),tm const * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555712,"/size":16,"@id":"cimag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556544,"/size":560,"@id":"clog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556816,"/size":16,"@id":"cimag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557648,"/size":560,"@id":"clog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328332,"/size":140,"@id":"common_atodbl_l<float,char>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658052,"/size":277,"@id":"construct_command_line<wchar_t>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649616,"/size":16,"@id":"getenv"}
