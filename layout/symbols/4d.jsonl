@@ -1,4 +1,4 @@
-{"/rva":429632,"/size":732,"/vaddr":6442880576,"@id":"??$__acrt_stdio_parse_mode@_W@@YA?AU__acrt_stdio_stream_mode@@QEB_W@Z"}
+{"/rva":429648,"/size":732,"/vaddr":6442880592,"@id":"??$__acrt_stdio_parse_mode@_W@@YA?AU__acrt_stdio_stream_mode@@QEB_W@Z"}
 {"/rva":262456,"/size":73,"/vaddr":6442713400,"@id":"??$wrapped_invoke@P6AHGG@ZGGH@__crt_state_management@@YAHP6AHGG@ZGG@Z"}
 {"/rva":266728,"/size":0,"/vaddr":6442717672,"@id":"??$wrapped_invoke@P6AHPEAH@ZPEAHH@__crt_state_management@@YAHP6AHPEAH@Z0@Z"}
 {"/rva":266728,"/size":0,"/vaddr":6442717672,"@id":"??$wrapped_invoke@P6AH_J@Z_JH@__crt_state_management@@YAHP6AH_J@Z0@Z"}
@@ -21,13 +21,13 @@
 {"/rva":320656,"/size":32,"/vaddr":6442771600,"@id":"_o_ceilf"}
 {"/rva":324496,"/size":32,"/vaddr":6442775440,"@id":"_o_mbstowcs"}
 {"/rva":401040,"/size":243,"/vaddr":6442851984,"@id":"_open_osfhandle"}
-{"/rva":533584,"/size":42,"/vaddr":6442984528,"@id":"_tzset"}
-{"/rva":662640,"/size":64,"/vaddr":6443113584,"@id":"_wspawnlp"}
+{"/rva":533088,"/size":42,"/vaddr":6442984032,"@id":"_tzset"}
+{"/rva":662656,"/size":64,"/vaddr":6443113600,"@id":"_wspawnlp"}
 {"/procedure_size":20,"/rva":220526,"/size":20,"/vaddr":6442671470,"@id":"`__crt_state_management::wrapped_invoke<lconv * __ptr64 (__cdecl*)(void),lconv * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":278269,"/size":20,"/vaddr":6442729213,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(long double,int),long double,int,long double>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":294414,"/size":20,"/vaddr":6442745358,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(wchar_t * __ptr64,__crt_locale_pointers * __ptr64),wchar_t * __ptr64,__crt_locale_pointers * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
-{"/procedure_size":81,"/rva":665816,"/size":81,"/vaddr":6443116760,"@id":"accumulate_inheritable_handles"}
-{"/rva":558832,"/size":96,"/vaddr":6443009776,"@id":"clog10l"}
-{"/procedure_size":349,"/rva":417068,"/size":349,"/vaddr":6442868012,"@id":"common_configure_argv<wchar_t>"}
-{"/procedure_size":277,"/rva":513916,"/size":277,"/vaddr":6442964860,"@id":"common_flush_and_write_nolock<wchar_t>"}
+{"/procedure_size":81,"/rva":665832,"/size":81,"/vaddr":6443116776,"@id":"accumulate_inheritable_handles"}
+{"/rva":558336,"/size":96,"/vaddr":6443009280,"@id":"clog10l"}
+{"/procedure_size":349,"/rva":417084,"/size":349,"/vaddr":6442868028,"@id":"common_configure_argv<wchar_t>"}
+{"/procedure_size":277,"/rva":513420,"/size":277,"/vaddr":6442964364,"@id":"common_flush_and_write_nolock<wchar_t>"}
 {"/procedure_size":143,"/rva":10712,"/size":143,"/vaddr":6442461656,"@id":"common_xtox<unsigned __int64,wchar_t>"}
