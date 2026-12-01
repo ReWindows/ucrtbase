@@ -19,5 +19,7 @@
 #include "utilities/scoped_global_state_reset.h"
 #include "utilities/HeapManager.h"
 #include "utilities/crt_deferred_errno_cache.h"
+#include "utilities/crt_errno_guard.h"
+#include "utilities/crt_scoped_get_last_error_reset.h"
 #include "utilities/crt_win32_buffer_internal_dynamic_resizing.h"
 #include "utilities/crt_win32_buffer_public_dynamic_resizing.h"
