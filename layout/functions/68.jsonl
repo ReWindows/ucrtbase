@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181496,"/size":56,"@id":"?__construct_from_string_literal@bad_typeid@std@@SA?AV12@QEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214616,"/size":64,"@id":"__vcrt_uninitialize_locks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374700,"/size":516,"@id":"_aligned_offset_realloc_base"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607888,"/size":128,"@id":"_cgetws"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608320,"/size":128,"@id":"_cgetws"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305712,"/size":32,"@id":"_o__localtime64_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316272,"/size":32,"@id":"_o__wcslwr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316304,"/size":32,"@id":"_o__wcslwr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23456,"/size":32,"@id":"_o_wcscpy_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84240,"/size":144,"@id":"_wcsicmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291347,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(wchar_t const * __ptr64,_wfinddata32_t * __ptr64),wchar_t const * __ptr64,_wfinddata32_t * __ptr64,__int64>'::`1'::fin$0"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":261886,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(long double * __ptr64,long),long double * __ptr64,long,short>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261003,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(short * __ptr64,double * __ptr64),short * __ptr64,double * __ptr64,short>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277098,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned int (__cdecl*)(unsigned char const * __ptr64),unsigned char const * __ptr64,unsigned int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543744,"/size":688,"@id":"cacos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544176,"/size":688,"@id":"cacos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407716,"/size":283,"@id":"common_show_message_box<wchar_t>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439616,"/size":12,"@id":"ftell"}

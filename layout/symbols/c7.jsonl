@@ -9,7 +9,7 @@
 {"/rva":774248,"/size":0,"/vaddr":6443225192,"@id":"?lowercase@?2???$parse_floating_point_possible_nan@_WV?$c_string_character_source@_W@__crt_strtox@@PEB_W@__crt_strtox@@YA?AW4floating_point_parse_result@1@AEA_WAEAV?$c_string_character_source@_W@1@PEB_W@Z@4QB_WB"}
 {"/rva":467636,"/size":92,"/vaddr":6442918580,"@id":"?process_string_specifier@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NW4conversion_mode@2@@Z"}
 {"/rva":468372,"/size":192,"/vaddr":6442919316,"@id":"?scan_optional_field_width@?$format_string_parser@D@__crt_stdio_input@@AEAA_NXZ"}
-{"/rva":621760,"/size":0,"/vaddr":6443072704,"@id":"?validate_and_store_parameter_data@?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@AEAA_NAEAUparameter_data@12@W4parameter_type@12@DW4length_modifier@2@@Z"}
+{"/rva":622268,"/size":0,"/vaddr":6443073212,"@id":"?validate_and_store_parameter_data@?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@AEAA_NAEAUparameter_data@12@W4parameter_type@12@DW4length_modifier@2@@Z"}
 {"/rva":260720,"/size":76,"/vaddr":6442711664,"@id":"?write_character@?$string_output_adapter@D@__crt_stdio_output@@QEBA_NDQEAH@Z"}
 {"/procedure_size":29,"/rva":219462,"/size":29,"/vaddr":6442670406,"@id":"__acrt_update_thread_multibyte_data$fin$0"}
 {"/rva":697304,"/size":0,"/vaddr":6443148248,"@id":"__imp_GetExitCodeProcess"}
@@ -23,7 +23,7 @@
 {"/rva":295200,"/size":32,"/vaddr":6442746144,"@id":"_o___daylight"}
 {"/rva":22864,"/size":20,"/vaddr":6442473808,"@id":"_o___pctype_func"}
 {"/rva":305296,"/size":32,"/vaddr":6442756240,"@id":"_o__ldexp"}
-{"/rva":326896,"/size":32,"/vaddr":6442777840,"@id":"_o_strtoll"}
+{"/rva":314320,"/size":32,"/vaddr":6442765264,"@id":"_o_strtoll"}
 {"/rva":645472,"/size":12,"/vaddr":6443096416,"@id":"_wpopen"}
 {"/rva":373504,"/size":16,"/vaddr":6442824448,"@id":"_wstat64"}
 {"/procedure_size":44,"/rva":218882,"/size":44,"/vaddr":6442669826,"@id":"`__crt_seh_guarded_call<void>::operator()<<lambda_99476a1ad63dd22509b5d3e65b0ffc95>,<lambda_ad1ced32f4ac17aa236e5ef05d6b3b7c> & __ptr64,<lambda_f7424dd8d45958661754dc4f2697e9c3> >'::`1'::fin$0"}

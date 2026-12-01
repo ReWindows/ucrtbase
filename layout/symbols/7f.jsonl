@@ -10,7 +10,7 @@
 {"/rva":771392,"/size":0,"/vaddr":6443222336,"@id":"??_C@_08INEPGKHH@No?5error?$AA@"}
 {"/rva":762496,"/size":0,"/vaddr":6443213440,"@id":"??_C@_09IFJBGAPI@__stdcall?$AA@"}
 {"/rva":171056,"/size":160,"/vaddr":6442622000,"@id":"?__SehTransFilter@@YAHPEAU_EXCEPTION_POINTERS@@PEAUEHExceptionRecord@@PEA_KPEAU_CONTEXT@@PEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@PEAH@Z"}
-{"/rva":619900,"/size":0,"/vaddr":6443070844,"@id":"?type_case_a@?$output_processor@_WV?$console_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
+{"/rva":620876,"/size":0,"/vaddr":6443071820,"@id":"?type_case_a@?$output_processor@_WV?$console_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
 {"/rva":862840,"/size":0,"/vaddr":6443313784,"@id":"_CT??_R0?AV__non_rtti_object@std@@@8??0__non_rtti_object@std@@QEAA@AEBV01@@Z24"}
 {"/procedure_size":85,"/rva":40032,"/size":85,"/vaddr":6442490976,"@id":"__crt_state_management::leave_os_call"}
 {"/rva":814640,"/size":0,"/vaddr":6443265584,"@id":"__real@3f51de97c5b063b2"}
@@ -18,8 +18,8 @@
 {"/rva":682400,"/size":16,"/vaddr":6443133344,"@id":"_mbsncpy"}
 {"/rva":299280,"/size":32,"/vaddr":6442750224,"@id":"_o__expand"}
 {"/rva":304304,"/size":32,"/vaddr":6442755248,"@id":"_o__ismbcl1_l"}
-{"/rva":316208,"/size":32,"/vaddr":6442767152,"@id":"_o__wcsicoll"}
-{"/rva":326064,"/size":0,"/vaddr":6442777008,"@id":"_o_scalbln"}
+{"/rva":316240,"/size":32,"/vaddr":6442767184,"@id":"_o__wcsicoll"}
+{"/rva":326096,"/size":0,"/vaddr":6442777040,"@id":"_o_scalbln"}
 {"/rva":9376,"/size":12,"/vaddr":6442460320,"@id":"_recalloc"}
 {"/procedure_size":20,"/rva":273037,"/size":20,"/vaddr":6442723981,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,_stat64 * __ptr64),char const * __ptr64,_stat64 * __ptr64,int>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":274465,"/size":20,"/vaddr":6442725409,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,_iobuf * __ptr64),wchar_t const * __ptr64,_iobuf * __ptr64,int>'::`1'::fin$0"}

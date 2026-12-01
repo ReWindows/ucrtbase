@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196060,"/size":1236,"@id":"?getFunctionIndirectType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216768,"/size":80,"@id":"_FindPESection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65168,"/size":400,"@id":"_W_Getmonths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177984,"/size":100,"@id":"__GetPlatformExceptionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177952,"/size":100,"@id":"__GetPlatformExceptionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156752,"/size":32,"@id":"_cos_special"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144228,"/size":5148,"@id":"_fpieee_flt_simd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534112,"/size":16,"@id":"_futime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534544,"/size":16,"@id":"_futime64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409456,"/size":16,"@id":"_getpid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669568,"/size":32,"@id":"_ismbbpunct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297424,"/size":32,"@id":"_o__atoi64_l"}
@@ -16,9 +16,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":433664,"/size":16,"@id":"_putc_nolock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376144,"/size":79,"@id":"_query_new_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640656,"/size":56,"@id":"_ungetwch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528512,"/size":48,"@id":"_wstrtime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528944,"/size":48,"@id":"_wstrtime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292498,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char * __ptr64,unsigned __int64,char const * __ptr64,tm const * __ptr64,void * __ptr64),char * __ptr64,unsigned __int64,char const * __ptr64,tm const * __ptr64,void * __ptr64,unsigned __int64>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356872,"/size":292,"@id":"common_find_next_wide<_wfinddata32_t>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59120,"/size":313,"@id":"create_environment<char>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425428,"/size":40,"@id":"fwprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516448,"/size":80,"@id":"rand_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516880,"/size":80,"@id":"rand_s"}

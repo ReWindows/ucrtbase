@@ -8,8 +8,8 @@
 {"/rva":778696,"/size":0,"/vaddr":6443229640,"@id":"??_C@_15HIEBHAIO@?$AAn?$AAz?$AA?$AA@"}
 {"/rva":768848,"/size":0,"/vaddr":6443219792,"@id":"??_C@_1BC@IEBCMHCM@?$AAM?$AAM?$AA?1?$AAd?$AAd?$AA?1?$AAy?$AAy?$AA?$AA@"}
 {"/rva":190256,"/size":196,"/vaddr":6442641200,"@id":"?getBasedType@UnDecorator@@CA?AVDName@@XZ"}
-{"/rva":636676,"/size":256,"/vaddr":6443087620,"@id":"?process_conversion_specifier@?$input_processor@_WV?$console_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"}
-{"/rva":493688,"/size":0,"/vaddr":6442944632,"@id":"?type_case_a@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
+{"/rva":636868,"/size":256,"/vaddr":6443087812,"@id":"?process_conversion_specifier@?$input_processor@_WV?$console_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"}
+{"/rva":620488,"/size":0,"/vaddr":6443071432,"@id":"?type_case_a@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
 {"/rva":696800,"/size":0,"/vaddr":6443147744,"@id":"__imp_HeapValidate"}
 {"/rva":114848,"/size":17,"/vaddr":6442565792,"@id":"__int_addss"}
 {"/rva":697808,"/size":0,"/vaddr":6443148752,"@id":"__xp_z"}
@@ -17,9 +17,9 @@
 {"/rva":684544,"/size":32,"/vaddr":6443135488,"@id":"_mbsnset_s"}
 {"/rva":87136,"/size":288,"/vaddr":6442538080,"@id":"_wcsnicmp_l"}
 {"/rva":661216,"/size":52,"/vaddr":6443112160,"@id":"_wspawnle"}
-{"/procedure_size":20,"/rva":281337,"/size":20,"/vaddr":6442732281,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(__int64,__int64),__int64,__int64,double>'::`1'::fin$0"}
-{"/rva":540592,"/size":0,"/vaddr":6442991536,"@id":"asinh"}
-{"/procedure_size":134,"/rva":533952,"/size":134,"/vaddr":6442984896,"@id":"common_utime<__int64,wchar_t,__utimbuf64>"}
+{"/procedure_size":20,"/rva":281213,"/size":20,"/vaddr":6442732157,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(__int64,__int64),__int64,__int64,double>'::`1'::fin$0"}
+{"/rva":541024,"/size":0,"/vaddr":6442991968,"@id":"asinh"}
+{"/procedure_size":134,"/rva":534384,"/size":134,"/vaddr":6442985328,"@id":"common_utime<__int64,wchar_t,__utimbuf64>"}
 {"/rva":127824,"/size":664,"/vaddr":6442578768,"@id":"coshf"}
-{"/rva":592304,"/size":384,"/vaddr":6443043248,"@id":"nexttowardl"}
+{"/rva":592736,"/size":384,"/vaddr":6443043680,"@id":"nexttowardl"}
 {"/rva":12176,"/size":16,"/vaddr":6442463120,"@id":"wcstold"}
