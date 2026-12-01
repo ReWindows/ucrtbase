@@ -1,8 +1,10 @@
 {"@id":"??$parse_floating_point_possible_infinity@DV?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@_K@__crt_strtox@@YA?AW4floating_point_parse_result@0@AEADAEAV?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@0@_K@Z","symbol_ids":["??$parse_floating_point_possible_infinity@DV?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@_K@__crt_strtox@@YA?AW4floating_point_parse_result@0@AEADAEAV?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@0@_K@Z"]}
 {"@id":"??$wrapped_invoke@P6AIII@ZIII@__crt_state_management@@YAIP6AIII@ZII@Z","symbol_ids":["??$wrapped_invoke@P6AIII@ZIII@__crt_state_management@@YAIP6AIII@ZII@Z"]}
 {"@id":"??$write_multiple_characters@V?$stream_output_adapter@D@__crt_stdio_output@@D@__crt_stdio_output@@YAXAEBV?$stream_output_adapter@D@0@DHQEAH@Z","symbol_ids":["??$write_multiple_characters@V?$stream_output_adapter@D@__crt_stdio_output@@D@__crt_stdio_output@@YAXAEBV?$stream_output_adapter@D@0@DHQEAH@Z"]}
-{"@id":"?write_integer@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_N_K@Z","symbol_ids":["?write_integer@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_N_K@Z"]}
+{"@id":"?write_integer@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_N_K@Z","symbol_ids":["?write_integer@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_N_K@Z","__crt_stdio_input::input_processor<char,__crt_stdio_input::string_input_adapter<char> >::write_integer"]}
+{"@id":"ProcessCodePage","symbol_ids":["ProcessCodePage"]}
 {"@id":"__acrt_iob_func","symbol_ids":["__acrt_iob_func"]}
+{"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_7777bce6b2f8c936911f934f8298dc43>,<lambda_f03950bc5685219e0bcd2087efbe011e> & __ptr64,<lambda_3883c3dff614d5e0c5f61bb1ac94921c> >","symbol_ids":["__crt_seh_guarded_call<int>::operator()<<lambda_7777bce6b2f8c936911f934f8298dc43>,<lambda_f03950bc5685219e0bcd2087efbe011e> & __ptr64,<lambda_3883c3dff614d5e0c5f61bb1ac94921c> >"]}
 {"@id":"__current_exception","symbol_ids":["__current_exception"]}
 {"@id":"__pxcptinfoptrs","symbol_ids":["__pxcptinfoptrs"]}
 {"@id":"_errcode","symbol_ids":["_errcode"]}
@@ -22,3 +24,5 @@
 {"@id":"_stat64","symbol_ids":["_stat64"]}
 {"@id":"_wcsrev","symbol_ids":["_wcsrev"]}
 {"@id":"_wtof_l","symbol_ids":["_wtof_l"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,__utimbuf32 * __ptr64),char const * __ptr64,__utimbuf32 * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,__utimbuf32 * __ptr64),char const * __ptr64,__utimbuf32 * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"initialize_pointers","symbol_ids":["initialize_pointers"]}

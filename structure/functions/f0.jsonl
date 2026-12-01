@@ -21,6 +21,11 @@
 {"@id":"_o_exp2l","symbol_ids":["_o_exp2l"]}
 {"@id":"_o_ungetc","symbol_ids":["_o_ungetc"]}
 {"@id":"_wcstof_l","symbol_ids":["_wcstof_l"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf * __ptr64 * __ptr64,char const * __ptr64,char const * __ptr64),_iobuf * __ptr64 * __ptr64,char const * __ptr64,char const * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf * __ptr64 * __ptr64,char const * __ptr64,char const * __ptr64),_iobuf * __ptr64 * __ptr64,char const * __ptr64,char const * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,_stat64i32 * __ptr64),int,_stat64i32 * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,_stat64i32 * __ptr64),int,_stat64i32 * __ptr64,int>'::`1'::fin$0"]}
 {"@id":"asinhf","symbol_ids":["asinhf"]}
+{"@id":"copy_and_add_argument_to_buffer<char>","symbol_ids":["copy_and_add_argument_to_buffer<char>"]}
+{"@id":"create_thread_parameter","symbol_ids":["create_thread_parameter"]}
 {"@id":"ctanf","symbol_ids":["ctanf"]}
+{"@id":"execute_command<wchar_t>","symbol_ids":["execute_command<wchar_t>"]}
 {"@id":"exp2f","symbol_ids":["exp2f"]}

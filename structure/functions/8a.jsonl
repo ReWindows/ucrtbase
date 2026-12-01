@@ -9,3 +9,6 @@
 {"@id":"_o__read","symbol_ids":["_o__read"]}
 {"@id":"_o_ferror","symbol_ids":["_o_ferror"]}
 {"@id":"_o_wcsftime","symbol_ids":["_o_wcsftime"]}
+{"@id":"`__crt_state_management::wrapped_invoke<char const * __ptr64 (__cdecl*)(__std_type_info_data * __ptr64,__type_info_node * __ptr64),__std_type_info_data * __ptr64,__type_info_node * __ptr64,char const * __ptr64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<char const * __ptr64 (__cdecl*)(__std_type_info_data * __ptr64,__type_info_node * __ptr64),__std_type_info_data * __ptr64,__type_info_node * __ptr64,char const * __ptr64>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<float (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,__crt_locale_pointers * __ptr64),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,__crt_locale_pointers * __ptr64,float>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<float (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,__crt_locale_pointers * __ptr64),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,__crt_locale_pointers * __ptr64,float>'::`1'::fin$0"]}
+{"@id":"`common_putenv<char>'::`1'::fin$0","symbol_ids":["`common_putenv<char>'::`1'::fin$0"]}
