@@ -1,11 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":267764,"/size":64,"@id":"??$wrapped_invoke@P6AHPEAK@ZPEAKH@__crt_state_management@@YAHP6AHPEAK@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376844,"/size":352,"@id":"__acrt_copy_to_char"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635556,"/size":67,"@id":"<lambda_24cc2f6e3d3969acedbcd9d09e96fe42>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267640,"/size":38,"@id":"??$wrapped_invoke@P6AHPEAK@ZPEAKH@__crt_state_management@@YAHP6AHPEAK@Z0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382452,"/size":173,"@id":"GetLcidFromLangCountry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376844,"/size":276,"@id":"__acrt_copy_to_char"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407360,"/size":16,"@id":"__p__mbcasemap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150140,"/size":36,"@id":"_clrfp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690896,"/size":1360,"@id":"_getdiskfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690896,"/size":216,"@id":"_getdiskfree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410432,"/size":48,"@id":"_invalid_parameter_noinfo_noreturn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319680,"/size":32,"@id":"_o__wtoi_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326096,"/size":32,"@id":"_o_scalblnl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543984,"/size":32,"@id":"cabs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559600,"/size":224,"@id":"cpowl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440368,"/size":912,"@id":"fwrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319728,"/size":32,"@id":"_o__wtoi_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326128,"/size":32,"@id":"_o_scalblnl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82048,"/size":549,"@id":"_strupr_s_l_stat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285810,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void * __ptr64 (__cdecl*)(void const * __ptr64,void const * __ptr64,unsigned int * __ptr64,unsigned int,int (__cdecl*)(void const * __ptr64,void const * __ptr64)),void const * __ptr64,void const * __ptr64,unsigned int * __ptr64,unsigned int,int (__cdecl*)(void const * __ptr64,void const * __ptr64),void * __ptr64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544576,"/size":32,"@id":"cabs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560192,"/size":224,"@id":"cpowl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440368,"/size":132,"@id":"fwrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584288,"/size":73,"@id":"get_acsize"}

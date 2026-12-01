@@ -8,3 +8,6 @@
 {"@id":"_o_islower","symbol_ids":["_o_islower"]}
 {"@id":"_o_logf","symbol_ids":["_o_logf"]}
 {"@id":"_strlwr","symbol_ids":["_strlwr"]}
+{"@id":"common_timespec_get<_timespec64>","symbol_ids":["common_timespec_get<_timespec64>"]}
+{"@id":"set_cwd_environment_variable<wchar_t>","symbol_ids":["set_cwd_environment_variable<wchar_t>"]}
+{"@id":"set_variable_in_other_environment<wchar_t>","symbol_ids":["set_variable_in_other_environment<wchar_t>"]}

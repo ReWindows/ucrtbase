@@ -1,11 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22324,"/size":444,"@id":"?validate_and_update_state_at_end_of_format_string@?$format_validation_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22324,"/size":28,"@id":"?validate_and_update_state_at_end_of_format_string@?$format_validation_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377740,"/size":148,"@id":"__acrt_EnumSystemLocalesEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500768,"/size":144,"@id":"__stdio_common_vfprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501360,"/size":144,"@id":"__stdio_common_vfprintf_p"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374332,"/size":36,"@id":"_aligned_free_base"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441552,"/size":208,"@id":"_getw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441552,"/size":170,"@id":"_getw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303904,"/size":32,"@id":"_o__ismbcblank"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307408,"/size":32,"@id":"_o__mbscoll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310304,"/size":32,"@id":"_o__mbsrev_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316688,"/size":32,"@id":"_o__wcsset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317216,"/size":32,"@id":"_o__wcsupr_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316720,"/size":32,"@id":"_o__wcsset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317248,"/size":32,"@id":"_o__wcsupr_s_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327552,"/size":48,"@id":"_o_wcrtomb_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280561,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(char const * __ptr64,__crt_locale_pointers * __ptr64),char const * __ptr64,__crt_locale_pointers * __ptr64,double>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140992,"/size":20,"@id":"bp8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430732,"/size":30,"@id":"fflush$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426160,"/size":84,"@id":"is_managed_app"}

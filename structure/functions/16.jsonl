@@ -13,3 +13,8 @@
 {"@id":"_o__set_doserrno","symbol_ids":["_o__set_doserrno"]}
 {"@id":"_o_free","symbol_ids":["_o_free"]}
 {"@id":"_o_wctomb_s","symbol_ids":["_o_wctomb_s"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(long,wchar_t * __ptr64,unsigned __int64,int),long,wchar_t * __ptr64,unsigned __int64,int,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(long,wchar_t * __ptr64,unsigned __int64,int),long,wchar_t * __ptr64,unsigned __int64,int,int>'::`1'::fin$0"]}
+{"@id":"common_popen<wchar_t>","symbol_ids":["common_popen<wchar_t>"]}
+{"@id":"common_spawnl<wchar_t>","symbol_ids":["common_spawnl<wchar_t>"]}
+{"@id":"construct_environment_block<wchar_t>","symbol_ids":["construct_environment_block<wchar_t>"]}
+{"@id":"internal_to_string","symbol_ids":["internal_to_string"]}

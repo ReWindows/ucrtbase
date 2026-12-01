@@ -10,5 +10,11 @@
 {"@id":"_o__umask","symbol_ids":["_o__umask"]}
 {"@id":"_putwc_nolock","symbol_ids":["_putwc_nolock"]}
 {"@id":"_setmbcp_nolock","symbol_ids":["_setmbcp_nolock"]}
+{"@id":"_wsetlocale_set_cat","symbol_ids":["_wsetlocale_set_cat"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_wfinddata32i64_t * __ptr64),__int64,_wfinddata32i64_t * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_wfinddata32i64_t * __ptr64),__int64,_wfinddata32i64_t * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char * __ptr64,unsigned __int64,unsigned int,__crt_locale_pointers * __ptr64),unsigned char * __ptr64,unsigned __int64,unsigned int,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char * __ptr64,unsigned __int64,unsigned int,__crt_locale_pointers * __ptr64),unsigned char * __ptr64,unsigned __int64,unsigned int,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`common_ftell<long>'::`1'::fin$0","symbol_ids":["`common_ftell<long>'::`1'::fin$0"]}
+{"@id":"common_flush_all$fin$0","symbol_ids":["common_flush_all$fin$0"]}
+{"@id":"common_splitpath_internal<char,<lambda_01b44f57fe11790f5ce40543a91527d7>,<lambda_3e66de79ad83e040ceb25d4180d2f1fc> >","symbol_ids":["common_splitpath_internal<char,<lambda_01b44f57fe11790f5ce40543a91527d7>,<lambda_3e66de79ad83e040ceb25d4180d2f1fc> >"]}
 {"@id":"ilogbf","symbol_ids":["ilogbf"]}
 {"@id":"set_terminate","symbol_ids":["set_terminate"]}

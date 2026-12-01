@@ -5,8 +5,8 @@
 {"/rva":772200,"/size":0,"/vaddr":6443223144,"@id":"??_C@_0BC@BEDIHIDK@Filename?5too?5long?$AA@"}
 {"/rva":782896,"/size":0,"/vaddr":6443233840,"@id":"??_C@_1M@ONGIBJNA@?$AAe?$AAn?$AA?9?$AAt?$AAt?$AA?$AA@"}
 {"/rva":794004,"/size":0,"/vaddr":6443244948,"@id":"?inf_lowercase@?2???$parse_floating_point_possible_infinity@DV?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@_K@__crt_strtox@@YA?AW4floating_point_parse_result@1@AEADAEAV?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@1@_K@Z@4QBDB"}
-{"/rva":486124,"/size":0,"/vaddr":6442937068,"@id":"?should_format@?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ"}
-{"/rva":51208,"/size":284,"/vaddr":6442502152,"@id":"?type_case_integer@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NI_N@Z"}
+{"/rva":486160,"/size":0,"/vaddr":6442937104,"@id":"?should_format@?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ"}
+{"/rva":51208,"/size":0,"/vaddr":6442502152,"@id":"?type_case_integer@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NI_N@Z"}
 {"/rva":696784,"/size":0,"/vaddr":6443147728,"@id":"__imp_HeapReAlloc"}
 {"/rva":697080,"/size":0,"/vaddr":6443148024,"@id":"__imp_PeekNamedPipe"}
 {"/rva":814808,"/size":0,"/vaddr":6443265752,"@id":"__real@3f99999a"}
@@ -14,12 +14,20 @@
 {"/rva":815688,"/size":0,"/vaddr":6443266632,"@id":"__real@c04b000000000000"}
 {"/rva":427824,"/size":32,"/vaddr":6442878768,"@id":"_endthread"}
 {"/rva":672368,"/size":16,"/vaddr":6443123312,"@id":"_ismbcl2"}
-{"/rva":542240,"/size":384,"/vaddr":6442993184,"@id":"_jn"}
+{"/rva":542832,"/size":384,"/vaddr":6442993776,"@id":"_jn"}
 {"/rva":682048,"/size":16,"/vaddr":6443132992,"@id":"_mbsncoll"}
 {"/rva":50848,"/size":16,"/vaddr":6442501792,"@id":"_o___std_type_info_destroy_list"}
 {"/rva":295840,"/size":64,"/vaddr":6442746784,"@id":"_o___stdio_common_vfprintf_p"}
 {"/rva":303936,"/size":32,"/vaddr":6442754880,"@id":"_o__ismbcblank_l"}
 {"/rva":311168,"/size":48,"/vaddr":6442762112,"@id":"_o__mbtowc_l"}
-{"/rva":315728,"/size":32,"/vaddr":6442766672,"@id":"_o__unlock_file"}
-{"/rva":553872,"/size":432,"/vaddr":6443004816,"@id":"ccosh"}
-{"/rva":591344,"/size":108,"/vaddr":6443042288,"@id":"lroundf"}
+{"/rva":315760,"/size":32,"/vaddr":6442766704,"@id":"_o__unlock_file"}
+{"/procedure_size":20,"/rva":291599,"/size":20,"/vaddr":6442742543,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(wchar_t const * __ptr64,_wfinddata64i32_t * __ptr64),wchar_t const * __ptr64,_wfinddata64i32_t * __ptr64,__int64>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":278571,"/size":20,"/vaddr":6442729515,"@id":"`__crt_state_management::wrapped_invoke<float (__cdecl*)(float,unsigned int),float,unsigned int,float>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":219876,"/size":20,"/vaddr":6442670820,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int),int,int>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":284863,"/size":20,"/vaddr":6442735807,"@id":"`__crt_state_management::wrapped_invoke<int * __ptr64 (__cdecl*)(void),int * __ptr64>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":266924,"/size":20,"/vaddr":6442717868,"@id":"`__crt_state_management::wrapped_invoke<long (__cdecl*)(tm * __ptr64),tm * __ptr64,long>'::`1'::fin$0"}
+{"/procedure_size":52,"/rva":392688,"/size":52,"/vaddr":6442843632,"@id":"`common_filelength<__int64>'::`1'::fin$0"}
+{"/rva":554464,"/size":432,"/vaddr":6443005408,"@id":"ccosh"}
+{"/procedure_size":138,"/rva":358468,"/size":138,"/vaddr":6442809412,"@id":"copy_wide_to_narrow_find_data<_wfinddata32_t,_finddata32_t>"}
+{"/rva":591936,"/size":108,"/vaddr":6443042880,"@id":"lroundf"}
+{"/procedure_size":222,"/rva":538508,"/size":222,"/vaddr":6442989452,"@id":"store_number"}

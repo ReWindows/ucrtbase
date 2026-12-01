@@ -23,4 +23,9 @@
 {"@id":"_o_getchar","symbol_ids":["_o_getchar"]}
 {"@id":"_o_mbstowcs_s","symbol_ids":["_o_mbstowcs_s"]}
 {"@id":"_wtempnam","symbol_ids":["_wtempnam"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf32 * __ptr64),int,__utimbuf32 * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf32 * __ptr64),int,__utimbuf32 * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"common_assert_to_stderr_direct","symbol_ids":["common_assert_to_stderr_direct"]}
+{"@id":"common_expand_argv_wildcards<char>","symbol_ids":["common_expand_argv_wildcards<char>"]}
+{"@id":"common_fgets<wchar_t>","symbol_ids":["common_fgets<wchar_t>"]}
+{"@id":"common_xtox_s<unsigned long,char>","symbol_ids":["common_xtox_s<unsigned long,char>"]}
 {"@id":"exp2l","symbol_ids":["exp2l"]}

@@ -14,6 +14,9 @@
 {"@id":"_o__mktemp_s","symbol_ids":["_o__mktemp_s"]}
 {"@id":"_o__ultoa_s","symbol_ids":["_o__ultoa_s"]}
 {"@id":"_o_lgammal","symbol_ids":["_o_lgammal"]}
+{"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(wchar_t const * __ptr64),wchar_t const * __ptr64,double>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<double (__cdecl*)(wchar_t const * __ptr64),wchar_t const * __ptr64,double>'::`1'::fin$0"]}
 {"@id":"c32rtomb","symbol_ids":["c32rtomb"]}
+{"@id":"common_cscanf<wchar_t>","symbol_ids":["common_cscanf<wchar_t>"]}
+{"@id":"common_fstat<_stat64i32>","symbol_ids":["common_fstat<_stat64i32>"]}
 {"@id":"fopen_s","symbol_ids":["fopen_s"]}
 {"@id":"scalbln","symbol_ids":["scalbln","scalblnl","scalbn","scalbnl"]}
