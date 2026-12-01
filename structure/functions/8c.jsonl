@@ -1,9 +1,8 @@
-{"@id":"??$__crt_time_is_leap_year@H@@YA_NH@Z","symbol_ids":["??$__crt_time_is_leap_year@H@@YA_NH@Z"]}
-{"@id":"??$parse_floating_point_write_result@M@__crt_strtox@@YA?AW4SLD_STATUS@@W4floating_point_parse_result@0@AEBUfloating_point_string@0@QEAM@Z","symbol_ids":["??$parse_floating_point_write_result@M@__crt_strtox@@YA?AW4SLD_STATUS@@W4floating_point_parse_result@0@AEBUfloating_point_string@0@QEAM@Z","__crt_strtox::parse_floating_point_write_result<float>"]}
+{"@id":"??$__crt_time_is_leap_year@H@@YA_NH@Z","symbol_ids":["??$__crt_time_is_leap_year@H@@YA_NH@Z","__crt_time_is_leap_year<int>"]}
+{"@id":"??$parse_floating_point_write_result@M@__crt_strtox@@YA?AW4SLD_STATUS@@W4floating_point_parse_result@0@AEBUfloating_point_string@0@QEAM@Z","symbol_ids":["??$parse_floating_point_write_result@M@__crt_strtox@@YA?AW4SLD_STATUS@@W4floating_point_parse_result@0@AEBUfloating_point_string@0@QEAM@Z"]}
 {"@id":"??$wrapped_invoke@P6ANPEBD@ZPEBDN@__crt_state_management@@YANP6ANPEBD@Z0@Z","symbol_ids":["??$wrapped_invoke@P6ANPEBD@ZPEBDN@__crt_state_management@@YANP6ANPEBD@Z0@Z"]}
 {"@id":"??$wrapped_invoke@P6APEADPEBUtm@@@ZPEBU1@PEAD@__crt_state_management@@YAPEADP6APEADPEBUtm@@@Z0@Z","symbol_ids":["??$wrapped_invoke@P6APEADPEBUtm@@@ZPEBU1@PEAD@__crt_state_management@@YAPEADP6APEADPEBUtm@@@Z0@Z"]}
 {"@id":"?getMemory@_HeapManager@@QEAAPEAX_KH@Z","symbol_ids":["?getMemory@_HeapManager@@QEAAPEAX_KH@Z"]}
-{"@id":"__InternalCxxFrameHandler","symbol_ids":["__InternalCxxFrameHandler"]}
 {"@id":"_ismbcl0","symbol_ids":["_ismbcl0"]}
 {"@id":"_mbscspn_l","symbol_ids":["_mbscspn_l"]}
 {"@id":"_o__Wcsftime","symbol_ids":["_o__Wcsftime"]}
@@ -11,8 +10,10 @@
 {"@id":"_o__ismbcdigit","symbol_ids":["_o__ismbcdigit"]}
 {"@id":"_o_fsetpos","symbol_ids":["_o_fsetpos"]}
 {"@id":"_o_wcstold","symbol_ids":["_o_wcstold"]}
-{"@id":"`__crt_state_management::wrapped_invoke<_iobuf * __ptr64 (__cdecl*)(unsigned int),unsigned int,_iobuf * __ptr64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<_iobuf * __ptr64 (__cdecl*)(unsigned int),unsigned int,_iobuf * __ptr64>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<float (__cdecl*)(char const * __ptr64),char const * __ptr64,float>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<float (__cdecl*)(char const * __ptr64),char const * __ptr64,float>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(tm *),tm *,__int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(tm *),tm *,__int64>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(wchar_t const *),wchar_t const *,__int64>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<char * (__cdecl*)(char const *),char const *,char *>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<tm * (__cdecl*)(__int64 const *),__int64 const *,tm *>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<wchar_t * (__cdecl*)(wchar_t *),wchar_t *,wchar_t *>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<wchar_t * (__cdecl*)(wchar_t const *),wchar_t const *,wchar_t *>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(char const *,__crt_locale_pointers *),char const *,__crt_locale_pointers *,double>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<double (__cdecl*)(char const *,__crt_locale_pointers *),char const *,__crt_locale_pointers *,double>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64 *,wchar_t *,unsigned __int64,wchar_t const *),unsigned __int64 *,wchar_t *,unsigned __int64,wchar_t const *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64 *,wchar_t *,unsigned __int64,wchar_t const *),unsigned __int64 *,wchar_t *,unsigned __int64,wchar_t const *,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned int *,unsigned int,unsigned int),unsigned int *,unsigned int,unsigned int,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned int *,unsigned int,unsigned int),unsigned int *,unsigned int,unsigned int,int>'::`1'::fin$0"]}
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned short),unsigned short,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned short),unsigned short,int>'::`1'::fin$0"]}
 {"@id":"wcstod","symbol_ids":["wcstod","wcstold"]}
 {"@id":"wmemmove_s","symbol_ids":["wmemmove_s"]}

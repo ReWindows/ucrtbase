@@ -1,20 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":86384,"/size":176,"@id":"<lambda_ab61a845afdef5b7c387490eaf3616ee>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5644,"/size":128,"@id":"??$parse_floating_point@V?$c_string_character_source@D@__crt_strtox@@M@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$c_string_character_source@D@0@QEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624940,"/size":124,"@id":"??$process_floating_point_specifier_t@N@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370668,"/size":54,"@id":"??$wrapped_invoke@P6APEA_WPEA_WH@ZPEA_WHPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEA_WH@Z0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10400,"/size":176,"@id":"__acrt_RoInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380496,"/size":32,"@id":"_o__execv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144640,"/size":20,"@id":"_o__gcvt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392256,"/size":32,"@id":"_o__purecall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400928,"/size":32,"@id":"_o_fgetwc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160368,"/size":112,"@id":"_strupr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419216,"/size":320,"@id":"_tolower_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367603,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(__int64,char * __ptr64,int),__int64,char * __ptr64,int,char * __ptr64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371336,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(long const * __ptr64),long const * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664844,"/size":195,"@id":"common_open<char>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241180,"/size":40,"@id":"fp64_is_denormal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464508,"/size":28,"@id":"fputwc_binary_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585152,"/size":144,"@id":"llrintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122704,"/size":144,"@id":"setSBCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149536,"/size":160,"@id":"strcat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459988,"/size":92,"@id":"swprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83136,"/size":176,"@id":"<lambda_ab61a845afdef5b7c387490eaf3616ee>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396660,"/size":164,"@id":"??$parse_floating_point@V?$c_string_character_source@D@__crt_strtox@@M@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$c_string_character_source@D@0@QEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621444,"/size":124,"@id":"??$process_floating_point_specifier_t@N@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360560,"/size":54,"@id":"??$wrapped_invoke@P6APEA_WPEA_WH@ZPEA_WHPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEA_WH@Z0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121512,"/size":184,"@id":"__acrt_RoInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370752,"/size":32,"@id":"_o__execv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129744,"/size":20,"@id":"_o__gcvt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382736,"/size":32,"@id":"_o__purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391472,"/size":32,"@id":"_o_fgetwc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146976,"/size":112,"@id":"_strupr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411568,"/size":320,"@id":"_tolower_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357889,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * (__cdecl*)(unsigned char *,unsigned int,unsigned __int64),unsigned char *,unsigned int,unsigned __int64,unsigned char *>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661628,"/size":195,"@id":"common_open<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227600,"/size":40,"@id":"fp64_is_denormal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458700,"/size":28,"@id":"fputwc_binary_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581904,"/size":144,"@id":"llrintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117892,"/size":144,"@id":"setSBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136144,"/size":160,"@id":"strcat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454980,"/size":92,"@id":"swprintf"}

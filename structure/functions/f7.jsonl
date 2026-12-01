@@ -1,5 +1,7 @@
 {"@id":"??$parse_floating_point@V?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@N@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@0@QEAN@Z","symbol_ids":["??$parse_floating_point@V?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@N@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@0@QEAN@Z"]}
 {"@id":"??$wrapped_invoke@P6AOPEBD@ZPEBDO@__crt_state_management@@YAOP6AOPEBD@Z0@Z","symbol_ids":["??$wrapped_invoke@P6AOPEBD@ZPEBDO@__crt_state_management@@YAOP6AOPEBD@Z0@Z"]}
+{"@id":"??$wrapped_invoke@P6A_KPEAX_K1PEAU_iobuf@@@ZPEAX_K_KPEAU1@_K@__crt_state_management@@YA_KP6A_KPEAX_K1PEAU_iobuf@@@Z0112@Z","symbol_ids":["??$wrapped_invoke@P6A_KPEAX_K1PEAU_iobuf@@@ZPEAX_K_KPEAU1@_K@__crt_state_management@@YA_KP6A_KPEAX_K1PEAU_iobuf@@@Z0112@Z"]}
+{"@id":"?assemble_floating_point_zero@__crt_strtox@@YAX_NAEBVfloating_point_value@1@@Z","symbol_ids":["?assemble_floating_point_zero@__crt_strtox@@YAX_NAEBVfloating_point_value@1@@Z"]}
 {"@id":"?get@?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAADXZ","symbol_ids":["?get@?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEAADXZ"]}
 {"@id":"__acrt_invoke_user_matherr","symbol_ids":["__acrt_invoke_user_matherr"]}
 {"@id":"__p__pgmptr","symbol_ids":["__p__pgmptr"]}
@@ -11,6 +13,4 @@
 {"@id":"_o_scalblnf","symbol_ids":["_o_scalblnf","_o_scalbnf"]}
 {"@id":"_rotl64","symbol_ids":["_rotl64"]}
 {"@id":"_strerror_s","symbol_ids":["_strerror_s"]}
-{"@id":"`__crt_state_management::wrapped_invoke<long (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64,int),char const * __ptr64,char * __ptr64 * __ptr64,int,long>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<long (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64,int),char const * __ptr64,char * __ptr64 * __ptr64,int,long>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(float * __ptr64,float,long),float * __ptr64,float,long,short>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<short (__cdecl*)(float * __ptr64,float,long),float * __ptr64,float,long,short>'::`1'::fin$0"]}
 {"@id":"splitexp#1","symbol_ids":["splitexp"]}

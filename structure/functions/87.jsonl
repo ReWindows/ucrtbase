@@ -10,7 +10,7 @@
 {"@id":"_o_wcstol","symbol_ids":["_o_wcstol"]}
 {"@id":"_stricmp","symbol_ids":["_stricmp"]}
 {"@id":"_strset_s","symbol_ids":["_strset_s"]}
-{"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(__timeb64 * __ptr64),__timeb64 * __ptr64,void>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<void (__cdecl*)(__timeb64 * __ptr64),__timeb64 * __ptr64,void>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 *),int,__utimbuf64 *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 *),int,__utimbuf64 *,int>'::`1'::fin$0"]}
 {"@id":"acosh","symbol_ids":["acosh","acoshl"]}
 {"@id":"cacosf","symbol_ids":["cacosf"]}
 {"@id":"qsort","symbol_ids":["qsort"]}

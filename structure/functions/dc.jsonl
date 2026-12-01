@@ -2,8 +2,6 @@
 {"@id":"??1scoped_global_state_reset@__crt_state_management@@QEAA@XZ","symbol_ids":["??1scoped_global_state_reset@__crt_state_management@@QEAA@XZ"]}
 {"@id":"CPtoLocaleName","symbol_ids":["CPtoLocaleName"]}
 {"@id":"RoundFloatToIntegral","symbol_ids":["RoundFloatToIntegral"]}
-{"@id":"__FrameUnwindToState","symbol_ids":["__FrameUnwindToState"]}
-{"@id":"__crt_seh_guarded_call<void>::operator()<<lambda_f2e299630e499de9f9a165e60fcd3db5>,<lambda_2ae9d31cdba2644fcbeaf08da7c24588> & __ptr64,<lambda_40d01ff24d0e7b3814fdbdcee8eab3c7> >","symbol_ids":["__crt_seh_guarded_call<void>::operator()<<lambda_f2e299630e499de9f9a165e60fcd3db5>,<lambda_2ae9d31cdba2644fcbeaf08da7c24588> & __ptr64,<lambda_40d01ff24d0e7b3814fdbdcee8eab3c7> >"]}
 {"@id":"_mbclen_l","symbol_ids":["_mbclen_l"]}
 {"@id":"_mbsnbcat_l","symbol_ids":["_mbsnbcat_l"]}
 {"@id":"_mbspbrk_l","symbol_ids":["_mbspbrk_l"]}
@@ -17,6 +15,9 @@
 {"@id":"_resetstkoflw","symbol_ids":["_resetstkoflw"]}
 {"@id":"_rmdir","symbol_ids":["_rmdir"]}
 {"@id":"_wrename","symbol_ids":["_wrename"]}
+{"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_1c23a5dd5e46d7c5fbe45428cfdcd388>,<lambda_ad9c22e73f4850e44729a5f831ae9ec1> &,<lambda_13a597834fd3cef18bd4341e137232db> >'::`1'::fin$0","symbol_ids":["`__crt_seh_guarded_call<int>::operator()<<lambda_1c23a5dd5e46d7c5fbe45428cfdcd388>,<lambda_ad9c22e73f4850e44729a5f831ae9ec1> &,<lambda_13a597834fd3cef18bd4341e137232db> >'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char *,unsigned __int64,unsigned int,__crt_locale_pointers *),unsigned char *,unsigned __int64,unsigned int,__crt_locale_pointers *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char *,unsigned __int64,unsigned int,__crt_locale_pointers *),unsigned char *,unsigned __int64,unsigned int,__crt_locale_pointers *,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t *,unsigned __int64,wchar_t),wchar_t *,unsigned __int64,wchar_t,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t *,unsigned __int64,wchar_t),wchar_t *,unsigned __int64,wchar_t,int>'::`1'::fin$0"]}
 {"@id":"`common_fsopen<wchar_t>'::`1'::fin$0","symbol_ids":["`common_fsopen<wchar_t>'::`1'::fin$0"]}
 {"@id":"bsearch","symbol_ids":["bsearch"]}
 {"@id":"bx8","symbol_ids":["bx8"]}

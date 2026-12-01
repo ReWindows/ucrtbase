@@ -3,6 +3,7 @@
 {"@id":"??$wrapped_invoke@P6AXPEAX@ZPEAXX@__crt_state_management@@YAXP6AXPEAX@Z0@Z","symbol_ids":["??$wrapped_invoke@P6AXPEAX@ZPEAXX@__crt_state_management@@YAXP6AXPEAX@Z0@Z"]}
 {"@id":"??$wrapped_invoke@P6A_JPEB_WPEAU_wfinddata64_t@@@ZPEB_WPEAU1@_J@__crt_state_management@@YA_JP6A_JPEB_WPEAU_wfinddata64_t@@@Z01@Z","symbol_ids":["??$wrapped_invoke@P6A_JPEB_WPEAU_wfinddata64_t@@@ZPEB_WPEAU1@_J@__crt_state_management@@YA_JP6A_JPEB_WPEAU_wfinddata64_t@@@Z01@Z"]}
 {"@id":"?__mbrtowc_utf8@__crt_mbstring@@YA_KPEA_WPEBD_KPEAU_Mbstatet@@@Z","symbol_ids":["?__mbrtowc_utf8@__crt_mbstring@@YA_KPEA_WPEBD_KPEAU_Mbstatet@@@Z"]}
+{"@id":"BuildCatchObjectInternal<__FrameHandler3>","symbol_ids":["BuildCatchObjectInternal<__FrameHandler3>"]}
 {"@id":"___lc_locale_name_func","symbol_ids":["___lc_locale_name_func"]}
 {"@id":"_free_base","symbol_ids":["_free_base"]}
 {"@id":"_o____lc_codepage_func","symbol_ids":["_o____lc_codepage_func"]}
@@ -14,7 +15,7 @@
 {"@id":"_o_remquof","symbol_ids":["_o_remquof"]}
 {"@id":"_sptype","symbol_ids":["_sptype"]}
 {"@id":"_wctomb_s_l","symbol_ids":["_wctomb_s_l"]}
-{"@id":"`__crt_state_management::wrapped_invoke<float (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,float>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<float (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,float>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t *,char const *,unsigned __int64,__crt_locale_pointers *),wchar_t *,char const *,unsigned __int64,__crt_locale_pointers *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t *,char const *,unsigned __int64,__crt_locale_pointers *),wchar_t *,char const *,unsigned __int64,__crt_locale_pointers *,int>'::`1'::fin$0"]}
 {"@id":"cargf","symbol_ids":["cargf"]}
 {"@id":"common_localtime_s<long>","symbol_ids":["common_localtime_s<long>"]}
 {"@id":"common_makepath_s<wchar_t>","symbol_ids":["common_makepath_s<wchar_t>"]}

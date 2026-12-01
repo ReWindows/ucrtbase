@@ -1,3 +1,4 @@
+{"@id":"??$wrapped_invoke@P6AHPEBD0_K@ZPEBDPEBD_KH@__crt_state_management@@YAHP6AHPEBD0_K@Z001@Z","symbol_ids":["??$wrapped_invoke@P6AHPEBD0_K@ZPEBDPEBD_KH@__crt_state_management@@YAHP6AHPEBD0_K@Z001@Z"]}
 {"@id":"?_deallocate@?$__crt_win32_buffer@DU__crt_win32_buffer_public_dynamic_resizing@@@@AEAAXXZ","symbol_ids":["?_deallocate@?$__crt_win32_buffer@DU__crt_win32_buffer_public_dynamic_resizing@@@@AEAAXXZ","?_deallocate@?$__crt_win32_buffer@_WU__crt_win32_buffer_public_dynamic_resizing@@@@AEAAXXZ"]}
 {"@id":"__acrt_convert_wcs_mbs_cp<wchar_t,char,<lambda_f788ae46380686e8b737efdd8c720d07>,__crt_win32_buffer_no_resizing>","symbol_ids":["__acrt_convert_wcs_mbs_cp<wchar_t,char,<lambda_f788ae46380686e8b737efdd8c720d07>,__crt_win32_buffer_no_resizing>"]}
 {"@id":"__conio_common_vcwscanf","symbol_ids":["__conio_common_vcwscanf"]}
@@ -12,8 +13,7 @@
 {"@id":"_o__toupper","symbol_ids":["_o__toupper"]}
 {"@id":"_o__wctomb_l","symbol_ids":["_o__wctomb_l"]}
 {"@id":"_o_atanhl","symbol_ids":["_o_atanhl"]}
-{"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(long,char * __ptr64,int),long,char * __ptr64,int,char * __ptr64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(long,char * __ptr64,int),long,char * __ptr64,int,char * __ptr64>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,_stat32 * __ptr64),int,_stat32 * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,_stat32 * __ptr64),int,_stat32 * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(wchar_t const *,_wfinddata64_t *),wchar_t const *,_wfinddata64_t *,__int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(wchar_t const *,_wfinddata64_t *),wchar_t const *,_wfinddata64_t *,__int64>'::`1'::fin$0"]}
 {"@id":"capture_current_context","symbol_ids":["capture_current_context"]}
 {"@id":"ccos","symbol_ids":["ccos"]}
 {"@id":"common_strerror<char>","symbol_ids":["common_strerror<char>"]}

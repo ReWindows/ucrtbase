@@ -1,12 +1,12 @@
 {"@id":"??$parse_floating_point@V?$c_string_character_source@D@__crt_strtox@@N@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$c_string_character_source@D@0@QEAN@Z","symbol_ids":["??$parse_floating_point@V?$c_string_character_source@D@__crt_strtox@@N@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$c_string_character_source@D@0@QEAN@Z","__crt_strtox::parse_floating_point<__crt_strtox::c_string_character_source<char>,double>"]}
 {"@id":"?state_case_type@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ","symbol_ids":["?state_case_type@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"]}
-{"@id":"_CallSETranslator$filt$0","symbol_ids":["_CallSETranslator$filt$0"]}
 {"@id":"_o__fdexp","symbol_ids":["_o__fdexp"]}
 {"@id":"_o__localtime32","symbol_ids":["_o__localtime32"]}
 {"@id":"_o__mbsset_s_l","symbol_ids":["_o__mbsset_s_l"]}
 {"@id":"_o_wcsrtombs_s","symbol_ids":["_o_wcsrtombs_s"]}
 {"@id":"_o_wmemmove_s","symbol_ids":["_o_wmemmove_s"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(void const * __ptr64,void const * __ptr64,unsigned __int64),void const * __ptr64,void const * __ptr64,unsigned __int64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(void const * __ptr64,void const * __ptr64,unsigned __int64),void const * __ptr64,void const * __ptr64,unsigned __int64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf *,char *,int,unsigned __int64),_iobuf *,char *,int,unsigned __int64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf *,char *,int,unsigned __int64),_iobuf *,char *,int,unsigned __int64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(void *),void *,void>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<void (__cdecl*)(void *),void *,void>'::`1'::fin$0"]}
 {"@id":"common_find_first_wide<_wfinddata32i64_t>","symbol_ids":["common_find_first_wide<_wfinddata32i64_t>"]}
 {"@id":"compute_iso_week","symbol_ids":["compute_iso_week"]}
 {"@id":"ctan","symbol_ids":["ctan","ctanl"]}

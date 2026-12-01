@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":505168,"/size":784,"@id":"?process@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560764,"/size":500,"@id":"_FHypot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429744,"/size":176,"@id":"__acrt_OutputDebugStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146116,"/size":124,"@id":"__acrt_locale_free_numeric"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31284,"/size":98,"@id":"__crt_seh_guarded_call<char * __ptr64>::operator()<<lambda_9bd929c17696992ce54f1d748594fc62>,<lambda_082c17da81b0962e08c0587ee0fac50c> & __ptr64,<lambda_9c08ac857f4975304d44e9f601d9b878> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468576,"/size":71,"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_082dd7c0feb7dbdaf245f261e54a6583>,<lambda_f3caf1ecae5fe01a9a1a6239afa44510> & __ptr64,<lambda_c640b76c0755ae85b317b35c67c61e6b> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562788,"/size":140,"@id":"_derfc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710576,"/size":16,"@id":"_mbsnlen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720784,"/size":224,"@id":"_mbsset_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379600,"/size":16,"@id":"_o__chsize_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64784,"/size":48,"@id":"_o_wcsncpy_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297998,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void * __ptr64 (__cdecl*)(void * __ptr64,unsigned __int64,unsigned __int64),void * __ptr64,unsigned __int64,unsigned __int64,void * __ptr64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554992,"/size":544,"@id":"clogf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691816,"/size":85,"@id":"ensure_current_environment_is_not_initial_environment_nolock<char>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579024,"/size":272,"@id":"frexp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668164,"/size":1188,"@id":"write_double_translated_ansi_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233036,"/size":108,"@id":"?FrameUnwindToEmptyState@__FrameHandler3@@SAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503868,"/size":792,"@id":"?process@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558572,"/size":500,"@id":"_FHypot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422544,"/size":176,"@id":"__acrt_OutputDebugStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130760,"/size":120,"@id":"__acrt_locale_free_numeric"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560596,"/size":140,"@id":"_derfc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707408,"/size":16,"@id":"_mbsnlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717616,"/size":224,"@id":"_mbsset_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369808,"/size":16,"@id":"_o__chsize_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73680,"/size":44,"@id":"_o_wcsncpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346817,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64 *,char *,unsigned __int64,wchar_t,_Mbstatet *),unsigned __int64 *,char *,unsigned __int64,wchar_t,_Mbstatet *,int>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340912,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned int),unsigned int,int>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552800,"/size":544,"@id":"clogf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688616,"/size":85,"@id":"ensure_current_environment_is_not_initial_environment_nolock<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575776,"/size":272,"@id":"frexp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664388,"/size":1195,"@id":"write_double_translated_ansi_nolock"}

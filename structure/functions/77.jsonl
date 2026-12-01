@@ -11,5 +11,6 @@
 {"@id":"_ismbstrail","symbol_ids":["_ismbstrail"]}
 {"@id":"_o__wcsnicmp_l","symbol_ids":["_o__wcsnicmp_l"]}
 {"@id":"_o_fflush","symbol_ids":["_o_fflush"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int * __ptr64,unsigned int,int),int * __ptr64,unsigned int,int,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int * __ptr64,unsigned int,int),int * __ptr64,unsigned int,int,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const *,_stat64i32 *),char const *,_stat64i32 *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const *,_stat64i32 *),char const *,_stat64i32 *,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(double *),double *,short>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<short (__cdecl*)(double *),double *,short>'::`1'::fin$0"]}
 {"@id":"fgetws","symbol_ids":["fgetws"]}

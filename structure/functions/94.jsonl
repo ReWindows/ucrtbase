@@ -1,6 +1,5 @@
 {"@id":"??$wrapped_invoke@P6AHPEAD_KPEA_K@ZPEAD_KPEA_KH@__crt_state_management@@YAHP6AHPEAD_KPEA_K@Z012@Z","symbol_ids":["??$wrapped_invoke@P6AHPEAD_KPEA_K@ZPEAD_KPEA_KH@__crt_state_management@@YAHP6AHPEAD_KPEA_K@Z012@Z"]}
-{"@id":"?is_character_allowed_in_string@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@H@Z","symbol_ids":["?is_character_allowed_in_string@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@H@Z","__crt_stdio_input::input_processor<char,__crt_stdio_input::string_input_adapter<char> >::is_character_allowed_in_string"]}
-{"@id":"?is_os_call@__crt_state_management@@YA_NXZ","symbol_ids":["?is_os_call@__crt_state_management@@YA_NXZ"]}
+{"@id":"?is_character_allowed_in_string@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@H@Z","symbol_ids":["?is_character_allowed_in_string@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@H@Z"]}
 {"@id":"__unDNameEx$fin$0","symbol_ids":["__unDNameEx$fin$0"]}
 {"@id":"_o__ecvt","symbol_ids":["_o__ecvt"]}
 {"@id":"_o__ismbslead","symbol_ids":["_o__ismbslead"]}
@@ -10,5 +9,6 @@
 {"@id":"_o_clearerr_s","symbol_ids":["_o_clearerr_s"]}
 {"@id":"_putch","symbol_ids":["_putch"]}
 {"@id":"_wsopen_dispatch","symbol_ids":["_wsopen_dispatch"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_LDOUBLE * __ptr64,char * __ptr64,__crt_locale_pointers * __ptr64),_LDOUBLE * __ptr64,char * __ptr64,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(_LDOUBLE * __ptr64,char * __ptr64,__crt_locale_pointers * __ptr64),_LDOUBLE * __ptr64,char * __ptr64,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<char * (__cdecl*)(long,char *,int),long,char *,int,char *>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<char * (__cdecl*)(long,char *,int),long,char *,int,char *>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(wchar_t const *),wchar_t const *,double>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<double (__cdecl*)(wchar_t const *),wchar_t const *,double>'::`1'::fin$0"]}
 {"@id":"fegetenv","symbol_ids":["fegetenv"]}

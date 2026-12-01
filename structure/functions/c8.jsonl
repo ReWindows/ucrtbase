@@ -1,10 +1,11 @@
 {"@id":"??$wrapped_invoke@P6AHPEAPEADPEA_KPEBD@ZPEAPEADPEA_KPEBDH@__crt_state_management@@YAHP6AHPEAPEADPEA_KPEBD@Z012@Z","symbol_ids":["??$wrapped_invoke@P6AHPEAPEADPEA_KPEBD@ZPEAPEADPEA_KPEBDH@__crt_state_management@@YAHP6AHPEAPEADPEA_KPEBD@Z012@Z"]}
 {"@id":"??$wrapped_invoke@P6AJPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@ZPEB_WPEAPEA_WHPEAU1@J@__crt_state_management@@YAJP6AJPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@Z01H2@Z","symbol_ids":["??$wrapped_invoke@P6AJPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@ZPEB_WPEAPEA_WHPEAU1@J@__crt_state_management@@YAJP6AJPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@Z01H2@Z"]}
-{"@id":"CatchIt","symbol_ids":["CatchIt"]}
+{"@id":"?StateFromControlPc@__FrameHandler3@@SAHPEBU_s_FuncInfo@@PEAU_xDISPATCHER_CONTEXT@@@Z","symbol_ids":["?StateFromControlPc@__FrameHandler3@@SAHPEBU_s_FuncInfo@@PEAU_xDISPATCHER_CONTEXT@@@Z"]}
 {"@id":"__CxxDetectRethrow","symbol_ids":["__CxxDetectRethrow"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
 {"@id":"__acrt_LocateXStateFeature","symbol_ids":["__acrt_LocateXStateFeature"]}
 {"@id":"__acrt_fp_format","symbol_ids":["__acrt_fp_format"]}
+{"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_d1b8e9147f7260ae436300a3cb83e6d4>,<lambda_e638437c4db75b75056fab6aaf7e4f15> &,<lambda_8c9f37a989ed2ac074735e5b535e306a> >","symbol_ids":["__crt_seh_guarded_call<int>::operator()<<lambda_d1b8e9147f7260ae436300a3cb83e6d4>,<lambda_e638437c4db75b75056fab6aaf7e4f15> &,<lambda_8c9f37a989ed2ac074735e5b535e306a> >"]}
 {"@id":"_getch_nolock$fin$0","symbol_ids":["_getch_nolock$fin$0"]}
 {"@id":"_lsearch_s","symbol_ids":["_lsearch_s"]}
 {"@id":"_o__ismbbblank","symbol_ids":["_o__ismbbblank"]}
@@ -15,6 +16,7 @@
 {"@id":"_read$fin$0","symbol_ids":["_read$fin$0"]}
 {"@id":"_wcreat","symbol_ids":["_wcreat"]}
 {"@id":"_wcsnicoll","symbol_ids":["_wcsnicoll"]}
+{"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char const *,char * *,int),char const *,char * *,int,__int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char const *,char * *,int),char const *,char * *,int,__int64>'::`1'::fin$0"]}
 {"@id":"common_fstat<_stat32>","symbol_ids":["common_fstat<_stat32>"]}
 {"@id":"common_show_message_box<char>","symbol_ids":["common_show_message_box<char>"]}
 {"@id":"strftime","symbol_ids":["strftime"]}

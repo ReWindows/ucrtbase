@@ -12,6 +12,8 @@
 {"@id":"_o_freopen","symbol_ids":["_o_freopen"]}
 {"@id":"_o_iswascii","symbol_ids":["_o_iswascii"]}
 {"@id":"_o_strcoll","symbol_ids":["_o_strcoll"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64,char *,unsigned __int64,char const *,__crt_locale_pointers *,char *),unsigned __int64,char *,unsigned __int64,char const *,__crt_locale_pointers *,char *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64,char *,unsigned __int64,char const *,__crt_locale_pointers *,char *),unsigned __int64,char *,unsigned __int64,char const *,__crt_locale_pointers *,char *,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t *,unsigned __int64,long const *),wchar_t *,unsigned __int64,long const *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t *,unsigned __int64,long const *),wchar_t *,unsigned __int64,long const *,int>'::`1'::fin$0"]}
 {"@id":"common_strerror<char>#1","symbol_ids":["common_strerror<char>"]}
 {"@id":"expand_time","symbol_ids":["expand_time"]}
 {"@id":"feholdexcept","symbol_ids":["feholdexcept"]}

@@ -4,6 +4,7 @@
 {"@id":"?process_conversion_specifier@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ","symbol_ids":["?process_conversion_specifier@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ","__crt_stdio_input::input_processor<wchar_t,__crt_stdio_input::string_input_adapter<wchar_t> >::process_conversion_specifier"]}
 {"@id":"?write_character@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NQEFA_W_KAEAPEFA_WAEA_KD@Z","symbol_ids":["?write_character@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NQEFA_W_KAEAPEFA_WAEA_KD@Z"]}
 {"@id":"RoundDoubleToIntegral","symbol_ids":["RoundDoubleToIntegral"]}
+{"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_41021d094151c2e2f39c14cf3746961d>,<lambda_aa3754a7aa5b4d51093b5036e29efe7b> &,<lambda_71212cdfa4da0d047b1f2956e45e0b77> >","symbol_ids":["__crt_seh_guarded_call<int>::operator()<<lambda_41021d094151c2e2f39c14cf3746961d>,<lambda_aa3754a7aa5b4d51093b5036e29efe7b> &,<lambda_71212cdfa4da0d047b1f2956e45e0b77> >"]}
 {"@id":"_o__dlog","symbol_ids":["_o__dlog","_o__ldlog"]}
 {"@id":"_o__endthreadex","symbol_ids":["_o__endthreadex"]}
 {"@id":"_o__get_stream_buffer_pointers","symbol_ids":["_o__get_stream_buffer_pointers"]}
@@ -13,8 +14,7 @@
 {"@id":"_o_log2l","symbol_ids":["_o_log2l"]}
 {"@id":"_statusfp","symbol_ids":["_statusfp"]}
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,int),__int64,int,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,int),__int64,int,int>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char const * __ptr64,__crt_locale_pointers * __ptr64),unsigned char const * __ptr64,__crt_locale_pointers * __ptr64,unsigned char * __ptr64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char const * __ptr64,__crt_locale_pointers * __ptr64),unsigned char const * __ptr64,__crt_locale_pointers * __ptr64,unsigned char * __ptr64>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<unsigned long (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64),char const * __ptr64,char * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64,unsigned long>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned long (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64),char const * __ptr64,char * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64,unsigned long>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned long,char *,unsigned __int64,int),unsigned long,char *,unsigned __int64,int,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned long,char *,unsigned __int64,int),unsigned long,char *,unsigned __int64,int,int>'::`1'::fin$0"]}
 {"@id":"initialize_c","symbol_ids":["initialize_c"]}
 {"@id":"ldexp","symbol_ids":["ldexp"]}
 {"@id":"roundl","symbol_ids":["roundl"]}

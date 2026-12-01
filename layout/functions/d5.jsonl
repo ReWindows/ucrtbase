@@ -1,7 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":355000,"/size":38,"@id":"??$wrapped_invoke@P6AHPEAPEAD@ZPEAPEADH@__crt_state_management@@YAHP6AHPEAPEAD@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434180,"/size":276,"@id":"__acrt_MessageBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378560,"/size":32,"@id":"_o___wcserror"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388304,"/size":32,"@id":"_o__mbsicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137648,"/size":96,"@id":"_o__wsplitpath_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401360,"/size":64,"@id":"_o_fread_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422608,"/size":48,"@id":"_ultoa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344484,"/size":38,"@id":"??$wrapped_invoke@P6AHPEAPEAD@ZPEAPEADH@__crt_state_management@@YAHP6AHPEAPEAD@Z0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427076,"/size":284,"@id":"__acrt_MessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368768,"/size":32,"@id":"_o___wcserror"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378752,"/size":32,"@id":"_o__mbsicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123424,"/size":96,"@id":"_o__wsplitpath_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391824,"/size":64,"@id":"_o_fread_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415408,"/size":48,"@id":"_ultoa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346586,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64 *,char *,unsigned __int64,char const *),unsigned __int64 *,char *,unsigned __int64,char const *,int>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285783,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(void *,unsigned int,unsigned int (__cdecl*)(void *),void *,unsigned int,unsigned int *),void *,unsigned int,unsigned int (__cdecl*)(void *),void *,unsigned int,unsigned int *,unsigned __int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358635,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * (__cdecl*)(unsigned char *,unsigned char const *,unsigned __int64,__crt_locale_pointers *),unsigned char *,unsigned char const *,unsigned __int64,__crt_locale_pointers *,unsigned char *>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359738,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void * (__cdecl*)(void const *,void const *,unsigned int *,unsigned int,int (__cdecl*)(void const *,void const *)),void const *,void const *,unsigned int *,unsigned int,int (__cdecl*)(void const *,void const *),void *>'::`1'::fin$0"}

@@ -11,6 +11,11 @@
 {"@id":"_o_sinh","symbol_ids":["_o_sinh"]}
 {"@id":"_strtof_l","symbol_ids":["_strtof_l"]}
 {"@id":"_telli64","symbol_ids":["_telli64"]}
+{"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_41021d094151c2e2f39c14cf3746961d>,<lambda_aa3754a7aa5b4d51093b5036e29efe7b> &,<lambda_71212cdfa4da0d047b1f2956e45e0b77> >'::`1'::fin$0","symbol_ids":["`__crt_seh_guarded_call<int>::operator()<<lambda_41021d094151c2e2f39c14cf3746961d>,<lambda_aa3754a7aa5b4d51093b5036e29efe7b> &,<lambda_71212cdfa4da0d047b1f2956e45e0b77> >'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_wfinddata32_t *),__int64,_wfinddata32_t *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_wfinddata32_t *),__int64,_wfinddata32_t *,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<unsigned char * (__cdecl*)(unsigned char *,unsigned char const *),unsigned char *,unsigned char const *,unsigned char *>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned char * (__cdecl*)(unsigned char *,unsigned char const *),unsigned char *,unsigned char const *,unsigned char *>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<void * (__cdecl*)(void *,unsigned __int64,unsigned __int64),void *,unsigned __int64,unsigned __int64,void *>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<void * (__cdecl*)(void *,unsigned __int64,unsigned __int64),void *,unsigned __int64,unsigned __int64,void *>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<wchar_t * (__cdecl*)(wchar_t *,wchar_t const *,wchar_t * *),wchar_t *,wchar_t const *,wchar_t * *,wchar_t *>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<wchar_t * (__cdecl*)(wchar_t *,wchar_t,unsigned __int64),wchar_t *,wchar_t,unsigned __int64,wchar_t *>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<wchar_t * (__cdecl*)(wchar_t *,wchar_t,unsigned __int64),wchar_t *,wchar_t,unsigned __int64,wchar_t *>'::`1'::fin$0"]}
 {"@id":"common_getenv_s<char>","symbol_ids":["common_getenv_s<char>"]}
 {"@id":"find_in_environment_nolock<wchar_t>","symbol_ids":["find_in_environment_nolock<wchar_t>"]}
 {"@id":"fputc$fin$0","symbol_ids":["fputc$fin$0"]}
