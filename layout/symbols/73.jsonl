@@ -1,0 +1,34 @@
+{"/procedure_size":67,"/rva":645112,"/size":67,"/vaddr":6443096056,"@id":"<lambda_a100d704ae63dafb338e20f72ea9fde9>::operator()"}
+{"/rva":338092,"/size":74,"/vaddr":6442789036,"@id":"??$wrapped_invoke@P6AH_KPEA_W0H@Z_KPEA_W_KHH@__crt_state_management@@YAHP6AH_KPEA_W0H@Z010H@Z"}
+{"/rva":354444,"/size":0,"/vaddr":6442805388,"@id":"??$wrapped_invoke@P6A_JPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@ZPEB_WPEAPEA_WHPEAU1@_J@__crt_state_management@@YA_JP6A_JPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@Z01H2@Z"}
+{"/rva":789232,"/size":0,"/vaddr":6443240176,"@id":"??_C@_0P@MIGLKIOC@CorExitProcess?$AA@"}
+{"/rva":792368,"/size":0,"/vaddr":6443243312,"@id":"??_C@_1EG@DPGNFKGC@?$AAa?$AAp?$AAi?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAa?$AAp?$AAp?$AAm?$AAo?$AAd?$AAe?$AAl?$AA?9?$AAr?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe?$AA?9?$AAl?$AA1?$AA?9?$AA1@"}
+{"/rva":799104,"/size":0,"/vaddr":6443250048,"@id":"??_C@_1M@GLIPPMAC@?$AAf?$AAr?$AA?9?$AAF?$AAR?$AA?$AA@"}
+{"/rva":802264,"/size":0,"/vaddr":6443253208,"@id":"??_C@_1M@KPPKEPBO@?$AAe?$AAn?$AA?9?$AAn?$AAz?$AA?$AA@"}
+{"/rva":248128,"/size":124,"/vaddr":6442699072,"@id":"?getNumberOfDimensions@UnDecorator@@CAHXZ"}
+{"/rva":647560,"/size":156,"/vaddr":6443098504,"@id":"?write_character@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NQEFA_W_KAEAPEFA_WAEA_KD@Z"}
+{"/rva":631976,"/size":212,"/vaddr":6443082920,"@id":"?write_stored_string_tchar@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_ND@Z"}
+{"/rva":774192,"/size":0,"/vaddr":6443225136,"@id":"__real@3fc5555555548f7c"}
+{"/rva":389024,"/size":16,"/vaddr":6442839968,"@id":"_atoflt"}
+{"/rva":118352,"/size":68,"/vaddr":6442569296,"@id":"_fflush_nolock"}
+{"/rva":12208,"/size":12,"/vaddr":6442463152,"@id":"_fsopen"}
+{"/rva":112784,"/size":32,"/vaddr":6442563728,"@id":"_lock_locales"}
+{"/rva":680768,"/size":256,"/vaddr":6443131712,"@id":"_mbscmp_l"}
+{"/rva":404848,"/size":32,"/vaddr":6442855792,"@id":"_mbstrlen_l"}
+{"/rva":356160,"/size":64,"/vaddr":6442807104,"@id":"_o___stdio_common_vsprintf_p"}
+{"/rva":363424,"/size":32,"/vaddr":6442814368,"@id":"_o__ismbcl1"}
+{"/rva":371424,"/size":16,"/vaddr":6442822368,"@id":"_o__set_abort_behavior"}
+{"/rva":382704,"/size":32,"/vaddr":6442833648,"@id":"_o_nearbyintl"}
+{"/rva":37556,"/size":288,"/vaddr":6442488500,"@id":"_write_nolock"}
+{"/procedure_size":20,"/rva":335533,"/size":20,"/vaddr":6442786477,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,_stat64i32 * __ptr64),char const * __ptr64,_stat64i32 * __ptr64,int>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":338416,"/size":20,"/vaddr":6442789360,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,_iobuf * __ptr64),int,_iobuf * __ptr64,int>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":354539,"/size":20,"/vaddr":6442805483,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,__crt_locale_pointers * __ptr64,unsigned __int64>'::`1'::fin$0"}
+{"/procedure_size":189,"/rva":456284,"/size":189,"/vaddr":6442907228,"@id":"common_assert_to_message_box<wchar_t>"}
+{"/procedure_size":85,"/rva":94832,"/size":85,"/vaddr":6442545776,"@id":"common_get_or_create_environment_nolock<wchar_t>"}
+{"/procedure_size":173,"/rva":698900,"/size":173,"/vaddr":6443149844,"@id":"common_getdcwd_dynamic_buffer<wchar_t>"}
+{"/procedure_size":74,"/rva":654388,"/size":74,"/vaddr":6443105332,"@id":"get_path<char>"}
+{"/rva":202800,"/size":848,"/vaddr":6442653744,"@id":"log2"}
+{"/rva":601472,"/size":0,"/vaddr":6443052416,"@id":"norm"}
+{"/rva":130624,"/size":368,"/vaddr":6442581568,"@id":"strnlen"}
+{"/procedure_size":258,"/rva":27628,"/size":258,"/vaddr":6442478572,"@id":"write_text_ansi_nolock"}
+{"/rva":722936,"/size":0,"/vaddr":6443173880,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}
