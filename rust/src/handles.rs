@@ -38,12 +38,6 @@ pub struct crt_deferred_errno_cache { _opaque: [u8; 0] }
 pub struct crt_mbstring { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct crt_scoped_stack_ptr_struct__INPUT_RECORD { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_scoped_stack_ptr_wchar_t { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct crt_state_management { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -114,6 +108,9 @@ pub struct crt_stdio_output_format_validation_base_wchar_t__class___crt_stdio_ou
 
 #[repr(C)]
 pub struct crt_stdio_output_format_validation_base_wchar_t__class___crt_stdio_output__stream_output_adapter_wchar_t { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_stdio_output_format_validation_base_wchar_t__class___crt_stdio_output__string_output_adapter_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_stdio_output_formatting_buffer { _opaque: [u8; 0] }
@@ -236,9 +233,6 @@ pub struct crt_strtox_c_string_character_source_char { _opaque: [u8; 0] }
 pub struct crt_strtox_c_string_character_source_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct crt_strtox_floating_point_value { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct crt_strtox_input_adapter_character_source_class___crt_stdio_input__console_input_adapter_char { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -264,6 +258,9 @@ pub struct crt_unique_heap_ptr_struct___acrt_ptd__struct___crt_internal_free_pol
 
 #[repr(C)]
 pub struct crt_unique_heap_ptr_struct___crt_lc_time_data__struct___crt_internal_free_policy { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_unique_heap_ptr_struct___crt_lowio_handle_data__struct___crt_internal_free_policy { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_unique_heap_ptr_wchar_t__struct___crt_internal_free_policy { _opaque: [u8; 0] }

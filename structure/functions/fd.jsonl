@@ -4,9 +4,8 @@
 {"@id":"_log10f_special","symbol_ids":["_log10f_special"]}
 {"@id":"_ltoa","symbol_ids":["_ltoa"]}
 {"@id":"_o__atodbl","symbol_ids":["_o__atodbl"]}
-{"@id":"_o__itoa_s","symbol_ids":["_o__itoa_s"]}
+{"@id":"_o__itoa_s","symbol_ids":["_o__itoa_s","_o__ltoa_s"]}
 {"@id":"_o__localtime64","symbol_ids":["_o__localtime64"]}
-{"@id":"_o__ltoa_s","symbol_ids":["_o__ltoa_s"]}
 {"@id":"_o__mbsnbcnt_l","symbol_ids":["_o__mbsnbcnt_l"]}
 {"@id":"_o_freopen_s","symbol_ids":["_o_freopen_s"]}
 {"@id":"_o_putwchar","symbol_ids":["_o_putwchar"]}

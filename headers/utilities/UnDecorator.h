@@ -1,8 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 37 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 38 member(s).
 class UnDecorator {
+public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getUndecoratedName@UnDecorator@@QEAAPEADPEADH@Z
+    char * getUndecoratedName(char *, int);
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?composeDeclaration@UnDecorator@@CA?AVDName@@AEBV2@@Z
@@ -112,4 +116,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?getZName@UnDecorator@@CA?AVDName@@_N0@Z
     static DName getZName(bool, bool);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?parseDecoratedName@UnDecorator@@CA?AVDName@@XZ
+    static DName parseDecoratedName();
 };
