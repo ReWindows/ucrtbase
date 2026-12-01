@@ -1,8 +1,6 @@
 {"@id":"??$parse_floating_point@V?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@M@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@0@QEAM@Z","symbol_ids":["??$parse_floating_point@V?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@M@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$console_input_adapter@D@__crt_stdio_input@@@0@QEAM@Z"]}
 {"@id":"??1scoped_global_state_reset@__crt_state_management@@QEAA@XZ","symbol_ids":["??1scoped_global_state_reset@__crt_state_management@@QEAA@XZ"]}
-{"@id":"?is_character_allowed_in_string@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@G@Z","symbol_ids":["?is_character_allowed_in_string@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@G@Z","__crt_stdio_input::input_processor<wchar_t,__crt_stdio_input::string_input_adapter<wchar_t> >::is_character_allowed_in_string"]}
-{"@id":"CPtoLocaleName","symbol_ids":["CPtoLocaleName"]}
-{"@id":"RoundFloatToIntegral","symbol_ids":["RoundFloatToIntegral"]}
+{"@id":"?is_character_allowed_in_string@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@G@Z","symbol_ids":["?is_character_allowed_in_string@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@G@Z"]}
 {"@id":"__FrameUnwindToState","symbol_ids":["__FrameUnwindToState"]}
 {"@id":"_mbclen_l","symbol_ids":["_mbclen_l"]}
 {"@id":"_mbsnbcat_l","symbol_ids":["_mbsnbcat_l"]}
@@ -11,15 +9,13 @@
 {"@id":"_o__ismbbtrail_l","symbol_ids":["_o__ismbbtrail_l"]}
 {"@id":"_o__mblen_l","symbol_ids":["_o__mblen_l"]}
 {"@id":"_o__popen","symbol_ids":["_o__popen"]}
-{"@id":"_o__wcstoi64_l","symbol_ids":["_o__wcstoi64_l"]}
+{"@id":"_o__wcstoi64_l","symbol_ids":["_o__wcstoi64_l","_o__wcstoll_l"]}
 {"@id":"_o_is_wctype","symbol_ids":["_o_is_wctype"]}
 {"@id":"_o_setlocale","symbol_ids":["_o_setlocale"]}
 {"@id":"_resetstkoflw","symbol_ids":["_resetstkoflw"]}
 {"@id":"_rmdir","symbol_ids":["_rmdir"]}
 {"@id":"_wrename","symbol_ids":["_wrename"]}
-{"@id":"`common_fsopen<wchar_t>'::`1'::fin$0","symbol_ids":["`common_fsopen<wchar_t>'::`1'::fin$0"]}
 {"@id":"bsearch","symbol_ids":["bsearch"]}
-{"@id":"bx8","symbol_ids":["bx8"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}
 {"@id":"wcspbrk","symbol_ids":["wcspbrk"]}
 {"@id":"wctomb","symbol_ids":["wctomb"]}

@@ -1,19 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29276,"/size":178,"@id":"<lambda_ad52fe89635f51ec3b38e9c3ac6dac81>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431064,"/size":106,"@id":"??$?RV<lambda_a48fd90c2dacdd6561e44078457d03a7>@@AEAV<lambda_ebab98244f73a74f49db879bf13fa982>@@V<lambda_8b3bdacfa7480f205f16cb49964db269>@@@?$__crt_seh_guarded_call@X@@QEAAX$$QEAV<lambda_a48fd90c2dacdd6561e44078457d03a7>@@AEAV<lambda_ebab98244f73a74f49db879bf13fa982>@@$$QEAV<lambda_8b3bdacfa7480f205f16cb49964db269>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21912,"/size":558,"@id":"??$parse_integer@_KV?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_KQEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@0@H_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331132,"/size":69,"@id":"??$wrapped_invoke@P6AHPEBDH@ZPEBDHH@__crt_state_management@@YAHP6AHPEBDH@Z0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344052,"/size":55,"@id":"??$wrapped_invoke@P6APEA_WPEA_WPEB_W@ZPEA_WPEB_WPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEA_WPEB_W@Z01@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76040,"/size":56,"@id":"?initialize@?$dual_state_global@J@__crt_state_management@@QEAAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234156,"/size":134,"@id":"ExFilterRethrow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440912,"/size":32,"@id":"__p__fmode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674048,"/size":16,"@id":"_ismbckata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365936,"/size":64,"@id":"_o__mbsnset_s_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370832,"/size":32,"@id":"_o__ui64tow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379552,"/size":32,"@id":"_o_nextafter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39552,"/size":32,"@id":"_o_towlower"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531472,"/size":16,"@id":"_wctime32_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327801,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_LDOUBLE * __ptr64,char * __ptr64),_LDOUBLE * __ptr64,char * __ptr64,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329985,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,char const * __ptr64,unsigned __int64),wchar_t * __ptr64,char const * __ptr64,unsigned __int64,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48656,"/size":1440,"@id":"common_vsprintf<__crt_stdio_output::standard_base,wchar_t>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564848,"/size":48,"@id":"conjf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133648,"/size":112,"@id":"llround"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91200,"/size":704,"@id":"??$parse_integer@_KV?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_KQEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@0@H_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362544,"/size":92,"@id":"??$wrapped_invoke@P6AHPEBDH@ZPEBDHH@__crt_state_management@@YAHP6AHPEBDH@Z0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372504,"/size":76,"@id":"??$wrapped_invoke@P6APEA_WPEA_WPEB_W@ZPEA_WPEB_WPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEA_WPEB_W@Z01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463184,"/size":32,"@id":"__p__fmode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682800,"/size":16,"@id":"_ismbckata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393264,"/size":64,"@id":"_o__mbsnset_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397984,"/size":32,"@id":"_o__ui64tow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406400,"/size":32,"@id":"_o_nextafter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36288,"/size":32,"@id":"_o_towlower"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548864,"/size":16,"@id":"_wctime32_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575072,"/size":48,"@id":"conjf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139360,"/size":112,"@id":"llround"}

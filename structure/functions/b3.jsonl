@@ -1,15 +1,12 @@
 {"@id":"??$wrapped_invoke@P6APEA_WPEA_W_W@ZPEA_W_WPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEA_W_W@Z01@Z","symbol_ids":["??$wrapped_invoke@P6APEA_WPEA_W_W@ZPEA_W_WPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEA_W_W@Z01@Z"]}
-{"@id":"?write_character@?$stream_output_adapter@D@__crt_stdio_output@@QEBAXDQEAH@Z","symbol_ids":["?write_character@?$stream_output_adapter@D@__crt_stdio_output@@QEBAXDQEAH@Z"]}
+{"@id":"?write_character_without_count_update@?$stream_output_adapter@D@__crt_stdio_output@@QEBA_ND@Z","symbol_ids":["?write_character_without_count_update@?$stream_output_adapter@D@__crt_stdio_output@@QEBA_ND@Z"]}
 {"@id":"__int_cvtsd2si","symbol_ids":["__int_cvtsd2si"]}
 {"@id":"_o____mb_cur_max_func","symbol_ids":["_o____mb_cur_max_func"]}
 {"@id":"_o___conio_common_vcprintf","symbol_ids":["_o___conio_common_vcprintf"]}
 {"@id":"_o__ftelli64","symbol_ids":["_o__ftelli64"]}
 {"@id":"_o__wutime64","symbol_ids":["_o__wutime64"]}
+{"@id":"_o_strtold","symbol_ids":["_o_strtold"]}
 {"@id":"_o_wctob","symbol_ids":["_o_wctob"]}
 {"@id":"_set_errno","symbol_ids":["_set_errno"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_wfinddata64_t * __ptr64),__int64,_wfinddata64_t * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_wfinddata64_t * __ptr64),__int64,_wfinddata64_t * __ptr64,int>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64),unsigned char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64),unsigned char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<long (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,long>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<long (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,long>'::`1'::fin$0"]}
 {"@id":"asctime_s","symbol_ids":["asctime_s"]}
-{"@id":"cleanup_after_error<wchar_t>","symbol_ids":["cleanup_after_error<wchar_t>"]}
 {"@id":"fgetpos","symbol_ids":["fgetpos"]}

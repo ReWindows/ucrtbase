@@ -1,4 +1,5 @@
-{"@id":"??$parse_floating_point_write_result@N@__crt_strtox@@YA?AW4SLD_STATUS@@W4floating_point_parse_result@0@AEBUfloating_point_string@0@QEAN@Z","symbol_ids":["??$parse_floating_point_write_result@N@__crt_strtox@@YA?AW4SLD_STATUS@@W4floating_point_parse_result@0@AEBUfloating_point_string@0@QEAN@Z","__crt_strtox::parse_floating_point_write_result<double>"]}
+{"@id":"??$extract_argument_from_va_list@H_J@?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z","symbol_ids":["??$extract_argument_from_va_list@H_J@?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z"]}
+{"@id":"??$parse_floating_point_write_result@N@__crt_strtox@@YA?AW4SLD_STATUS@@W4floating_point_parse_result@0@AEBUfloating_point_string@0@QEAN@Z","symbol_ids":["??$parse_floating_point_write_result@N@__crt_strtox@@YA?AW4SLD_STATUS@@W4floating_point_parse_result@0@AEBUfloating_point_string@0@QEAN@Z"]}
 {"@id":"??$wrapped_invoke@P6ANNPEAH@ZNPEAHN@__crt_state_management@@YANP6ANNPEAH@ZN0@Z","symbol_ids":["??$wrapped_invoke@P6ANNPEAH@ZNPEAHN@__crt_state_management@@YANP6ANNPEAH@ZN0@Z"]}
 {"@id":"??$wrapped_invoke@P6AXPEAU__timeb32@@@ZPEAU1@X@__crt_state_management@@YAXP6AXPEAU__timeb32@@@Z0@Z","symbol_ids":["??$wrapped_invoke@P6AXPEAU__timeb32@@@ZPEAU1@X@__crt_state_management@@YAXP6AXPEAU__timeb32@@@Z0@Z"]}
 {"@id":"??$wrapped_invoke@P6A_KPEAX@ZPEAX_K@__crt_state_management@@YA_KP6A_KPEAX@Z0@Z","symbol_ids":["??$wrapped_invoke@P6A_KPEAX@ZPEAX_K@__crt_state_management@@YA_KP6A_KPEAX@Z0@Z"]}
@@ -18,8 +19,5 @@
 {"@id":"_wctomb_l","symbol_ids":["_wctomb_l"]}
 {"@id":"_wexecvp","symbol_ids":["_wexecvp"]}
 {"@id":"_wperror","symbol_ids":["_wperror"]}
-{"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(int),int,char * __ptr64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(int),int,char * __ptr64>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,_stat32i64 * __ptr64),wchar_t const * __ptr64,_stat32i64 * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,_stat32i64 * __ptr64),wchar_t const * __ptr64,_stat32i64 * __ptr64,int>'::`1'::fin$0"]}
-{"@id":"common_strtod_l<float,char>","symbol_ids":["common_strtod_l<float,char>"]}
 {"@id":"realloc","symbol_ids":["realloc"]}
 {"@id":"strchr","symbol_ids":["strchr"]}

@@ -3,6 +3,7 @@
 {"@id":"??$wrapped_invoke@P6AIPEBEPEAU__crt_locale_pointers@@@ZPEBEPEAU1@I@__crt_state_management@@YAIP6AIPEBEPEAU__crt_locale_pointers@@@Z01@Z","symbol_ids":["??$wrapped_invoke@P6AIPEBEPEAU__crt_locale_pointers@@@ZPEBEPEAU1@I@__crt_state_management@@YAIP6AIPEBEPEAU__crt_locale_pointers@@@Z01@Z"]}
 {"@id":"?getLastChar@pDNameNode@@UEBADXZ","symbol_ids":["?getLastChar@pDNameNode@@UEBADXZ"]}
 {"@id":"?parse_int_from_format_string@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z","symbol_ids":["?parse_int_from_format_string@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z","?parse_int_from_format_string@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z","?parse_int_from_format_string@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z","?parse_int_from_format_string@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z","?parse_int_from_format_string@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z","?parse_int_from_format_string@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z","?parse_int_from_format_string@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z"]}
+{"@id":"?write_integer@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_N_K@Z","symbol_ids":["?write_integer@?$input_processor@_WV?$string_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_N_K@Z"]}
 {"@id":"__dcrt_get_narrow_environment_from_os","symbol_ids":["__dcrt_get_narrow_environment_from_os"]}
 {"@id":"__iscsym","symbol_ids":["__iscsym"]}
 {"@id":"_dup","symbol_ids":["_dup"]}
@@ -10,7 +11,6 @@
 {"@id":"_fpreset","symbol_ids":["_fpreset"]}
 {"@id":"_get_narrow_winmain_command_line","symbol_ids":["_get_narrow_winmain_command_line"]}
 {"@id":"_ismbcupper_l","symbol_ids":["_ismbcupper_l"]}
-{"@id":"_logf_special_common","symbol_ids":["_logf_special_common"]}
 {"@id":"_mbsnbicoll_l","symbol_ids":["_mbsnbicoll_l"]}
 {"@id":"_memccpy","symbol_ids":["_memccpy"]}
 {"@id":"_o___p__environ","symbol_ids":["_o___p__environ"]}
@@ -20,10 +20,5 @@
 {"@id":"_register_onexit_function","symbol_ids":["_register_onexit_function"]}
 {"@id":"_rotr64","symbol_ids":["_rotr64"]}
 {"@id":"_set_app_type","symbol_ids":["_set_app_type"]}
-{"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,double,int * __ptr64),double,double,int * __ptr64,double>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,double,int * __ptr64),double,double,int * __ptr64,double>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<long double (__cdecl*)(long double,long double,int * __ptr64),long double,long double,int * __ptr64,long double>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(long double),long double,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(long double),long double,int>'::`1'::fin$0"]}
-{"@id":"common_fseek_nolock","symbol_ids":["common_fseek_nolock"]}
-{"@id":"common_utime<long,wchar_t,__utimbuf32>","symbol_ids":["common_utime<long,wchar_t,__utimbuf32>"]}
 {"@id":"csin","symbol_ids":["csin"]}
-{"@id":"di0","symbol_ids":["di0"]}
 {"@id":"setbuf","symbol_ids":["setbuf"]}

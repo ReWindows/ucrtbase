@@ -1,16 +1,12 @@
 {"@id":"??$is_wide_character_specifier@D@__crt_stdio_output@@YA_N_KDW4length_modifier@0@@Z","symbol_ids":["??$is_wide_character_specifier@D@__crt_stdio_output@@YA_N_KDW4length_modifier@0@@Z"]}
 {"@id":"??$wrapped_invoke@P6AHHJ@ZHJH@__crt_state_management@@YAHP6AHHJ@ZHJ@Z","symbol_ids":["??$wrapped_invoke@P6AHHJ@ZHJH@__crt_state_management@@YAHP6AHHJ@ZHJ@Z"]}
 {"@id":"??$wrapped_invoke@P6AHI@ZIH@__crt_state_management@@YAHP6AHI@ZI@Z","symbol_ids":["??$wrapped_invoke@P6AHI@ZIH@__crt_state_management@@YAHP6AHI@ZI@Z"]}
-{"@id":"??$wrapped_invoke@P6AHPEAD_KPEBD@ZPEAD_KPEBDH@__crt_state_management@@YAHP6AHPEAD_KPEBD@Z012@Z","symbol_ids":["??$wrapped_invoke@P6AHPEAD_KPEBD@ZPEAD_KPEBDH@__crt_state_management@@YAHP6AHPEAD_KPEBD@Z012@Z"]}
+{"@id":"??$wrapped_invoke@P6AHPEAD_KPEBD@ZPEAD_KPEBDH@__crt_state_management@@YAHP6AHPEAD_KPEBD@Z012@Z","symbol_ids":["??$wrapped_invoke@P6AHPEAD_KPEBD@ZPEAD_KPEBDH@__crt_state_management@@YAHP6AHPEAD_KPEBD@Z012@Z","??$wrapped_invoke@P6AHPEA_W_KPEB_W@ZPEA_W_KPEB_WH@__crt_state_management@@YAHP6AHPEA_W_KPEB_W@Z012@Z","??$wrapped_invoke@P6AHPEBD0_K@ZPEBDPEBD_KH@__crt_state_management@@YAHP6AHPEBD0_K@Z001@Z","??$wrapped_invoke@P6AHPEB_W0_K@ZPEB_WPEB_W_KH@__crt_state_management@@YAHP6AHPEB_W0_K@Z001@Z"]}
 {"@id":"_atoi64","symbol_ids":["_atoi64","atoll"]}
-{"@id":"_dsin","symbol_ids":["_dsin"]}
+{"@id":"_dsin","symbol_ids":["_dsin","_ldsin"]}
 {"@id":"_ldexp","symbol_ids":["_ldexp"]}
 {"@id":"_o__findnext64i32","symbol_ids":["_o__findnext64i32"]}
 {"@id":"_o__mbsnbcat_s_l","symbol_ids":["_o__mbsnbcat_s_l"]}
 {"@id":"_o__set_thread_local_invalid_parameter_handler","symbol_ids":["_o__set_thread_local_invalid_parameter_handler"]}
 {"@id":"_utime64","symbol_ids":["_utime64"]}
 {"@id":"_wctime64_s","symbol_ids":["_wctime64_s"]}
-{"@id":"`__crt_state_management::wrapped_invoke<unsigned long (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64,int),char const * __ptr64,char * __ptr64 * __ptr64,int,unsigned long>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned long (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64,int),char const * __ptr64,char * __ptr64 * __ptr64,int,unsigned long>'::`1'::fin$0"]}
-{"@id":"`common_fdopen<char>'::`1'::fin$0","symbol_ids":["`common_fdopen<char>'::`1'::fin$0"]}
-{"@id":"cx32","symbol_ids":["cx32"]}
-{"@id":"evaluate","symbol_ids":["evaluate"]}

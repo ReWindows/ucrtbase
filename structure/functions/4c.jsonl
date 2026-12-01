@@ -1,5 +1,5 @@
 {"@id":"??$wrapped_invoke@P6AXPEADPEBD111@ZPEADPEBDPEBDPEBDPEBDX@__crt_state_management@@YAXP6AXPEADPEBD111@Z01111@Z","symbol_ids":["??$wrapped_invoke@P6AXPEADPEBD111@ZPEADPEBDPEBDPEBDPEBDX@__crt_state_management@@YAXP6AXPEADPEBD111@Z01111@Z"]}
-{"@id":"?process@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@QEAAHXZ","symbol_ids":["?process@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@QEAAHXZ","__crt_stdio_input::input_processor<char,__crt_stdio_input::string_input_adapter<char> >::process"]}
+{"@id":"?process@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@QEAAHXZ","symbol_ids":["?process@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@QEAAHXZ"]}
 {"@id":"__acrt_getptd_noexit","symbol_ids":["__acrt_getptd_noexit"]}
 {"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
 {"@id":"_fclose_nolock","symbol_ids":["_fclose_nolock"]}
@@ -9,8 +9,3 @@
 {"@id":"_o_fseek","symbol_ids":["_o_fseek"]}
 {"@id":"_o_wcstoul","symbol_ids":["_o_wcstoul"]}
 {"@id":"_wfindfirst64i32","symbol_ids":["_wfindfirst64i32"]}
-{"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(float),float,__int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(float),float,__int64>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(long double),long double,__int64>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(float * __ptr64,short),float * __ptr64,short,short>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<short (__cdecl*)(float * __ptr64,short),float * __ptr64,short,short>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<unsigned int (__cdecl*)(unsigned int,_diskfree_t * __ptr64),unsigned int,_diskfree_t * __ptr64,unsigned int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned int (__cdecl*)(unsigned int,_diskfree_t * __ptr64),unsigned int,_diskfree_t * __ptr64,unsigned int>'::`1'::fin$0"]}
-{"@id":"common_get_or_create_environment_nolock<char>","symbol_ids":["common_get_or_create_environment_nolock<char>"]}
-{"@id":"si0","symbol_ids":["si0"]}

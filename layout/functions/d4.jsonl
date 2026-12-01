@@ -1,13 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37868,"/size":164,"@id":"__acrt_LCMapStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406608,"/size":16,"@id":"_findfirst64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116672,"/size":416,"@id":"_fread_nolock_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538176,"/size":208,"@id":"_get_tzname"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193456,"/size":316,"@id":"_handle_errorf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675264,"/size":16,"@id":"_ismbcupper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362288,"/size":32,"@id":"_o__mbccpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368000,"/size":32,"@id":"_o__rmtmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375216,"/size":32,"@id":"_o__wunlink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376816,"/size":32,"@id":"_o_fmaf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338019,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,long double),double,long double,double>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322719,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 * __ptr64),int,__utimbuf64 * __ptr64,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47040,"/size":544,"@id":"isdigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73560,"/size":560,"@id":"__acrt_LCMapStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429584,"/size":16,"@id":"_findfirst64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20608,"/size":416,"@id":"_fread_nolock_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555088,"/size":880,"@id":"_get_tzname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201184,"/size":308,"@id":"_handle_errorf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684016,"/size":16,"@id":"_ismbcupper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389616,"/size":32,"@id":"_o__mbccpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395296,"/size":32,"@id":"_o__rmtmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402080,"/size":32,"@id":"_o__wunlink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403680,"/size":32,"@id":"_o_fmaf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":48,"@id":"isdigit"}

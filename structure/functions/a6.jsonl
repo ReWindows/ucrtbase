@@ -1,6 +1,7 @@
 {"@id":"??$wrapped_invoke@P6AHPEBD_K@ZPEBD_KH@__crt_state_management@@YAHP6AHPEBD_K@Z01@Z","symbol_ids":["??$wrapped_invoke@P6AHPEBD_K@ZPEBD_KH@__crt_state_management@@YAHP6AHPEBD_K@Z01@Z"]}
 {"@id":"??$wrapped_invoke@P6AHPEB_WPEAU_stat64@@@ZPEB_WPEAU1@H@__crt_state_management@@YAHP6AHPEB_WPEAU_stat64@@@Z01@Z","symbol_ids":["??$wrapped_invoke@P6AHPEB_WPEAU_stat64@@@ZPEB_WPEAU1@H@__crt_state_management@@YAHP6AHPEB_WPEAU_stat64@@@Z01@Z"]}
 {"@id":"??$wrapped_invoke@P6AXXZ$$VX@__crt_state_management@@YAXP6AXXZ@Z","symbol_ids":["??$wrapped_invoke@P6AXXZ$$VX@__crt_state_management@@YAXP6AXXZ@Z"]}
+{"@id":"?process_state@?$input_processor@_WV?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ","symbol_ids":["?process_state@?$input_processor@_WV?$stream_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"]}
 {"@id":"__acrt_LCIDToLocaleName","symbol_ids":["__acrt_LCIDToLocaleName"]}
 {"@id":"__acrt_can_show_message_box","symbol_ids":["__acrt_can_show_message_box"]}
 {"@id":"__local_stdio_printf_options","symbol_ids":["__local_stdio_printf_options"]}
@@ -8,11 +9,7 @@
 {"@id":"_o___conio_common_vcwprintf_s","symbol_ids":["_o___conio_common_vcwprintf_s"]}
 {"@id":"_o__ismbbalnum_l","symbol_ids":["_o__ismbbalnum_l"]}
 {"@id":"_o_nexttowardl","symbol_ids":["_o_nexttowardl"]}
-{"@id":"_o_strtoull","symbol_ids":["_o_strtoull"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__crt_locale_pointers * __ptr64),int,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__crt_locale_pointers * __ptr64),int,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,_iobuf * __ptr64),int,_iobuf * __ptr64,int>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned int,__crt_locale_pointers * __ptr64),unsigned int,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned long,_EXCEPTION_POINTERS * __ptr64),unsigned long,_EXCEPTION_POINTERS * __ptr64,int>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<unsigned int (__cdecl*)(unsigned int,__crt_locale_pointers * __ptr64),unsigned int,__crt_locale_pointers * __ptr64,unsigned int>'::`1'::fin$0"]}
-{"@id":"common_atof_l<wchar_t>","symbol_ids":["common_atof_l<wchar_t>"]}
 {"@id":"cproj","symbol_ids":["cproj","cprojl"]}
 {"@id":"pow","symbol_ids":["pow"]}
 {"@id":"strerror","symbol_ids":["strerror"]}
-{"@id":"uninitialize_vcruntime","symbol_ids":["uninitialize_vcruntime"]}
 {"@id":"wctob","symbol_ids":["wctob"]}

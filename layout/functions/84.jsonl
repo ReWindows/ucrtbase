@@ -1,15 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":484216,"/size":69,"@id":"<lambda_283d5cd4935f5253d095a945c5771a1b>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326244,"/size":82,"@id":"??$wrapped_invoke@P6AHPEAHPEBDHHH@ZPEAHPEBDHHHH@__crt_state_management@@YAHP6AHPEAHPEBDHHH@Z01HHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339792,"/size":40,"@id":"??$wrapped_invoke@P6AP6AXXZP6AXXZ@ZP6AXXZP6AXXZ@__crt_state_management@@YAP6AXXZP6AP6AXXZP6AXXZ@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177693,"/size":10,"@id":"__int64_cvtsi2ss"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671104,"/size":32,"@id":"_execvp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612864,"/size":12,"@id":"_ldtest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70320,"/size":80,"@id":"_malloc_base"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688144,"/size":16,"@id":"_mbsninc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352720,"/size":64,"@id":"_o___stdio_common_vfwprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357328,"/size":16,"@id":"_o__get_doserrno"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362064,"/size":48,"@id":"_o__makepath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362704,"/size":32,"@id":"_o__mbctokata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373568,"/size":32,"@id":"_o__wfopen_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324048,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(float,float),float,float,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414068,"/size":164,"@id":"common_stat_handle_file_not_opened<_stat32i64>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356368,"/size":104,"@id":"??$wrapped_invoke@P6AHPEAHPEBDHHH@ZPEAHPEBDHHHH@__crt_state_management@@YAHP6AHPEAHPEBDHHH@Z01HHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368452,"/size":60,"@id":"??$wrapped_invoke@P6AP6AXXZP6AXXZ@ZP6AXXZP6AXXZ@__crt_state_management@@YAP6AXXZP6AP6AXXZP6AXXZ@Z0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184397,"/size":10,"@id":"__int64_cvtsi2ss"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679984,"/size":32,"@id":"_execvp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619568,"/size":16,"@id":"_ldtest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62800,"/size":512,"@id":"_malloc_base"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696896,"/size":16,"@id":"_mbsninc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380368,"/size":64,"@id":"_o___stdio_common_vfwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384832,"/size":16,"@id":"_o__get_doserrno"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389360,"/size":48,"@id":"_o__makepath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390032,"/size":32,"@id":"_o__mbctokata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400544,"/size":32,"@id":"_o__wfopen_s"}

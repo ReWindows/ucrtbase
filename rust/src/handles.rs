@@ -35,40 +35,13 @@ pub struct crt_char_traits_wchar_t { _opaque: [u8; 0] }
 pub struct crt_deferred_errno_cache { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct crt_errno_guard { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_seh_guarded_call_bool { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_seh_guarded_call_char { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_seh_guarded_call_int { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_seh_guarded_call_uint64_t { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_seh_guarded_call_unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_seh_guarded_call_void { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct crt_state_management { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_state_management_dual_state_global_long { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_state_management_scoped_global_state_reset { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_stdio_input { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_stdio_input_console_input_adapter_char { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_stdio_input_console_input_adapter_wchar_t { _opaque: [u8; 0] }
@@ -119,12 +92,6 @@ pub struct crt_stdio_input_string_input_adapter_wchar_t { _opaque: [u8; 0] }
 pub struct crt_stdio_output { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct crt_stdio_output_console_output_adapter_char { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_stdio_output_console_output_adapter_wchar_t { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct crt_stdio_output_format_validation_base_char__class___crt_stdio_output__console_output_adapter_char { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -144,6 +111,15 @@ pub struct crt_stdio_output_format_validation_base_wchar_t__class___crt_stdio_ou
 
 #[repr(C)]
 pub struct crt_stdio_output_formatting_buffer { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_stdio_output_output_adapter_common_char__class___crt_stdio_output__stream_output_adapter_char { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_stdio_output_output_adapter_common_wchar_t__class___crt_stdio_output__console_output_adapter_wchar_t { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_stdio_output_output_adapter_common_wchar_t__class___crt_stdio_output__stream_output_adapter_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_stdio_output_output_processor_char__class___crt_stdio_output__console_output_adapter_char___class___crt_stdio_output__format_validation_base_char__class___crt_stdio_output__console_output_adapter_char { _opaque: [u8; 0] }
@@ -270,9 +246,6 @@ pub struct crt_strtox_input_adapter_character_source_class___crt_stdio_input__st
 
 #[repr(C)]
 pub struct crt_unique_heap_ptr_char__struct___crt_internal_free_policy { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_unique_heap_ptr_char__struct___crt_public_free_policy { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_unique_heap_ptr_struct___acrt_ptd__struct___crt_internal_free_policy { _opaque: [u8; 0] }

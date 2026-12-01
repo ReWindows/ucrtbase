@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 36 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 37 member(s).
 class UnDecorator {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -57,6 +57,9 @@ private:
     // Symbol: ?getFunctionIndirectType@UnDecorator@@CA?AVDName@@AEBV2@@Z
     static DName getFunctionIndirectType(DName const &);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?getLexicalFrame@UnDecorator@@CA?AVDName@@XZ
+    static DName getLexicalFrame();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?getNumberOfDimensions@UnDecorator@@CAHXZ
     static int getNumberOfDimensions();
     // Category: Method | Source: PDB Internal
@@ -84,8 +87,8 @@ private:
     // Symbol: ?getSignedDimension@UnDecorator@@CA?AVDName@@XZ
     static DName getSignedDimension();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?getStringEncoding@UnDecorator@@CA?AVDName@@PEADH@Z
-    static DName getStringEncoding(char *, int);
+    // Symbol: ?getStringEncoding@UnDecorator@@CA?AVDName@@PEBDH@Z
+    static DName getStringEncoding(char const *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getSymbolName@UnDecorator@@CA?AVDName@@XZ
     static DName getSymbolName();
