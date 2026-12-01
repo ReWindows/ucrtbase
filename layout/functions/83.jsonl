@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":611512,"/size":48,"@id":"??$is_integral_specifier@_W@?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@CA_N_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262960,"/size":72,"@id":"??$wrapped_invoke@P6AHHPEAD_KH@ZHPEAD_KHH@__crt_state_management@@YAHP6AHHPEAD_KH@ZH01H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":284200,"/size":55,"@id":"??$wrapped_invoke@P6APEAEPEBEPEAU__crt_locale_pointers@@@ZPEBEPEAU1@PEAE@__crt_state_management@@YAPEAEP6APEAEPEBEPEAU__crt_locale_pointers@@@Z01@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287472,"/size":40,"@id":"??$wrapped_invoke@P6APEA_WPEBJ@ZPEBJPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEBJ@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217296,"/size":16,"@id":"??3@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45400,"/size":104,"@id":"__acrt_FlsSetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61252,"/size":424,"@id":"__acrt_get_qualified_locale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296912,"/size":48,"@id":"_o__aligned_recalloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300992,"/size":32,"@id":"_o__get_errno"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306384,"/size":32,"@id":"_o__mbcjmstojis_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315200,"/size":32,"@id":"_o__ungetc_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324736,"/size":32,"@id":"_o_nearbyint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327456,"/size":48,"@id":"_o_wcsrtombs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519488,"/size":16,"@id":"_wasctime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282723,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(char * __ptr64,char const * __ptr64,char * __ptr64 * __ptr64),char * __ptr64,char const * __ptr64,char * __ptr64 * __ptr64,char * __ptr64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15088,"/size":51,"@id":"find_end_of_double_null_terminated_sequence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95280,"/size":1344,"@id":"log"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476912,"/size":48,"@id":"??$is_integral_specifier@_W@?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@CA_N_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263008,"/size":72,"@id":"??$wrapped_invoke@P6AHHPEAD_KH@ZHPEAD_KHH@__crt_state_management@@YAHP6AHHPEAD_KH@ZH01H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284284,"/size":55,"@id":"??$wrapped_invoke@P6APEAEPEBEPEAU__crt_locale_pointers@@@ZPEBEPEAU1@PEAE@__crt_state_management@@YAPEAEP6APEAEPEBEPEAU__crt_locale_pointers@@@Z01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287276,"/size":40,"@id":"??$wrapped_invoke@P6APEA_WPEBJ@ZPEBJPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEBJ@Z0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217344,"/size":16,"@id":"??3@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47608,"/size":104,"@id":"__acrt_FlsSetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62836,"/size":424,"@id":"__acrt_get_qualified_locale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296960,"/size":48,"@id":"_o__aligned_recalloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301008,"/size":32,"@id":"_o__get_errno"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306464,"/size":32,"@id":"_o__mbcjmstojis_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315248,"/size":32,"@id":"_o__ungetc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324784,"/size":32,"@id":"_o_nearbyint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327536,"/size":48,"@id":"_o_wcsrtombs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519920,"/size":16,"@id":"_wasctime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282927,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(char * __ptr64,char const * __ptr64,char * __ptr64 * __ptr64),char * __ptr64,char const * __ptr64,char * __ptr64 * __ptr64,char * __ptr64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":51,"@id":"find_end_of_double_null_terminated_sequence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95328,"/size":1344,"@id":"log"}
