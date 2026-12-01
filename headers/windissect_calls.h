@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 4121954014U || rva >= image_size) return nullptr;
+if (live_timestamp != 1390115373U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "c43e5b334a71341c639912ed40bd0029edc283d96a36958f4b33d1c010fe04bc"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "6430f1611cebfaccf0c0c78428968bdb9b4a982c9112f42d3c2166fdec77f431"; }
 
 // RVA 0x1008; ??$type_case_integer@$09@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_N@Z; PDB internal.
 [[nodiscard]] inline bool output_processor_char__class___crt_stdio_output__stream_output_adapter_char___c_77226249dd034d8f(void* self, bool p0) {
