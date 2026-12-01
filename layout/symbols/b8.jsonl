@@ -2,21 +2,21 @@
 {"/rva":513488,"/size":140,"/vaddr":6442964432,"@id":"??$extract_argument_from_va_list@I_J@?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z"}
 {"/rva":141044,"/size":60,"/vaddr":6442591988,"@id":"??$wrapped_invoke@P6AHPEAU_iobuf@@PEA_J@ZPEAU1@PEA_JH@__crt_state_management@@YAHP6AHPEAU_iobuf@@PEA_J@Z01@Z"}
 {"/rva":744424,"/size":0,"/vaddr":6443195368,"@id":"??_7bad_exception@std@@6B@"}
-{"/rva":843168,"/size":0,"/vaddr":6443294112,"@id":"??_C@_0P@FNPOCJBE@protocol?5error@"}
-{"/rva":841832,"/size":0,"/vaddr":6443292776,"@id":"??_C@_1BG@CIOGKHPB@?$AAs?$AAr?$AA?9?$AAs?$AAp?$AA?9?$AAl?$AAa?$AAt?$AAn@"}
-{"/rva":837016,"/size":0,"/vaddr":6443287960,"@id":"??_C@_1M@BJNKEDC@?$AAc?$AAa?$AA?9?$AAE?$AAS@"}
-{"/rva":841936,"/size":0,"/vaddr":6443292880,"@id":"??_C@_1M@CNJOFAK@?$AAt?$AAe?$AA?9?$AAi?$AAn@"}
-{"/rva":841088,"/size":0,"/vaddr":6443292032,"@id":"??_C@_1M@PACPMGPH@?$AAk?$AAk?$AA?9?$AAk?$AAz@"}
-{"/rva":838264,"/size":0,"/vaddr":6443289208,"@id":"??_C@_1M@PGKJFFGL@?$AAe?$AAs?$AA?9?$AAM?$AAX@"}
-{"/rva":833456,"/size":0,"/vaddr":6443284400,"@id":"??_R2__non_rtti_object@std@@8"}
+{"/rva":843360,"/size":0,"/vaddr":6443294304,"@id":"??_C@_0P@FNPOCJBE@protocol?5error@"}
+{"/rva":842024,"/size":0,"/vaddr":6443292968,"@id":"??_C@_1BG@CIOGKHPB@?$AAs?$AAr?$AA?9?$AAs?$AAp?$AA?9?$AAl?$AAa?$AAt?$AAn@"}
+{"/rva":837208,"/size":0,"/vaddr":6443288152,"@id":"??_C@_1M@BJNKEDC@?$AAc?$AAa?$AA?9?$AAE?$AAS@"}
+{"/rva":842128,"/size":0,"/vaddr":6443293072,"@id":"??_C@_1M@CNJOFAK@?$AAt?$AAe?$AA?9?$AAi?$AAn@"}
+{"/rva":841280,"/size":0,"/vaddr":6443292224,"@id":"??_C@_1M@PACPMGPH@?$AAk?$AAk?$AA?9?$AAk?$AAz@"}
+{"/rva":838456,"/size":0,"/vaddr":6443289400,"@id":"??_C@_1M@PGKJFFGL@?$AAe?$AAs?$AA?9?$AAM?$AAX@"}
+{"/rva":833648,"/size":0,"/vaddr":6443284592,"@id":"??_R2__non_rtti_object@std@@8"}
 {"/rva":638972,"/size":80,"/vaddr":6443089916,"@id":"?is_character_allowed_in_string@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEBA_NW4conversion_mode@2@H@Z"}
 {"/rva":517304,"/size":0,"/vaddr":6442968248,"@id":"?parse_int_from_format_string@?$output_processor@_WV?$console_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NQEAH@Z"}
 {"/rva":250560,"/size":80,"/vaddr":6442701504,"@id":"__FrameUnwindFilter"}
 {"/rva":462640,"/size":352,"/vaddr":6442913584,"@id":"__acrt_call_reportfault"}
 {"/rva":195328,"/size":13,"/vaddr":6442646272,"@id":"__int_sqrtss"}
-{"/rva":779088,"/size":0,"/vaddr":6443230032,"@id":"__log10_256_lead"}
-{"/rva":856872,"/size":0,"/vaddr":6443307816,"@id":"__real@3f316000"}
-{"/rva":857760,"/size":0,"/vaddr":6443308704,"@id":"__real@40dccc8000000000"}
+{"/rva":779264,"/size":0,"/vaddr":6443230208,"@id":"__log10_256_lead"}
+{"/rva":857064,"/size":0,"/vaddr":6443308008,"@id":"__real@3f316000"}
+{"/rva":857952,"/size":0,"/vaddr":6443308896,"@id":"__real@40dccc8000000000"}
 {"/rva":675376,"/size":12,"/vaddr":6443126320,"@id":"_lseeki64"}
 {"/rva":735072,"/size":176,"/vaddr":6443186016,"@id":"_mbcjistojms_l"}
 {"/rva":725552,"/size":16,"/vaddr":6443176496,"@id":"_mbsnbicoll"}
@@ -28,7 +28,7 @@
 {"/rva":416048,"/size":32,"/vaddr":6442866992,"@id":"_o_lrint"}
 {"/rva":679328,"/size":32,"/vaddr":6443130272,"@id":"_tell"}
 {"/rva":168016,"/size":384,"/vaddr":6442618960,"@id":"_wcsxfrm_l"}
-{"/rva":772608,"/size":0,"/vaddr":6443223552,"@id":"_wctype"}
+{"/rva":772784,"/size":0,"/vaddr":6443223728,"@id":"_wctype"}
 {"/rva":669680,"/size":12,"/vaddr":6443120624,"@id":"_wunlink"}
 {"/procedure_size":20,"/rva":309077,"/size":20,"/vaddr":6442760021,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(void (__cdecl*)(void *),unsigned int,void *),void (__cdecl*)(void *),unsigned int,void *,unsigned __int64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":379653,"/size":20,"/vaddr":6442830597,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*(__cdecl*)(void))(wchar_t const *,wchar_t const *,wchar_t const *,unsigned int,unsigned __int64),void (__cdecl*)(wchar_t const *,wchar_t const *,wchar_t const *,unsigned int,unsigned __int64)>'::`1'::fin$0"}
