@@ -6,3 +6,13 @@
 {"@id":"_mkgmtime64","symbol_ids":["_mkgmtime64"]}
 {"@id":"_o__cgets_s","symbol_ids":["_o__cgets_s"]}
 {"@id":"_o_setbuf","symbol_ids":["_o_setbuf"]}
+{"@id":"`__crt_state_management::wrapped_invoke<float (__cdecl*)(float),float,float>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<float (__cdecl*)(float),float,float>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_finddata64i32_t * __ptr64),__int64,_finddata64i32_t * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_finddata64i32_t * __ptr64),__int64,_finddata64i32_t * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf * __ptr64,__int64 * __ptr64),_iobuf * __ptr64,__int64 * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf * __ptr64,__int64 * __ptr64),_iobuf * __ptr64,__int64 * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char,int),unsigned char,int,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char,int),unsigned char,int,int>'::`1'::fin$0"]}
+{"@id":"common_ctime_s<long,char>","symbol_ids":["common_ctime_s<long,char>"]}
+{"@id":"common_spawnl<char>","symbol_ids":["common_spawnl<char>"]}
+{"@id":"convert_popen_type_to_fdopen_mode<char>","symbol_ids":["convert_popen_type_to_fdopen_mode<char>"]}
+{"@id":"get_path<wchar_t>","symbol_ids":["get_path<wchar_t>"]}
+{"@id":"splitexp#4","symbol_ids":["splitexp"]}
+{"@id":"ungetwc_binary_mode_nolock","symbol_ids":["ungetwc_binary_mode_nolock"]}

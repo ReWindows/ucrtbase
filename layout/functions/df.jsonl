@@ -1,10 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":444892,"/size":132,"@id":"__acrt_EnumSystemLocalesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444972,"/size":132,"@id":"__acrt_EnumSystemLocalesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30132,"/size":140,"@id":"__acrt_stdio_free_tmpfile_name_buffers_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533648,"/size":144,"@id":"__stdio_common_vfprintf_p"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489808,"/size":304,"@id":"_getw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387248,"/size":32,"@id":"_o__ismbcblank"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390592,"/size":32,"@id":"_o__mbscoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393488,"/size":32,"@id":"_o__mbsrev_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399328,"/size":32,"@id":"_o__wcsset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399824,"/size":32,"@id":"_o__wcsupr_s_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408144,"/size":48,"@id":"_o_wcrtomb_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534384,"/size":144,"@id":"__stdio_common_vfprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489888,"/size":170,"@id":"_getw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387408,"/size":32,"@id":"_o__ismbcblank"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390736,"/size":32,"@id":"_o__mbscoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393632,"/size":32,"@id":"_o__mbsrev_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399440,"/size":32,"@id":"_o__wcsset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399936,"/size":32,"@id":"_o__wcsupr_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408224,"/size":48,"@id":"_o_wcrtomb_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367385,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(char const * __ptr64,__crt_locale_pointers * __ptr64),char const * __ptr64,__crt_locale_pointers * __ptr64,double>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209792,"/size":37,"@id":"bp8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24736,"/size":84,"@id":"is_managed_app"}

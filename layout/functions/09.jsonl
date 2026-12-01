@@ -1,10 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":539228,"/size":52,"@id":"?__crt_stdio_path_requires_backslash@@YA_NQEB_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379128,"/size":56,"@id":"?_sopen@@YAHQEBDHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240512,"/size":16,"@id":"__CxxFrameHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78144,"/size":64,"@id":"__acrt_initialize_heap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480896,"/size":176,"@id":"_crt_at_quick_exit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693408,"/size":16,"@id":"_mbsncat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379184,"/size":48,"@id":"_o__Strftime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396912,"/size":32,"@id":"_o__strnicoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569280,"/size":336,"@id":"cbrtf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150688,"/size":464,"@id":"wcsnlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60336,"/size":653,"@id":"<lambda_ebf8c556deb379764da826e7bb46e993>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539964,"/size":52,"@id":"?__crt_stdio_path_requires_backslash@@YA_NQEB_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379208,"/size":56,"@id":"?_sopen@@YAHQEBDHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240560,"/size":16,"@id":"__CxxFrameHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78112,"/size":32,"@id":"__acrt_initialize_heap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480976,"/size":16,"@id":"_crt_at_quick_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693456,"/size":16,"@id":"_mbsncat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379264,"/size":48,"@id":"_o__Strftime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397056,"/size":32,"@id":"_o__strnicoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375221,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(int,char const * __ptr64,char const * __ptr64 const * __ptr64,char const * __ptr64 const * __ptr64),int,char const * __ptr64,char const * __ptr64 const * __ptr64,char const * __ptr64 const * __ptr64,__int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570016,"/size":336,"@id":"cbrtf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150736,"/size":464,"@id":"wcsnlen"}

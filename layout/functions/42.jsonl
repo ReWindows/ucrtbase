@@ -1,15 +1,22 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":501384,"/size":108,"@id":"??$process_floating_point_specifier_t@M@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356936,"/size":92,"@id":"??$wrapped_invoke@P6AHPEAPEAU_iobuf@@PEBD1@ZPEAPEAU1@PEBDPEBDH@__crt_state_management@@YAHP6AHPEAPEAU_iobuf@@PEBD1@Z011@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49904,"/size":422,"@id":"<lambda_a10e4b102d4a2c3aac6f4f48bbdf488f>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501464,"/size":108,"@id":"??$process_floating_point_specifier_t@M@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357188,"/size":69,"@id":"??$wrapped_invoke@P6AHPEAPEAU_iobuf@@PEBD1@ZPEAPEAU1@PEBDPEBDH@__crt_state_management@@YAHP6AHPEAPEAU_iobuf@@PEBD1@Z011@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8772,"/size":28,"@id":"?should_format@?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83096,"/size":168,"@id":"?write_string@?$string_output_adapter@D@__crt_stdio_output@@QEBAXQEBDHQEAHAEAV__crt_deferred_errno_cache@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206896,"/size":48,"@id":"_finite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380880,"/size":32,"@id":"_o__access_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383488,"/size":32,"@id":"_o__fgetc_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384928,"/size":32,"@id":"_o__get_invalid_parameter_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386320,"/size":32,"@id":"_o__isctype_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83064,"/size":168,"@id":"?write_string@?$string_output_adapter@D@__crt_stdio_output@@QEBAXQEBDHQEAHAEAV__crt_deferred_errno_cache@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206944,"/size":48,"@id":"_finite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380960,"/size":32,"@id":"_o__access_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383616,"/size":32,"@id":"_o__fgetc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385088,"/size":32,"@id":"_o__get_invalid_parameter_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386480,"/size":32,"@id":"_o__isctype_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50336,"/size":32,"@id":"_o__wcsicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401008,"/size":16,"@id":"_o__wperror"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582416,"/size":384,"@id":"erf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484416,"/size":16,"@id":"getwc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608320,"/size":112,"@id":"scalblnf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422272,"/size":16,"@id":"wcsrtombs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401120,"/size":16,"@id":"_o__wperror"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433920,"/size":55,"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_3a04bfe258a31910a526c90b4d849d20>,<lambda_1b3ad63c02abf531fe15530b52bade31> & __ptr64,<lambda_1755787d260f86bf828f8bf7552b2658> >'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288944,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(tm * __ptr64),tm * __ptr64,__int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483834,"/size":30,"@id":"`common_fgets<wchar_t>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475200,"/size":189,"@id":"common_assert_to_message_box<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671148,"/size":813,"@id":"construct_environment_block<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440100,"/size":209,"@id":"convert_to_stat_mode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583152,"/size":384,"@id":"erf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484496,"/size":16,"@id":"getwc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609056,"/size":112,"@id":"scalblnf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422352,"/size":16,"@id":"wcsrtombs"}

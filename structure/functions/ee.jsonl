@@ -1,6 +1,7 @@
 {"@id":"??$wrapped_invoke@P6APEA_WHPEA_WH@ZHPEA_WHPEA_W@__crt_state_management@@YAPEA_WP6APEA_WHPEA_WH@ZH0H@Z","symbol_ids":["??$wrapped_invoke@P6APEA_WHPEA_WH@ZHPEA_WHPEA_W@__crt_state_management@@YAPEA_WP6APEA_WHPEA_WH@ZH0H@Z"]}
 {"@id":"_XMMI_FP_Emulation","symbol_ids":["_XMMI_FP_Emulation"]}
 {"@id":"__acrt_initialize_clock","symbol_ids":["__acrt_initialize_clock"]}
+{"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_3a04bfe258a31910a526c90b4d849d20>,<lambda_1b3ad63c02abf531fe15530b52bade31> & __ptr64,<lambda_1755787d260f86bf828f8bf7552b2658> >","symbol_ids":["__crt_seh_guarded_call<int>::operator()<<lambda_3a04bfe258a31910a526c90b4d849d20>,<lambda_1b3ad63c02abf531fe15530b52bade31> & __ptr64,<lambda_1755787d260f86bf828f8bf7552b2658> >"]}
 {"@id":"__current_exception_context","symbol_ids":["__current_exception_context"]}
 {"@id":"__lc_lctowcs","symbol_ids":["__lc_lctowcs"]}
 {"@id":"_invoke_watson","symbol_ids":["_invoke_watson"]}
@@ -10,5 +11,10 @@
 {"@id":"_o_putwc","symbol_ids":["_o_putwc"]}
 {"@id":"_o_rand","symbol_ids":["_o_rand"]}
 {"@id":"_spawnlp","symbol_ids":["_spawnlp"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,_stat32i64 * __ptr64),char const * __ptr64,_stat32i64 * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,_stat32i64 * __ptr64),char const * __ptr64,_stat32i64 * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,unsigned __int64,wchar_t),wchar_t * __ptr64,unsigned __int64,wchar_t,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,unsigned __int64,wchar_t),wchar_t * __ptr64,unsigned __int64,wchar_t,int>'::`1'::fin$0"]}
+{"@id":"compute_iso_year","symbol_ids":["compute_iso_year"]}
+{"@id":"generate_tmpfile_file_name<char>","symbol_ids":["generate_tmpfile_file_name<char>"]}
+{"@id":"internal_islower_l","symbol_ids":["internal_islower_l"]}
 {"@id":"localeconv","symbol_ids":["localeconv"]}
 {"@id":"wcstombs","symbol_ids":["wcstombs"]}
