@@ -143,6 +143,9 @@ pub struct crt_stdio_output_output_adapter_data_wchar_t__class___crt_stdio_outpu
 pub struct crt_stdio_output_output_adapter_data_wchar_t__class___crt_stdio_output__stream_output_adapter_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct crt_stdio_output_output_adapter_data_wchar_t__class___crt_stdio_output__string_output_adapter_wchar_t { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct crt_stdio_output_output_processor_char__class___crt_stdio_output__console_output_adapter_char___class___crt_stdio_output__format_validation_base_char__class___crt_stdio_output__console_output_adapter_char { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -336,9 +339,6 @@ pub struct lambda_bdd123a27a08a14f93fbf44b617d0736 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_c728f12739a3597330a783bb0930d4cc { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_ee7c83d9f0cd4f1299194e0a8d424b67 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct pDNameNode { _opaque: [u8; 0] }

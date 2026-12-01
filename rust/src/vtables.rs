@@ -10,52 +10,52 @@ pub struct VTableInfo { pub name: &'static str, pub rva: u32, pub first_slot: us
 pub struct VTableSlot { pub table_rva: u32, pub slot: u32, pub byte_offset: u32, pub target_rva: u32, pub target_id: Option<&'static str>, pub target_name: Option<&'static str>, pub ambiguous: bool, pub this_adjustment: Option<i32> }
 
 pub static VTABLES: &[VTableInfo] = &[
-    VTableInfo { name: "const pcharNode::`vftable'", rva: 0xF9638, first_slot: 0, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const charNode::`vftable'", rva: 0xF9660, first_slot: 4, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const type_info::`vftable'", rva: 0xF9798, first_slot: 8, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const pairNode::`vftable'", rva: 0xF9898, first_slot: 9, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const std::exception::`vftable'", rva: 0xF9B70, first_slot: 13, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const std::bad_exception::`vftable'", rva: 0xF9B88, first_slot: 15, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const std::bad_cast::`vftable'", rva: 0xF9BA0, first_slot: 17, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const std::bad_typeid::`vftable'", rva: 0xF9BB8, first_slot: 19, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const std::__non_rtti_object::`vftable'", rva: 0xF9BD0, first_slot: 21, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const DNameStatusNode::`vftable'", rva: 0xFA418, first_slot: 24, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const pDNameNode::`vftable'", rva: 0xFA440, first_slot: 28, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const pairNode::`vftable'", rva: 0xFC698, first_slot: 0, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const charNode::`vftable'", rva: 0xFC7D8, first_slot: 4, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const DNameStatusNode::`vftable'", rva: 0xFDCC8, first_slot: 8, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const type_info::`vftable'", rva: 0xFDCF0, first_slot: 12, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const std::exception::`vftable'", rva: 0xFDD08, first_slot: 14, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const std::bad_exception::`vftable'", rva: 0xFDD20, first_slot: 16, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const std::bad_cast::`vftable'", rva: 0xFDD38, first_slot: 18, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const std::bad_typeid::`vftable'", rva: 0xFDD50, first_slot: 20, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const std::__non_rtti_object::`vftable'", rva: 0xFDD68, first_slot: 22, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const pcharNode::`vftable'", rva: 0xFE5B8, first_slot: 24, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const pDNameNode::`vftable'", rva: 0xFE5E0, first_slot: 28, slot_count: 4, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
-    VTableSlot { table_rva: 0xF9638, slot: 0, byte_offset: 0, target_rva: 0x977A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9638, slot: 1, byte_offset: 8, target_rva: 0x977A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9638, slot: 2, byte_offset: 16, target_rva: 0xEAC60, target_id: Some("?getLastChar@pcharNode@@UEBADXZ"), target_name: Some("public: virtual char __cdecl pcharNode::getLastChar(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9638, slot: 3, byte_offset: 24, target_rva: 0x87A80, target_id: Some("?getString@pcharNode@@UEBAPEADPEAD0@Z"), target_name: Some("public: virtual char * __cdecl pcharNode::getString(char *, char *) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9660, slot: 0, byte_offset: 0, target_rva: 0x9C240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9660, slot: 1, byte_offset: 8, target_rva: 0x9C240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9660, slot: 2, byte_offset: 16, target_rva: 0xEABF0, target_id: Some("?getLastChar@charNode@@UEBADXZ"), target_name: Some("public: virtual char __cdecl charNode::getLastChar(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9660, slot: 3, byte_offset: 24, target_rva: 0xEBD40, target_id: Some("?getString@charNode@@UEBAPEADPEAD0@Z"), target_name: Some("public: virtual char * __cdecl charNode::getString(char *, char *) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9798, slot: 0, byte_offset: 0, target_rva: 0xB40B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9898, slot: 0, byte_offset: 0, target_rva: 0x8C730, target_id: Some("?length@pairNode@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl pairNode::length(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9898, slot: 1, byte_offset: 8, target_rva: 0xED200, target_id: Some("?raw_length@pairNode@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl pairNode::raw_length(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9898, slot: 2, byte_offset: 16, target_rva: 0xEAC20, target_id: Some("?getLastChar@pairNode@@UEBADXZ"), target_name: Some("public: virtual char __cdecl pairNode::getLastChar(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9898, slot: 3, byte_offset: 24, target_rva: 0x91860, target_id: Some("?getString@pairNode@@UEBAPEADPEAD0@Z"), target_name: Some("public: virtual char * __cdecl pairNode::getString(char *, char *) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9B70, slot: 0, byte_offset: 0, target_rva: 0xB0C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9B70, slot: 1, byte_offset: 8, target_rva: 0xB1C30, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9B88, slot: 0, byte_offset: 0, target_rva: 0xB0C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9B88, slot: 1, byte_offset: 8, target_rva: 0xB1C30, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9BA0, slot: 0, byte_offset: 0, target_rva: 0xB0C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9BA0, slot: 1, byte_offset: 8, target_rva: 0xB1C30, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9BB8, slot: 0, byte_offset: 0, target_rva: 0xB0C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9BB8, slot: 1, byte_offset: 8, target_rva: 0xB1C30, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9BD0, slot: 0, byte_offset: 0, target_rva: 0xB0C00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9BD0, slot: 1, byte_offset: 8, target_rva: 0xB1C30, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xF9BD0, slot: 2, byte_offset: 16, target_rva: 0xED4F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xFA418, slot: 0, byte_offset: 0, target_rva: 0xED1E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xFA418, slot: 1, byte_offset: 8, target_rva: 0xED1E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xFA418, slot: 2, byte_offset: 16, target_rva: 0xEABD0, target_id: Some("?getLastChar@DNameStatusNode@@UEBADXZ"), target_name: Some("public: virtual char __cdecl DNameStatusNode::getLastChar(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xFA418, slot: 3, byte_offset: 24, target_rva: 0xEBCF0, target_id: Some("?getString@DNameStatusNode@@UEBAPEADPEAD0@Z"), target_name: Some("public: virtual char * __cdecl DNameStatusNode::getString(char *, char *) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xFA440, slot: 0, byte_offset: 0, target_rva: 0x9BD10, target_id: Some("?length@pDNameNode@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl pDNameNode::length(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xFA440, slot: 1, byte_offset: 8, target_rva: 0xED1F0, target_id: Some("?raw_length@pDNameNode@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl pDNameNode::raw_length(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xFA440, slot: 2, byte_offset: 16, target_rva: 0xEAC00, target_id: Some("?getLastChar@pDNameNode@@UEBADXZ"), target_name: Some("public: virtual char __cdecl pDNameNode::getLastChar(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xFA440, slot: 3, byte_offset: 24, target_rva: 0xEBD60, target_id: Some("?getString@pDNameNode@@UEBAPEADPEAD0@Z"), target_name: Some("public: virtual char * __cdecl pDNameNode::getString(char *, char *) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFC698, slot: 0, byte_offset: 0, target_rva: 0x8F720, target_id: Some("?length@pairNode@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl pairNode::length(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFC698, slot: 1, byte_offset: 8, target_rva: 0xF1F00, target_id: Some("?raw_length@pairNode@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl pairNode::raw_length(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFC698, slot: 2, byte_offset: 16, target_rva: 0xEE7E0, target_id: Some("?getLastChar@pairNode@@UEBADXZ"), target_name: Some("public: virtual char __cdecl pairNode::getLastChar(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFC698, slot: 3, byte_offset: 24, target_rva: 0x980A0, target_id: Some("?getString@pairNode@@UEBAPEADPEAD0@Z"), target_name: Some("public: virtual char * __cdecl pairNode::getString(char *, char *) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFC7D8, slot: 0, byte_offset: 0, target_rva: 0xA2CD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFC7D8, slot: 1, byte_offset: 8, target_rva: 0xA2CD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFC7D8, slot: 2, byte_offset: 16, target_rva: 0xEE7B0, target_id: Some("?getLastChar@charNode@@UEBADXZ"), target_name: Some("public: virtual char __cdecl charNode::getLastChar(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFC7D8, slot: 3, byte_offset: 24, target_rva: 0xF0330, target_id: Some("?getString@charNode@@UEBAPEADPEAD0@Z"), target_name: Some("public: virtual char * __cdecl charNode::getString(char *, char *) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDCC8, slot: 0, byte_offset: 0, target_rva: 0xF1DC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDCC8, slot: 1, byte_offset: 8, target_rva: 0xF1DC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDCC8, slot: 2, byte_offset: 16, target_rva: 0xEE790, target_id: Some("?getLastChar@DNameStatusNode@@UEBADXZ"), target_name: Some("public: virtual char __cdecl DNameStatusNode::getLastChar(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDCC8, slot: 3, byte_offset: 24, target_rva: 0xF02E0, target_id: Some("?getString@DNameStatusNode@@UEBAPEADPEAD0@Z"), target_name: Some("public: virtual char * __cdecl DNameStatusNode::getString(char *, char *) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDCF0, slot: 0, byte_offset: 0, target_rva: 0xC3A10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDCF0, slot: 1, byte_offset: 8, target_rva: 0xBE020, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDD08, slot: 0, byte_offset: 0, target_rva: 0xC0420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDD08, slot: 1, byte_offset: 8, target_rva: 0xC1450, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDD20, slot: 0, byte_offset: 0, target_rva: 0xC0420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDD20, slot: 1, byte_offset: 8, target_rva: 0xC1450, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDD38, slot: 0, byte_offset: 0, target_rva: 0xC0420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDD38, slot: 1, byte_offset: 8, target_rva: 0xC1450, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDD50, slot: 0, byte_offset: 0, target_rva: 0xC0420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDD50, slot: 1, byte_offset: 8, target_rva: 0xC1450, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDD68, slot: 0, byte_offset: 0, target_rva: 0xC0420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFDD68, slot: 1, byte_offset: 8, target_rva: 0xC1450, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFE5B8, slot: 0, byte_offset: 0, target_rva: 0x9D8D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFE5B8, slot: 1, byte_offset: 8, target_rva: 0x9D8D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xFE5B8, slot: 2, byte_offset: 16, target_rva: 0xEE820, target_id: Some("?getLastChar@pcharNode@@UEBADXZ"), target_name: Some("public: virtual char __cdecl pcharNode::getLastChar(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFE5B8, slot: 3, byte_offset: 24, target_rva: 0x8A420, target_id: Some("?getString@pcharNode@@UEBAPEADPEAD0@Z"), target_name: Some("public: virtual char * __cdecl pcharNode::getString(char *, char *) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFE5E0, slot: 0, byte_offset: 0, target_rva: 0xA29B0, target_id: Some("?length@pDNameNode@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl pDNameNode::length(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFE5E0, slot: 1, byte_offset: 8, target_rva: 0xF1EF0, target_id: Some("?raw_length@pDNameNode@@UEBAHXZ"), target_name: Some("public: virtual int __cdecl pDNameNode::raw_length(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFE5E0, slot: 2, byte_offset: 16, target_rva: 0xEE7C0, target_id: Some("?getLastChar@pDNameNode@@UEBADXZ"), target_name: Some("public: virtual char __cdecl pDNameNode::getLastChar(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xFE5E0, slot: 3, byte_offset: 24, target_rva: 0xF0350, target_id: Some("?getString@pDNameNode@@UEBAPEADPEAD0@Z"), target_name: Some("public: virtual char * __cdecl pDNameNode::getString(char *, char *) const"), ambiguous: false, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
@@ -72,49 +72,49 @@ let target = unsafe { *table.add(slot) };
 (!target.is_null()).then_some(target)
 }
 
-/// Slot 0: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
+/// Slot 0: public: virtual int __cdecl pairNode::length(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn pcharNode_vslot_0_abi_equivalent(this: *const c_void) -> i32 {
+pub unsafe fn pairNode_vslot_0_length(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
-/// Slot 1: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
+/// Slot 1: public: virtual int __cdecl pairNode::raw_length(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn pcharNode_vslot_1_abi_equivalent(this: *const c_void) -> i32 {
+pub unsafe fn pairNode_vslot_1_raw_length(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
-/// Slot 2: public: virtual char __cdecl pcharNode::getLastChar(void) const
+/// Slot 2: public: virtual char __cdecl pairNode::getLastChar(void) const
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn pcharNode_vslot_2_getLastChar(this: *const c_void) -> i8 {
+pub unsafe fn pairNode_vslot_2_getLastChar(this: *const c_void) -> i8 {
     let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i8 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
-/// Slot 3: public: virtual char * __cdecl pcharNode::getString(char *, char *) const
+/// Slot 3: public: virtual char * __cdecl pairNode::getString(char *, char *) const
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn pcharNode_vslot_3_getString(this: *const c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
+pub unsafe fn pairNode_vslot_3_getString(this: *const c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
     let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1) }
@@ -174,58 +174,58 @@ pub unsafe fn charNode_vslot_3_getString(this: *const c_void, p0: *mut ::core::f
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn type_info_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 0: public: virtual int __cdecl pairNode::length(void) const
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn pairNode_vslot_0_length(this: *const c_void) -> i32 {
+pub unsafe fn DNameStatusNode_vslot_0_abi_equivalent(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
-/// Slot 1: public: virtual int __cdecl pairNode::raw_length(void) const
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
+/// Slot 1: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn pairNode_vslot_1_raw_length(this: *const c_void) -> i32 {
+pub unsafe fn DNameStatusNode_vslot_1_abi_equivalent(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
-/// Slot 2: public: virtual char __cdecl pairNode::getLastChar(void) const
+/// Slot 2: public: virtual char __cdecl DNameStatusNode::getLastChar(void) const
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn pairNode_vslot_2_getLastChar(this: *const c_void) -> i8 {
+pub unsafe fn DNameStatusNode_vslot_2_getLastChar(this: *const c_void) -> i8 {
     let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i8 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
-/// Slot 3: public: virtual char * __cdecl pairNode::getString(char *, char *) const
+/// Slot 3: public: virtual char * __cdecl DNameStatusNode::getString(char *, char *) const
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn pairNode_vslot_3_getString(this: *const c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
+pub unsafe fn DNameStatusNode_vslot_3_getString(this: *const c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
     let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1) }
+}
+
+/// Slot 0: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn type_info_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
 }
 
 /// Slot 0: multiple names share this proven ABI signature
@@ -354,7 +354,7 @@ pub unsafe fn std____non_rtti_object_vslot_1_what(this: *const c_void) -> *mut :
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn DNameStatusNode_vslot_0_abi_equivalent(this: *const c_void) -> i32 {
+pub unsafe fn pcharNode_vslot_0_abi_equivalent(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
@@ -366,31 +366,31 @@ pub unsafe fn DNameStatusNode_vslot_0_abi_equivalent(this: *const c_void) -> i32
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn DNameStatusNode_vslot_1_abi_equivalent(this: *const c_void) -> i32 {
+pub unsafe fn pcharNode_vslot_1_abi_equivalent(this: *const c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
-/// Slot 2: public: virtual char __cdecl DNameStatusNode::getLastChar(void) const
+/// Slot 2: public: virtual char __cdecl pcharNode::getLastChar(void) const
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn DNameStatusNode_vslot_2_getLastChar(this: *const c_void) -> i8 {
+pub unsafe fn pcharNode_vslot_2_getLastChar(this: *const c_void) -> i8 {
     let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void) -> i8 = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
 }
 
-/// Slot 3: public: virtual char * __cdecl DNameStatusNode::getString(char *, char *) const
+/// Slot 3: public: virtual char * __cdecl pcharNode::getString(char *, char *) const
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn DNameStatusNode_vslot_3_getString(this: *const c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
+pub unsafe fn pcharNode_vslot_3_getString(this: *const c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
     let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*const c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1) }

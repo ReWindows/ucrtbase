@@ -1,27 +1,33 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 27 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 31 member(s).
 class DName {
 public:
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0DName@@QEAA@AEBUStringLiteral@@@Z
-    DName(StringLiteral const &);
+    // Symbol: ??0DName@@QEAA@PEAVUnDecorator@@W4DNameStatus@@@Z
+    DName(UnDecorator *, int);
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0DName@@QEAA@PEAV0@@Z
-    DName(DName *);
+    // Symbol: ??0DName@@QEAA@PEAVUnDecorator@@D@Z
+    DName(UnDecorator *, char);
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0DName@@QEAA@AEAPEBDD@Z
-    DName(char const * &, char);
+    // Symbol: ??0DName@@QEAA@PEAVUnDecorator@@@Z
+    DName(UnDecorator *);
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0DName@@QEAA@W4DNameStatus@@@Z
-    DName(int);
+    // Symbol: ??0DName@@QEAA@PEAVUnDecorator@@AEAPEBDD@Z
+    DName(UnDecorator *, char const * &, char);
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0DName@@QEAA@_J@Z
-    DName(int64_t);
+    // Symbol: ??0DName@@QEAA@PEAVUnDecorator@@AEBUStringLiteral@@@Z
+    DName(UnDecorator *, StringLiteral const &);
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0DName@@QEAA@_K@Z
-    DName(uint64_t);
+    // Symbol: ??0DName@@QEAA@PEAVUnDecorator@@PEAV0@@Z
+    DName(UnDecorator *, DName *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0DName@@QEAA@PEAVUnDecorator@@_J@Z
+    DName(UnDecorator *, int64_t);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0DName@@QEAA@PEAVUnDecorator@@_K@Z
+    DName(UnDecorator *, uint64_t);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getLastChar@DName@@QEBADXZ
     char getLastChar() const;

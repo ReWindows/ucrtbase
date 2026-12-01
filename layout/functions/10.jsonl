@@ -1,16 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":286096,"/size":44,"@id":"??$is_wide_character_specifier@D@__crt_stdio_output@@YA_N_KDW4length_modifier@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739388,"/size":80,"@id":"??$wrapped_invoke@P6AHHJ@ZHJH@__crt_state_management@@YAHP6AHHJ@ZHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740228,"/size":76,"@id":"??$wrapped_invoke@P6AHI@ZIH@__crt_state_management@@YAHP6AHI@ZI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42048,"/size":112,"@id":"??$wrapped_invoke@P6AHPEAD_KPEBD@ZPEAD_KPEBDH@__crt_state_management@@YAHP6AHPEAD_KPEBD@Z012@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21120,"/size":528,"@id":"?write_character@?$output_adapter_common@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@QEBAX_WQEAHAEAV__crt_cached_ptd_host@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531008,"/size":128,"@id":"_atoi64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846448,"/size":416,"@id":"_dsin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834832,"/size":1128,"@id":"_ldexp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764576,"/size":32,"@id":"_o__findnext64i32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771376,"/size":64,"@id":"_o__mbsnbcat_s_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775328,"/size":32,"@id":"_o__set_thread_local_invalid_parameter_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657888,"/size":12,"@id":"_utime64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667952,"/size":12,"@id":"_wctime64_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":980716,"/size":23,"@id":"`__crt_state_management::wrapped_invoke<unsigned long (__cdecl*)(char const *,char * *,int),char const *,char * *,int,unsigned long>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":982039,"/size":30,"@id":"`common_fdopen<char>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925632,"/size":36,"@id":"cx32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202736,"/size":48,"@id":"??$is_wide_character_specifier@D@__crt_stdio_output@@YA_N_KDW4length_modifier@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194144,"/size":148,"@id":"??$type_case_integer_parse_into_buffer@I$0BA@@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXI_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802948,"/size":80,"@id":"??$wrapped_invoke@P6AHHJ@ZHJH@__crt_state_management@@YAHP6AHHJ@ZHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803628,"/size":76,"@id":"??$wrapped_invoke@P6AHI@ZIH@__crt_state_management@@YAHP6AHI@ZI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113712,"/size":112,"@id":"??$wrapped_invoke@P6AHPEAD_KPEBD@ZPEAD_KPEBDH@__crt_state_management@@YAHP6AHPEAD_KPEBD@Z012@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226960,"/size":96,"@id":"?write_character@?$output_adapter_common@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@QEBAX_WQEAHAEAV__crt_cached_ptd_host@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252272,"/size":128,"@id":"_atoi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":882736,"/size":416,"@id":"_dsin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723760,"/size":1040,"@id":"_ldexp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825936,"/size":32,"@id":"_o__findnext64i32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832544,"/size":64,"@id":"_o__mbsnbcat_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836368,"/size":32,"@id":"_o__set_thread_local_invalid_parameter_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698784,"/size":12,"@id":"_utime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712832,"/size":12,"@id":"_wctime64_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1001441,"/size":23,"@id":"`__crt_state_management::wrapped_invoke<unsigned long (__cdecl*)(char const *,char * *,int),char const *,char * *,int,unsigned long>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1005377,"/size":35,"@id":"`common_fdopen<char>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":940736,"/size":30,"@id":"cx32"}

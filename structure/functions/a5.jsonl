@@ -14,6 +14,7 @@
 {"@id":"_set_doserrno","symbol_ids":["_set_doserrno"]}
 {"@id":"_wcstoui64","symbol_ids":["_wcstoui64","wcstoull","wcstoumax"]}
 {"@id":"cexpl","symbol_ids":["cexpl"]}
+{"@id":"get_encoding<double>","symbol_ids":["get_encoding<double>"]}
 {"@id":"get_tmpfile_buffer_nolock<wchar_t>","symbol_ids":["get_tmpfile_buffer_nolock<wchar_t>"]}
 {"@id":"mbrtowc","symbol_ids":["mbrtowc"]}
 {"@id":"strstr","symbol_ids":["strstr"]}
