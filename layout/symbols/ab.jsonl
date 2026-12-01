@@ -24,6 +24,6 @@
 {"/rva":652688,"/size":64,"/vaddr":6443103632,"@id":"_putenv_s"}
 {"/procedure_size":20,"/rva":283258,"/size":20,"/vaddr":6442734202,"@id":"`__crt_state_management::wrapped_invoke<unsigned char * __ptr64 (__cdecl*)(unsigned char * __ptr64,unsigned int),unsigned char * __ptr64,unsigned int,unsigned char * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":286260,"/size":20,"/vaddr":6442737204,"@id":"`__crt_state_management::wrapped_invoke<void * __ptr64 (__cdecl*)(void const * __ptr64,void * __ptr64,unsigned int * __ptr64,unsigned __int64,int (__cdecl*)(void * __ptr64,void const * __ptr64,void const * __ptr64),void * __ptr64),void const * __ptr64,void * __ptr64,unsigned int * __ptr64,unsigned __int64,int (__cdecl*)(void * __ptr64,void const * __ptr64,void const * __ptr64),void * __ptr64,void * __ptr64>'::`1'::fin$0"}
-{"/procedure_size":60,"/rva":364524,"/size":60,"/vaddr":6442815468,"@id":"reset_buffers<wchar_t,<lambda_b99859a4088cbd39aab52ce97a3ea252> >"}
+{"/procedure_size":60,"/rva":364580,"/size":60,"/vaddr":6442815524,"@id":"reset_buffers<wchar_t,<lambda_b99859a4088cbd39aab52ce97a3ea252> >"}
 {"/rva":346464,"/size":64,"/vaddr":6442797408,"@id":"strtoll"}
 {"/rva":600928,"/size":568,"/vaddr":6443051872,"@id":"tgammaf"}

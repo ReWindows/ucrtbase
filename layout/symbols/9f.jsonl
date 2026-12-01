@@ -19,7 +19,7 @@
 {"/rva":45376,"/size":24,"/vaddr":6442496320,"@id":"_o__calloc_base"}
 {"/rva":299600,"/size":32,"/vaddr":6442750544,"@id":"_o__fgetwchar"}
 {"/rva":320048,"/size":32,"/vaddr":6442770992,"@id":"_o_atan2"}
-{"/rva":767936,"/size":0,"/vaddr":6443218880,"@id":"_sys_nerr"}
+{"/rva":767952,"/size":0,"/vaddr":6443218896,"@id":"_sys_nerr"}
 {"/rva":11568,"/size":528,"/vaddr":6442462512,"@id":"_towlower_l"}
 {"/procedure_size":20,"/rva":294242,"/size":20,"/vaddr":6442745186,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(wchar_t const * __ptr64,__crt_locale_pointers * __ptr64),wchar_t const * __ptr64,__crt_locale_pointers * __ptr64,__int64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":269458,"/size":20,"/vaddr":6442720402,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(void * __ptr64,unsigned __int64,void const * __ptr64,unsigned __int64),void * __ptr64,unsigned __int64,void const * __ptr64,unsigned __int64,int>'::`1'::fin$0"}

@@ -15,5 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":352144,"/size":32,"@id":"_ui64tow_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284753,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<_iobuf * __ptr64 (__cdecl*)(int,char const * __ptr64),int,char const * __ptr64,_iobuf * __ptr64>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262766,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,int,long),int,int,long,int>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364472,"/size":46,"@id":"reset_buffers<char,<lambda_1a95f63f16ae30eb502275bb02066b09> >"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427376,"/size":125,"@id":"thread_start<void (__cdecl*)(void * __ptr64)>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402472,"/size":392,"@id":"translate_ansi_or_utf8_nolock"}
