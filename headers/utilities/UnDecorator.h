@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 46 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 51 member(s).
 class UnDecorator {
 public:
     // Category: Method | Source: PDB Internal
@@ -15,11 +15,17 @@ private:
     // Symbol: ?composeDeclaration@UnDecorator@@CA?AVDName@@AEBV2@@Z
     static DName composeDeclaration(DName const &);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?getAddressOf@UnDecorator@@CA?AVDName@@XZ
+    static DName getAddressOf();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?getArgumentList@UnDecorator@@CA?AVDName@@XZ
     static DName getArgumentList();
     // Category: Method | Source: PDB Internal
     // Symbol: ?getArgumentTypes@UnDecorator@@CA?AVDName@@XZ
     static DName getArgumentTypes();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getArrayAccess@UnDecorator@@CA?AVDName@@XZ
+    static DName getArrayAccess();
     // Category: Method | Source: PDB Internal
     // Symbol: ?getArrayObject@UnDecorator@@CA?AVDName@@XZ
     static DName getArrayObject();
@@ -69,6 +75,9 @@ private:
     // Symbol: ?getLexicalFrame@UnDecorator@@CA?AVDName@@XZ
     static DName getLexicalFrame();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?getMemberAccess@UnDecorator@@CA?AVDName@@XZ
+    static DName getMemberAccess();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?getNoexcept@UnDecorator@@CA?AVDName@@XZ
     static DName getNoexcept();
     // Category: Method | Source: PDB Internal
@@ -77,6 +86,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?getOperatorName@UnDecorator@@CA?AVDName@@_NPEA_N@Z
     static DName getOperatorName(bool, bool *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getPointerToMember@UnDecorator@@CA?AVDName@@XZ
+    static DName getPointerToMember();
     // Category: Method | Source: PDB Internal
     // Symbol: ?getPrimaryDataType@UnDecorator@@CA?AVDName@@AEBV2@@Z
     static DName getPrimaryDataType(DName const &);
@@ -125,6 +137,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?getTypeEncoding@UnDecorator@@CAHXZ
     static int getTypeEncoding();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getUnionObject@UnDecorator@@CA?AVDName@@XZ
+    static DName getUnionObject();
     // Category: Method | Source: PDB Internal
     // Symbol: ?getVCallThunkType@UnDecorator@@CA?AVDName@@XZ
     static DName getVCallThunkType();

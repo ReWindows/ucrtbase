@@ -18,6 +18,6 @@
 {"@id":"copy_environment<wchar_t>","symbol_ids":["copy_environment<wchar_t>"]}
 {"@id":"initialize_environment_by_cloning_nolock<wchar_t>","symbol_ids":["initialize_environment_by_cloning_nolock<wchar_t>"]}
 {"@id":"log2f","symbol_ids":["log2f"]}
-{"@id":"lround","symbol_ids":["lround"]}
+{"@id":"lround","symbol_ids":["lround","lroundl"]}
 {"@id":"mbtowc","symbol_ids":["mbtowc"]}
 {"@id":"strerror_s","symbol_ids":["strerror_s"]}

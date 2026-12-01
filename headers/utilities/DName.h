@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 25 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 26 member(s).
 class DName {
 public:
     // Category: Ctor | Source: PDB Internal
