@@ -11,4 +11,9 @@
 {"@id":"_o_llroundf","symbol_ids":["_o_llroundf"]}
 {"@id":"_o_tgammal","symbol_ids":["_o_tgammal"]}
 {"@id":"_set_error_mode","symbol_ids":["_set_error_mode"]}
+{"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(char * __ptr64,unsigned __int64),char * __ptr64,unsigned __int64,char * __ptr64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(char * __ptr64,unsigned __int64),char * __ptr64,unsigned __int64,char * __ptr64>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,wchar_t * __ptr64,unsigned __int64,int),int,wchar_t * __ptr64,unsigned __int64,int,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,wchar_t * __ptr64,unsigned __int64,int),int,wchar_t * __ptr64,unsigned __int64,int,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,_stat64i32 * __ptr64),wchar_t const * __ptr64,_stat64i32 * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,_stat64i32 * __ptr64),wchar_t const * __ptr64,_stat64i32 * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char * __ptr64,unsigned __int64,char const * __ptr64,tm const * __ptr64),char * __ptr64,unsigned __int64,char const * __ptr64,tm const * __ptr64,unsigned __int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char * __ptr64,unsigned __int64,char const * __ptr64,tm const * __ptr64),char * __ptr64,unsigned __int64,char const * __ptr64,tm const * __ptr64,unsigned __int64>'::`1'::fin$0"]}
+{"@id":"common_flush_all","symbol_ids":["common_flush_all"]}
 {"@id":"quick_exit","symbol_ids":["quick_exit"]}

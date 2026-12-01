@@ -10,8 +10,12 @@
 {"@id":"_o__memicmp","symbol_ids":["_o__memicmp"]}
 {"@id":"_o__wcstoi64","symbol_ids":["_o__wcstoi64","_o_wcstoll"]}
 {"@id":"_o_localeconv","symbol_ids":["_o_localeconv"]}
+{"@id":"_setmode$fin$0","symbol_ids":["_setmode$fin$0"]}
 {"@id":"_stat32i64","symbol_ids":["_stat32i64"]}
 {"@id":"_towupper_l","symbol_ids":["_towupper_l"]}
 {"@id":"_unlink","symbol_ids":["_unlink"]}
+{"@id":"common_tmpnam_nolock<wchar_t>","symbol_ids":["common_tmpnam_nolock<wchar_t>"]}
+{"@id":"di32","symbol_ids":["di32"]}
 {"@id":"fmod","symbol_ids":["fmod"]}
+{"@id":"get_comspec<char>","symbol_ids":["get_comspec<char>"]}
 {"@id":"strncat_s","symbol_ids":["strncat_s"]}

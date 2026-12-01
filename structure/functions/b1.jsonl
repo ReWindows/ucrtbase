@@ -2,6 +2,7 @@
 {"@id":"?crop_zeroes@__crt_stdio_output@@YAXPEADQEAU__crt_locale_pointers@@@Z","symbol_ids":["?crop_zeroes@__crt_stdio_output@@YAXPEADQEAU__crt_locale_pointers@@@Z"]}
 {"@id":"?process@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAAHXZ","symbol_ids":["?process@?$output_processor@DV?$stream_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAAHXZ"]}
 {"@id":"__stdio_common_vfwprintf_p","symbol_ids":["__stdio_common_vfwprintf_p"]}
+{"@id":"_alloc_osfhnd$fin$0","symbol_ids":["_alloc_osfhnd$fin$0"]}
 {"@id":"_ftime32","symbol_ids":["_ftime32","_ftime32_s"]}
 {"@id":"_o__beginthread","symbol_ids":["_o__beginthread"]}
 {"@id":"_o__filelengthi64","symbol_ids":["_o__filelengthi64"]}
@@ -12,4 +13,7 @@
 {"@id":"_o_rewind","symbol_ids":["_o_rewind"]}
 {"@id":"_putch_nolock","symbol_ids":["_putch_nolock"]}
 {"@id":"_strset","symbol_ids":["_strset"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char * __ptr64,unsigned __int64,tm const * __ptr64),char * __ptr64,unsigned __int64,tm const * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(char * __ptr64,unsigned __int64,tm const * __ptr64),char * __ptr64,unsigned __int64,tm const * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"common_getenv_nolock<char>","symbol_ids":["common_getenv_nolock<char>"]}
+{"@id":"get_tmpfile_buffer_nolock<char>","symbol_ids":["get_tmpfile_buffer_nolock<char>"]}
 {"@id":"logb","symbol_ids":["logb","logbl"]}

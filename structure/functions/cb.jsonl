@@ -15,3 +15,9 @@
 {"@id":"_set_abort_behavior","symbol_ids":["_set_abort_behavior"]}
 {"@id":"_stat64i32","symbol_ids":["_stat64i32"]}
 {"@id":"_wexeclp","symbol_ids":["_wexeclp"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned long),unsigned long,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned long),unsigned long,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,unsigned __int64,__int64 const * __ptr64),wchar_t * __ptr64,unsigned __int64,__int64 const * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,unsigned __int64,__int64 const * __ptr64),wchar_t * __ptr64,unsigned __int64,__int64 const * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*(__cdecl*)(void (__cdecl*)(void)))(void),void (__cdecl*)(void),void (__cdecl*)(void)>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<void (__cdecl*(__cdecl*)(void (__cdecl*)(void)))(void),void (__cdecl*)(void),void (__cdecl*)(void)>'::`1'::fin$0"]}
+{"@id":"`common_exit'::`1'::filt$0","symbol_ids":["`common_exit'::`1'::filt$0"]}
+{"@id":"common_tmpfile","symbol_ids":["common_tmpfile"]}
+{"@id":"decode_options","symbol_ids":["decode_options"]}

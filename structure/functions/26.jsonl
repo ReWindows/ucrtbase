@@ -11,4 +11,10 @@
 {"@id":"_o__cexit","symbol_ids":["_o__cexit"]}
 {"@id":"_o__wcsnicoll_l","symbol_ids":["_o__wcsnicoll_l"]}
 {"@id":"_o_iswcntrl","symbol_ids":["_o_iswcntrl"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64,wchar_t const * __ptr64,unsigned __int64,wchar_t const * __ptr64,__crt_locale_pointers * __ptr64,char * __ptr64),unsigned __int64,wchar_t const * __ptr64,unsigned __int64,wchar_t const * __ptr64,__crt_locale_pointers * __ptr64,char * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64,wchar_t const * __ptr64,unsigned __int64,wchar_t const * __ptr64,__crt_locale_pointers * __ptr64,char * __ptr64),unsigned __int64,wchar_t const * __ptr64,unsigned __int64,wchar_t const * __ptr64,__crt_locale_pointers * __ptr64,char * __ptr64,int>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,unsigned __int64,wchar_t const * __ptr64,unsigned __int64),wchar_t * __ptr64,unsigned __int64,wchar_t const * __ptr64,unsigned __int64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,unsigned __int64,wchar_t const * __ptr64,unsigned __int64),wchar_t * __ptr64,unsigned __int64,wchar_t const * __ptr64,unsigned __int64,int>'::`1'::fin$0"]}
+{"@id":"`thread_start<void (__cdecl*)(void * __ptr64)>'::`1'::filt$0","symbol_ids":["`thread_start<void (__cdecl*)(void * __ptr64)>'::`1'::filt$0"]}
+{"@id":"cleanup_after_error<char>","symbol_ids":["cleanup_after_error<char>"]}
+{"@id":"common_strtime_s<char>","symbol_ids":["common_strtime_s<char>"]}
+{"@id":"locking_nolock","symbol_ids":["locking_nolock"]}
 {"@id":"strncpy_s","symbol_ids":["strncpy_s"]}

@@ -1,15 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":265800,"/size":96,"@id":"??$wrapped_invoke@P6AHPEAD_KPEB_J@ZPEAD_KPEB_JH@__crt_state_management@@YAHP6AHPEAD_KPEB_J@Z012@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265800,"/size":69,"@id":"??$wrapped_invoke@P6AHPEAD_KPEB_J@ZPEAD_KPEB_JH@__crt_state_management@@YAHP6AHPEAD_KPEB_J@Z012@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183212,"/size":64,"@id":"??0DName@@QEAA@D@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465844,"/size":256,"@id":"?process_conversion_specifier@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623104,"/size":16,"@id":"__conio_common_vcprintf_p"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529248,"/size":48,"@id":"__daylight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639984,"/size":96,"@id":"_getwch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623296,"/size":16,"@id":"__conio_common_vcprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529840,"/size":48,"@id":"__daylight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639984,"/size":50,"@id":"_getwch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672704,"/size":16,"@id":"_mbscat_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74288,"/size":32,"@id":"_o__W_Getdays"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312336,"/size":48,"@id":"_o__searchenv_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313744,"/size":32,"@id":"_o__stricoll_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314640,"/size":32,"@id":"_o__strupr_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314672,"/size":32,"@id":"_o__strupr_s_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347312,"/size":64,"@id":"_strtoui64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288823,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(__crt_locale_pointers * __ptr64),__crt_locale_pointers * __ptr64,void>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288393,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(unsigned long),unsigned long,void>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375840,"/size":32,"@id":"`try_walk'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345488,"/size":224,"@id":"mbsrtowcs_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592208,"/size":384,"@id":"nexttoward"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592800,"/size":384,"@id":"nexttoward"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75936,"/size":112,"@id":"strcmp"}

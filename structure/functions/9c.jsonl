@@ -13,3 +13,7 @@
 {"@id":"_o_strtok_s","symbol_ids":["_o_strtok_s"]}
 {"@id":"_wsplitpath_s","symbol_ids":["_wsplitpath_s"]}
 {"@id":"_wtoi64","symbol_ids":["_wtoi64","_wtoll"]}
+{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char * __ptr64,wchar_t),char * __ptr64,wchar_t,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(char * __ptr64,wchar_t),char * __ptr64,wchar_t,int>'::`1'::fin$0"]}
+{"@id":"`common_tmpfile_nolock'::`1'::fin$0","symbol_ids":["`common_tmpfile_nolock'::`1'::fin$0"]}
+{"@id":"common_cscanf<char>","symbol_ids":["common_cscanf<char>"]}
+{"@id":"dup2_nolock","symbol_ids":["dup2_nolock"]}

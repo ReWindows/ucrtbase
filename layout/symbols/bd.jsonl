@@ -1,5 +1,5 @@
-{"/rva":283556,"/size":80,"/vaddr":6442734500,"@id":"??$wrapped_invoke@P6APEAEPEAEI@ZPEAEIPEAE@__crt_state_management@@YAPEAEP6APEAEPEAEI@Z0I@Z"}
-{"/rva":761512,"/size":0,"/vaddr":6443212456,"@id":"??_C@_0BL@LLKPOHJI@?$GAcopy?5constructor?5closure?8?$AA@"}
+{"/rva":283556,"/size":54,"/vaddr":6442734500,"@id":"??$wrapped_invoke@P6APEAEPEAEI@ZPEAEIPEAE@__crt_state_management@@YAPEAEP6APEAEPEAEI@Z0I@Z"}
+{"/rva":761528,"/size":0,"/vaddr":6443212472,"@id":"??_C@_0BL@LLKPOHJI@?$GAcopy?5constructor?5closure?8?$AA@"}
 {"/rva":768892,"/size":0,"/vaddr":6443219836,"@id":"??_C@_15ODEHAHHF@?$AAA?$AAM?$AA?$AA@"}
 {"/rva":769152,"/size":0,"/vaddr":6443220096,"@id":"??_C@_17IJPCKHK@?$AAJ?$AAu?$AAl?$AA?$AA@"}
 {"/rva":783120,"/size":0,"/vaddr":6443234064,"@id":"??_C@_1M@FBDHPPGD@?$AAe?$AAs?$AA?9?$AAm?$AAx?$AA?$AA@"}
@@ -21,9 +21,13 @@
 {"/rva":305056,"/size":32,"/vaddr":6442756000,"@id":"_o__itow"}
 {"/rva":309008,"/size":32,"/vaddr":6442759952,"@id":"_o__mbsncat"}
 {"/rva":309264,"/size":32,"/vaddr":6442760208,"@id":"_o__mbsncmp"}
-{"/rva":322832,"/size":32,"/vaddr":6442773776,"@id":"_o_isalnum"}
-{"/rva":323312,"/size":32,"/vaddr":6442774256,"@id":"_o_iswctype"}
-{"/rva":324464,"/size":48,"/vaddr":6442775408,"@id":"_o_mbrtoc16"}
-{"/rva":324800,"/size":32,"/vaddr":6442775744,"@id":"_o_mbtowc"}
+{"/rva":322864,"/size":32,"/vaddr":6442773808,"@id":"_o_isalnum"}
+{"/rva":323344,"/size":32,"/vaddr":6442774288,"@id":"_o_iswctype"}
+{"/rva":324496,"/size":48,"/vaddr":6442775440,"@id":"_o_mbrtoc16"}
+{"/rva":324832,"/size":32,"/vaddr":6442775776,"@id":"_o_mbtowc"}
 {"/rva":85712,"/size":48,"/vaddr":6442536656,"@id":"_wcslwr_l"}
-{"/rva":592016,"/size":16,"/vaddr":6443042960,"@id":"nanf"}
+{"/procedure_size":328,"/rva":356600,"/size":328,"/vaddr":6442807544,"@id":"common_find_first_wide<_wfinddata64i32_t>"}
+{"/procedure_size":331,"/rva":394968,"/size":331,"/vaddr":6442845912,"@id":"common_mktemp_s<wchar_t>"}
+{"/procedure_size":105,"/rva":372424,"/size":105,"/vaddr":6442823368,"@id":"get_drive_number_from_path"}
+{"/rva":592608,"/size":16,"/vaddr":6443043552,"@id":"nanf"}
+{"/procedure_size":405,"/rva":56648,"/size":405,"/vaddr":6442507592,"@id":"setmbcp_internal"}

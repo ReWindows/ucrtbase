@@ -11,4 +11,11 @@
 {"@id":"_purecall","symbol_ids":["_purecall"]}
 {"@id":"_wspawnlpe","symbol_ids":["_wspawnlpe"]}
 {"@id":"_y1","symbol_ids":["_y1"]}
+{"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char const * __ptr64,__finddata64_t * __ptr64),char const * __ptr64,__finddata64_t * __ptr64,__int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(char const * __ptr64,__finddata64_t * __ptr64),char const * __ptr64,__finddata64_t * __ptr64,__int64>'::`1'::fin$0"]}
+{"@id":"`__crt_state_management::wrapped_invoke<float (__cdecl*)(float,float,int * __ptr64),float,float,int * __ptr64,float>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<float (__cdecl*)(float,float,int * __ptr64),float,float,int * __ptr64,float>'::`1'::fin$0"]}
+{"@id":"`compute_name<wchar_t>'::`1'::fin$0","symbol_ids":["`compute_name<wchar_t>'::`1'::fin$0"]}
+{"@id":"common_ftell_read_mode_nolock","symbol_ids":["common_ftell_read_mode_nolock"]}
+{"@id":"common_getenv<char>","symbol_ids":["common_getenv<char>"]}
+{"@id":"lgamma_big#1","symbol_ids":["lgamma_big"]}
+{"@id":"memcpy_s#3","symbol_ids":["memcpy_s"]}
 {"@id":"strncat","symbol_ids":["strncat"]}
