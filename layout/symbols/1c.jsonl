@@ -1,4 +1,4 @@
-{"/rva":434588,"/size":71,"/vaddr":6442885532,"@id":"??$?RV<lambda_a81aa23bb2c9577c1e55b9d0b57d9de4>@@AEAV<lambda_9a20e10065b92b5193c3597a66cba9d4>@@V<lambda_cb3a421ff86d8a5f008440ee6b28fa9c>@@@?$__crt_seh_guarded_call@H@@QEAAH$$QEAV<lambda_a81aa23bb2c9577c1e55b9d0b57d9de4>@@AEAV<lambda_9a20e10065b92b5193c3597a66cba9d4>@@$$QEAV<lambda_cb3a421ff86d8a5f008440ee6b28fa9c>@@@Z"}
+{"/rva":434604,"/size":71,"/vaddr":6442885548,"@id":"??$?RV<lambda_a81aa23bb2c9577c1e55b9d0b57d9de4>@@AEAV<lambda_9a20e10065b92b5193c3597a66cba9d4>@@V<lambda_cb3a421ff86d8a5f008440ee6b28fa9c>@@@?$__crt_seh_guarded_call@H@@QEAAH$$QEAV<lambda_a81aa23bb2c9577c1e55b9d0b57d9de4>@@AEAV<lambda_9a20e10065b92b5193c3597a66cba9d4>@@$$QEAV<lambda_cb3a421ff86d8a5f008440ee6b28fa9c>@@@Z"}
 {"/rva":266612,"/size":0,"/vaddr":6442717556,"@id":"??$wrapped_invoke@P6AHPEA_W_KPEAU__crt_locale_pointers@@@ZPEA_W_KPEAU1@H@__crt_state_management@@YAHP6AHPEA_W_KPEAU__crt_locale_pointers@@@Z012@Z"}
 {"/rva":282856,"/size":71,"/vaddr":6442733800,"@id":"??$wrapped_invoke@P6APEADPEADPEBDPEAPEAD@ZPEADPEBDPEAPEADPEAD@__crt_state_management@@YAPEADP6APEADPEADPEBDPEAPEAD@Z012@Z"}
 {"/rva":284116,"/size":71,"/vaddr":6442735060,"@id":"??$wrapped_invoke@P6APEAEPEAEPEBEPEAU__crt_locale_pointers@@@ZPEAEPEBEPEAU1@PEAE@__crt_state_management@@YAPEAEP6APEAEPEAEPEBEPEAU__crt_locale_pointers@@@Z012@Z"}
@@ -7,8 +7,8 @@
 {"/rva":779328,"/size":0,"/vaddr":6443230272,"@id":"??_C@_15CPKMFBDB@?$AAs?$AAk?$AA?$AA@"}
 {"/rva":780712,"/size":0,"/vaddr":6443231656,"@id":"??_C@_1M@NIDEAGPH@?$AAs?$AAa?$AA?9?$AAI?$AAN?$AA?$AA@"}
 {"/rva":772656,"/size":0,"/vaddr":6443223600,"@id":"??_R4bad_cast@std@@6B@"}
-{"/rva":620996,"/size":548,"/vaddr":6443071940,"@id":"?type_case_a@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
-{"/rva":496124,"/size":0,"/vaddr":6442947068,"@id":"?type_case_c_tchar@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_ND@Z"}
+{"/rva":621012,"/size":548,"/vaddr":6443071956,"@id":"?type_case_a@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
+{"/rva":495628,"/size":0,"/vaddr":6442946572,"@id":"?type_case_c_tchar@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_ND@Z"}
 {"/rva":917952,"/size":0,"/vaddr":6443368896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
 {"/rva":15024,"/size":64,"/vaddr":6442465968,"@id":"___lc_collate_cp_func"}
 {"/rva":697128,"/size":0,"/vaddr":6443148072,"@id":"__imp_GetEnvironmentStringsW"}
@@ -20,8 +20,8 @@
 {"/rva":314352,"/size":32,"/vaddr":6442765296,"@id":"_o__strupr_l"}
 {"/rva":398912,"/size":64,"/vaddr":6442849856,"@id":"_sopen_s"}
 {"/rva":85280,"/size":144,"/vaddr":6442536224,"@id":"_wcsicoll"}
-{"/rva":528512,"/size":16,"/vaddr":6442979456,"@id":"_wstrdate_s"}
+{"/rva":528016,"/size":16,"/vaddr":6442978960,"@id":"_wstrdate_s"}
 {"/procedure_size":20,"/rva":262344,"/size":20,"/vaddr":6442713288,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char,int,__crt_locale_pointers * __ptr64),unsigned char,int,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":281445,"/size":20,"/vaddr":6442732389,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64),char const * __ptr64,char * __ptr64 * __ptr64,long double>'::`1'::fin$0"}
-{"/procedure_size":782,"/rva":642760,"/size":782,"/vaddr":6443093704,"@id":"common_popen_nolock<char>"}
-{"/rva":517648,"/size":48,"/vaddr":6442968592,"@id":"rand"}
+{"/procedure_size":782,"/rva":642776,"/size":782,"/vaddr":6443093720,"@id":"common_popen_nolock<char>"}
+{"/rva":517152,"/size":48,"/vaddr":6442968096,"@id":"rand"}

@@ -7,12 +7,12 @@
 {"/rva":782328,"/size":0,"/vaddr":6443233272,"@id":"??_C@_1M@DAPFDGGB@?$AAa?$AAr?$AA?9?$AAd?$AAz?$AA?$AA@"}
 {"/rva":772696,"/size":0,"/vaddr":6443223640,"@id":"??_R3bad_cast@std@@8"}
 {"/rva":773680,"/size":0,"/vaddr":6443224624,"@id":"??_R3pairNode@@8"}
-{"/rva":470776,"/size":36,"/vaddr":6442921720,"@id":"?unget@?$stream_input_adapter@D@__crt_stdio_input@@QEAAXH@Z"}
+{"/rva":470792,"/size":36,"/vaddr":6442921736,"@id":"?unget@?$stream_input_adapter@D@__crt_stdio_input@@QEAAXH@Z"}
 {"/rva":918052,"/size":0,"/vaddr":6443368996,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":928292,"/size":0,"/vaddr":6443379236,"@id":"__acrt_lconv_static_decimal"}
 {"/rva":696904,"/size":0,"/vaddr":6443147848,"@id":"__imp_GetModuleFileNameA"}
-{"/rva":502512,"/size":16,"/vaddr":6442953456,"@id":"__stdio_common_vswprintf_p"}
-{"/rva":688816,"/size":48,"/vaddr":6443139760,"@id":"_mbctokata_l"}
+{"/rva":502016,"/size":16,"/vaddr":6442952960,"@id":"__stdio_common_vswprintf_p"}
+{"/rva":688832,"/size":48,"/vaddr":6443139776,"@id":"_mbctokata_l"}
 {"/rva":361328,"/size":96,"/vaddr":6442812272,"@id":"_mkdir"}
 {"/rva":296768,"/size":32,"/vaddr":6442747712,"@id":"_o__aligned_msize"}
 {"/rva":301424,"/size":16,"/vaddr":6442752368,"@id":"_o__get_wpgmptr"}
@@ -21,9 +21,9 @@
 {"/rva":320096,"/size":32,"/vaddr":6442771040,"@id":"_o_atan"}
 {"/procedure_size":20,"/rva":278655,"/size":20,"/vaddr":6442729599,"@id":"`__crt_state_management::wrapped_invoke<float (__cdecl*)(float,long double),float,long double,float>'::`1'::fin$0"}
 {"/rva":122224,"/size":576,"/vaddr":6442573168,"@id":"asinf"}
-{"/rva":579712,"/size":128,"/vaddr":6443030656,"@id":"fminf"}
+{"/rva":579216,"/size":128,"/vaddr":6443030160,"@id":"fminf"}
 {"/procedure_size":177,"/rva":5608,"/size":177,"/vaddr":6442456552,"@id":"fp_format_f"}
 {"/rva":346864,"/size":0,"/vaddr":6442797808,"@id":"strtoimax"}
-{"/procedure_size":38,"/rva":516956,"/size":38,"/vaddr":6442967900,"@id":"swap"}
-{"/procedure_size":284,"/rva":406248,"/size":284,"/vaddr":6442857192,"@id":"write_text_utf16le_nolock"}
+{"/procedure_size":38,"/rva":516460,"/size":38,"/vaddr":6442967404,"@id":"swap"}
+{"/procedure_size":284,"/rva":406272,"/size":284,"/vaddr":6442857216,"@id":"write_text_utf16le_nolock"}
 {"/rva":697040,"/size":0,"/vaddr":6443147984,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

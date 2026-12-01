@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":386580,"/size":157,"@id":"TranslateName#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138640,"/size":176,"@id":"_expf_special"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138448,"/size":32,"@id":"_finitef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523168,"/size":16,"@id":"_gmtime32_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522672,"/size":16,"@id":"_gmtime32_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300224,"/size":32,"@id":"_o__fputwchar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309600,"/size":32,"@id":"_o__mbsninc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321712,"/size":32,"@id":"_o_fopen"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327056,"/size":16,"@id":"_o_tmpfile_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269345,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf * __ptr64,__int64 const * __ptr64),_iobuf * __ptr64,__int64 const * __ptr64,int>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11340,"/size":180,"@id":"common_vsnprintf_s<wchar_t>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584672,"/size":592,"@id":"lgamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584176,"/size":592,"@id":"lgamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350720,"/size":112,"@id":"wctrans"}
