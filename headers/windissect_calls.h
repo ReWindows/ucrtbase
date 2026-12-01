@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1441720767U || rva >= image_size) return nullptr;
+if (live_timestamp != 1403025710U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "c2ed69b4a1bb9432c75134e813c70539e27c8c1fe96a784d9be78c874e93d9d5"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "2c08e77f86b0953cffa505bdbe64e87ecb7c088db65d5acb9a2eee65a32565ef"; }
 
 // RVA 0x154C; ?_deallocate@?$__crt_win32_buffer@DU__crt_win32_buffer_internal_dynamic_resizing@@@@AEAAXXZ; PDB internal.
 inline void crt_win32_buffer_char__struct___crt_win32_buffer_internal_dynamic_resizing___deallocate(void* self) {
