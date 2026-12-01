@@ -1,18 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29028,"/size":48,"@id":"??$is_overflow_condition@_K@__crt_strtox@@YA_NI_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368056,"/size":55,"@id":"??$wrapped_invoke@P6A_JPEB_WPEAU_wfinddata64i32_t@@@ZPEB_WPEAU1@_J@__crt_state_management@@YA_JP6A_JPEB_WPEAU_wfinddata64i32_t@@@Z01@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29076,"/size":31,"@id":"?unget@?$c_string_character_source@_W@__crt_strtox@@QEAAX_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245280,"/size":208,"@id":"__BuildCatchObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160460,"/size":148,"@id":"__acrt_wcstok_s_novalidation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633624,"/size":190,"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_a37b2b86f63e897a80ea819b0eb08c01>,<lambda_38ce7e780aa69e748d6df282ebc68efe> & __ptr64,<lambda_99fb1378e971ab6e7edea83e3a7a83a2> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89088,"/size":388,"@id":"_fwrite_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676944,"/size":32,"@id":"_ismbbalpha_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693888,"/size":16,"@id":"_mbsset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372688,"/size":32,"@id":"_o__atoi_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376960,"/size":32,"@id":"_o__getws"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383856,"/size":48,"@id":"_o__mbsncpy_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399072,"/size":32,"@id":"_o__strtoi64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122288,"/size":16,"@id":"_o_srand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122416,"/size":24,"@id":"_o_wcstok_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113328,"/size":100,"@id":"_splitpath_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289708,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_onexit_table_t * __ptr64),_onexit_table_t * __ptr64,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114064,"/size":99,"@id":"x_ismbbtype_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82776,"/size":48,"@id":"??$is_overflow_condition@_K@__crt_strtox@@YA_NI_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370308,"/size":55,"@id":"??$wrapped_invoke@P6A_JPEB_WPEAU_wfinddata64i32_t@@@ZPEB_WPEAU1@_J@__crt_state_management@@YA_JP6A_JPEB_WPEAU_wfinddata64i32_t@@@Z01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93708,"/size":34,"@id":"?unget@?$c_string_character_source@_W@__crt_strtox@@QEAAX_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231264,"/size":208,"@id":"__BuildCatchObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274700,"/size":140,"@id":"__acrt_LoadLibraryExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145708,"/size":196,"@id":"__acrt_wcstok_s_novalidation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654376,"/size":190,"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_a37b2b86f63e897a80ea819b0eb08c01>,<lambda_38ce7e780aa69e748d6df282ebc68efe> & __ptr64,<lambda_99fb1378e971ab6e7edea83e3a7a83a2> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19664,"/size":404,"@id":"_fwrite_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698560,"/size":32,"@id":"_ismbbalpha_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715616,"/size":16,"@id":"_mbsset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375200,"/size":32,"@id":"_o__atoi_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379632,"/size":32,"@id":"_o__getws"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386528,"/size":48,"@id":"_o__mbsncpy_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96080,"/size":32,"@id":"_o__strtoi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":16,"@id":"_o_srand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109024,"/size":24,"@id":"_o_wcstok_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99696,"/size":100,"@id":"_splitpath_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282908,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_onexit_table_t * __ptr64),_onexit_table_t * __ptr64,int>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100820,"/size":99,"@id":"x_ismbbtype_l"}

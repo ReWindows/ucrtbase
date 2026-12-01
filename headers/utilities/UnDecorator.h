@@ -3,10 +3,6 @@
 
 // Reconstructed from ucrtbase.dll by Windissect. 37 member(s).
 class UnDecorator {
-public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0UnDecorator@@QEAA@PEADPEBDHP6APEADJ@ZK@Z
-    UnDecorator(char *, char const *, int, char * ( *)(long), unsigned long);
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?composeDeclaration@UnDecorator@@CA?AVDName@@AEBV2@@Z
@@ -59,6 +55,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?getLexicalFrame@UnDecorator@@CA?AVDName@@XZ
     static DName getLexicalFrame();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getNoexcept@UnDecorator@@CA?AVDName@@XZ
+    static DName getNoexcept();
     // Category: Method | Source: PDB Internal
     // Symbol: ?getNumberOfDimensions@UnDecorator@@CAHXZ
     static int getNumberOfDimensions();

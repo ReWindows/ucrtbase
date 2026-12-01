@@ -1,12 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":454752,"/size":172,"@id":"??$parse_floating_point@V?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@M@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@0@QEAM@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503676,"/size":72,"@id":"?__crt_stdio_path_requires_backslash@@YA_NQEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508736,"/size":112,"@id":"__acrt_uninitialize_stdio"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448688,"/size":16,"@id":"_flushall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695344,"/size":16,"@id":"_mbstok_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650528,"/size":8,"@id":"_mktime32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372592,"/size":32,"@id":"_o__atoflt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639584,"/size":80,"@id":"_sopen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366137,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(wchar_t * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64),wchar_t * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,void>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8560,"/size":48,"@id":"atoi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620888,"/size":166,"@id":"common_fullpath_dynamic_buffer<char>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131824,"/size":268,"@id":"signal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470184,"/size":172,"@id":"??$parse_floating_point@V?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@M@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@0@QEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524408,"/size":72,"@id":"?__crt_stdio_path_requires_backslash@@YA_NQEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529792,"/size":96,"@id":"__acrt_uninitialize_stdio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463312,"/size":16,"@id":"_flushall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717104,"/size":16,"@id":"_mbstok_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672208,"/size":16,"@id":"_mktime32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375072,"/size":32,"@id":"_o__atoflt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660912,"/size":80,"@id":"_sopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368505,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(wchar_t * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64),wchar_t * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,wchar_t const * __ptr64,void>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35888,"/size":48,"@id":"atoi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448288,"/size":504,"@id":"signal"}

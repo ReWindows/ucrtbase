@@ -1,5 +1,6 @@
 {"@id":"??HDName@@QEBA?AV0@W4DNameStatus@@@Z","symbol_ids":["??HDName@@QEBA?AV0@W4DNameStatus@@@Z"]}
-{"@id":"?update_field_width@?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ","symbol_ids":["?update_field_width@?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ","?update_field_width@?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ","?update_field_width@?$positional_parameter_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ"]}
+{"@id":"?allocate@__crt_win32_buffer_public_dynamic_resizing@@SAHQEAPEAX_KAEBV__crt_win32_buffer_debug_info@@@Z","symbol_ids":["?allocate@__crt_win32_buffer_public_dynamic_resizing@@SAHQEAPEAX_KAEBV__crt_win32_buffer_debug_info@@@Z"]}
+{"@id":"?update_field_width@?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ","symbol_ids":["?update_field_width@?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ","?update_field_width@?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ"]}
 {"@id":"?validate@?$format_string_parser@_W@__crt_stdio_input@@QEBA_NXZ","symbol_ids":["?validate@?$format_string_parser@_W@__crt_stdio_input@@QEBA_NXZ"]}
 {"@id":"__processing_throw","symbol_ids":["__processing_throw"]}
 {"@id":"_access_s","symbol_ids":["_access_s"]}
@@ -9,7 +10,7 @@
 {"@id":"_mbsnbset","symbol_ids":["_mbsnbset"]}
 {"@id":"_o__ismbchira","symbol_ids":["_o__ismbchira"]}
 {"@id":"_o__mbsbtype","symbol_ids":["_o__mbsbtype"]}
-{"@id":"_o__strtoui64","symbol_ids":["_o__strtoui64"]}
+{"@id":"_o__strtoui64","symbol_ids":["_o__strtoui64","_o_strtoull"]}
 {"@id":"_o__wsearchenv_s","symbol_ids":["_o__wsearchenv_s"]}
 {"@id":"_putw","symbol_ids":["_putw"]}
 {"@id":"_wstrtime_s","symbol_ids":["_wstrtime_s"]}
@@ -18,4 +19,5 @@
 {"@id":"initialize_lc_time","symbol_ids":["initialize_lc_time"]}
 {"@id":"is_stream_flushable_or_commitable","symbol_ids":["is_stream_flushable_or_commitable"]}
 {"@id":"logbf","symbol_ids":["logbf"]}
+{"@id":"needs_trail_byte","symbol_ids":["needs_trail_byte","should_copy_another_character"]}
 {"@id":"strpbrk","symbol_ids":["strpbrk"]}

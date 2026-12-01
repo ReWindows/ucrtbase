@@ -1,12 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":682448,"/size":160,"@id":"_mbsdec_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683168,"/size":208,"@id":"_mbsicoll_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373408,"/size":32,"@id":"_o__ctime64_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374528,"/size":32,"@id":"_o__fdlog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376992,"/size":32,"@id":"_o__getws_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384144,"/size":32,"@id":"_o__mbsnicoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392576,"/size":48,"@id":"_o__wspawnve"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354949,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,_stat64 * __ptr64),wchar_t const * __ptr64,_stat64 * __ptr64,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657569,"/size":29,"@id":"`common_dupenv_s<char>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441712,"/size":1918,"@id":"common_assert_to_message_box_build_string<char>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118896,"/size":85,"@id":"common_dupenv_s<wchar_t>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699920,"/size":105,"@id":"common_getdcwd_user_buffer<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704096,"/size":160,"@id":"_mbsdec_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704816,"/size":208,"@id":"_mbsicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375920,"/size":32,"@id":"_o__ctime64_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377072,"/size":32,"@id":"_o__fdlog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379664,"/size":32,"@id":"_o__getws_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386816,"/size":32,"@id":"_o__mbsnicoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395328,"/size":48,"@id":"_o__wspawnve"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357285,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const * __ptr64,_stat64 * __ptr64),wchar_t const * __ptr64,_stat64 * __ptr64,int>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679385,"/size":29,"@id":"`common_dupenv_s<char>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455720,"/size":1971,"@id":"common_assert_to_message_box_build_string<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105616,"/size":85,"@id":"common_dupenv_s<wchar_t>"}

@@ -1,7 +1,6 @@
 {"@id":"??$extract_argument_from_va_list@F_J@?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z","symbol_ids":["??$extract_argument_from_va_list@F_J@?$positional_parameter_base@DV?$console_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z","??$extract_argument_from_va_list@F_J@?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z","??$extract_argument_from_va_list@F_J@?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z"]}
 {"@id":"??$wrapped_invoke@P6AMMH@ZMHM@__crt_state_management@@YAMP6AMMH@ZMH@Z","symbol_ids":["??$wrapped_invoke@P6AMMH@ZMHM@__crt_state_management@@YAMP6AMMH@ZMH@Z","??$wrapped_invoke@P6AMMJ@ZMJM@__crt_state_management@@YAMP6AMMJ@ZMJ@Z","??$wrapped_invoke@P6ANNH@ZNHN@__crt_state_management@@YANP6ANNH@ZNH@Z","??$wrapped_invoke@P6ANNJ@ZNJN@__crt_state_management@@YANP6ANNJ@ZNJ@Z","??$wrapped_invoke@P6AOOH@ZOHO@__crt_state_management@@YAOP6AOOH@ZOH@Z"]}
 {"@id":"?getPrimaryDataType@UnDecorator@@CA?AVDName@@AEBV2@@Z","symbol_ids":["?getPrimaryDataType@UnDecorator@@CA?AVDName@@AEBV2@@Z"]}
-{"@id":"?validate@?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEBA_NXZ","symbol_ids":["?validate@?$input_adapter_character_source@V?$stream_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@QEBA_NXZ","__crt_strtox::input_adapter_character_source<__crt_stdio_input::stream_input_adapter<char> >::validate"]}
 {"@id":"__acrt_uninitialize_command_line","symbol_ids":["__acrt_uninitialize_command_line","report_memory_leaks"]}
 {"@id":"__sys_nerr","symbol_ids":["__sys_nerr"]}
 {"@id":"_close","symbol_ids":["_close"]}
@@ -9,7 +8,7 @@
 {"@id":"_mbsspnp","symbol_ids":["_mbsspnp"]}
 {"@id":"_o__ctime32_s","symbol_ids":["_o__ctime32_s"]}
 {"@id":"_o_bsearch","symbol_ids":["_o_bsearch"]}
-{"@id":"_o_memset","symbol_ids":["_o_memset"]}
+{"@id":"_o_memset","symbol_ids":["_o_memset","memset"]}
 {"@id":"common_fseek","symbol_ids":["common_fseek"]}
 {"@id":"common_mktime<__int64>","symbol_ids":["common_mktime<__int64>"]}
 {"@id":"common_system<wchar_t>","symbol_ids":["common_system<wchar_t>"]}

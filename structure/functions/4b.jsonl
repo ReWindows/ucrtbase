@@ -1,5 +1,5 @@
 {"@id":"<lambda_85175643e3245fab8ee1d5c9ffbed652>::operator()","symbol_ids":["<lambda_85175643e3245fab8ee1d5c9ffbed652>::operator()","<lambda_a4d13f8896d4166bcf1a62c02ca9256c>::operator()","<lambda_aaca0f6c2c612c0ee38e1ea27fdc2ad6>::operator()"]}
-{"@id":"??$type_case_integer_parse_into_buffer@_K@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_KI_N@Z","symbol_ids":["??$type_case_integer_parse_into_buffer@_K@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_KI_N@Z"]}
+{"@id":"??$type_case_integer_parse_into_buffer@_K@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_KI_N@Z","symbol_ids":["??$type_case_integer_parse_into_buffer@_K@?$output_processor@_WV?$string_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAX_KI_N@Z","__crt_stdio_output::output_processor<wchar_t,__crt_stdio_output::string_output_adapter<wchar_t>,__crt_stdio_output::format_validation_base<wchar_t,__crt_stdio_output::string_output_adapter<wchar_t> > >::type_case_integer_parse_into_buffer<unsigned __int64>"]}
 {"@id":"??$wrapped_invoke@P6AFPEANJ@ZPEANJF@__crt_state_management@@YAFP6AFPEANJ@Z0J@Z","symbol_ids":["??$wrapped_invoke@P6AFPEANJ@ZPEANJF@__crt_state_management@@YAFP6AFPEANJ@Z0J@Z"]}
 {"@id":"??$wrapped_invoke@P6AIXZ$$VI@__crt_state_management@@YAIP6AIXZ@Z","symbol_ids":["??$wrapped_invoke@P6AIXZ$$VI@__crt_state_management@@YAIP6AIXZ@Z"]}
 {"@id":"??$wrapped_invoke@P6AXPEAU__type_info_node@@@ZPEAU1@X@__crt_state_management@@YAXP6AXPEAU__type_info_node@@@Z0@Z","symbol_ids":["??$wrapped_invoke@P6AXPEAU__type_info_node@@@ZPEAU1@X@__crt_state_management@@YAXP6AXPEAU__type_info_node@@@Z0@Z"]}
@@ -18,4 +18,5 @@
 {"@id":"common_getenv_s_nolock<wchar_t>","symbol_ids":["common_getenv_s_nolock<wchar_t>"]}
 {"@id":"common_set_variable_in_environment_nolock<wchar_t>","symbol_ids":["common_set_variable_in_environment_nolock<wchar_t>"]}
 {"@id":"common_vsprintf<__crt_stdio_output::standard_base,char>","symbol_ids":["common_vsprintf<__crt_stdio_output::standard_base,char>"]}
+{"@id":"internal_isupper_l","symbol_ids":["internal_isupper_l"]}
 {"@id":"isupper","symbol_ids":["isupper"]}

@@ -35,6 +35,15 @@ pub struct crt_char_traits_wchar_t { _opaque: [u8; 0] }
 pub struct crt_deferred_errno_cache { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct crt_mbstring { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_scoped_stack_ptr_struct__INPUT_RECORD { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_scoped_stack_ptr_wchar_t { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct crt_state_management { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -105,9 +114,6 @@ pub struct crt_stdio_output_format_validation_base_wchar_t__class___crt_stdio_ou
 
 #[repr(C)]
 pub struct crt_stdio_output_format_validation_base_wchar_t__class___crt_stdio_output__stream_output_adapter_wchar_t { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_stdio_output_format_validation_base_wchar_t__class___crt_stdio_output__string_output_adapter_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_stdio_output_formatting_buffer { _opaque: [u8; 0] }
@@ -261,6 +267,27 @@ pub struct crt_unique_heap_ptr_struct___crt_lc_time_data__struct___crt_internal_
 
 #[repr(C)]
 pub struct crt_unique_heap_ptr_wchar_t__struct___crt_internal_free_policy { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_win32_buffer_char__struct___crt_win32_buffer_internal_dynamic_resizing { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_win32_buffer_char__struct___crt_win32_buffer_no_resizing { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_win32_buffer_char__struct___crt_win32_buffer_public_dynamic_resizing { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_win32_buffer_internal_dynamic_resizing { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_win32_buffer_public_dynamic_resizing { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_win32_buffer_wchar_t__struct___crt_win32_buffer_internal_dynamic_resizing { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_win32_buffer_wchar_t__struct___crt_win32_buffer_public_dynamic_resizing { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct pDNameNode { _opaque: [u8; 0] }
