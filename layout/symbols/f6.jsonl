@@ -11,19 +11,19 @@
 {"/rva":761124,"/size":0,"/vaddr":6443212068,"@id":"__real@382089d8"}
 {"/rva":178544,"/size":32,"/vaddr":6442629488,"@id":"_cos_special"}
 {"/rva":166020,"/size":5148,"/vaddr":6442616964,"@id":"_fpieee_flt_simd"}
-{"/rva":540880,"/size":16,"/vaddr":6442991824,"@id":"_futime64"}
-{"/rva":426384,"/size":16,"/vaddr":6442877328,"@id":"_getpid"}
-{"/rva":677248,"/size":32,"/vaddr":6443128192,"@id":"_ismbbpunct"}
+{"/rva":541952,"/size":16,"/vaddr":6442992896,"@id":"_futime64"}
+{"/rva":426400,"/size":16,"/vaddr":6442877344,"@id":"_getpid"}
+{"/rva":677264,"/size":32,"/vaddr":6443128208,"@id":"_ismbbpunct"}
 {"/rva":321744,"/size":0,"/vaddr":6442772688,"@id":"_o__atoi64_l"}
 {"/rva":17616,"/size":32,"/vaddr":6442468560,"@id":"_o__execute_onexit_table"}
 {"/rva":324464,"/size":32,"/vaddr":6442775408,"@id":"_o__findnext64"}
 {"/rva":328816,"/size":32,"/vaddr":6442779760,"@id":"_o__ismbcspace"}
-{"/rva":448992,"/size":16,"/vaddr":6442899936,"@id":"_putc_nolock"}
+{"/rva":449008,"/size":16,"/vaddr":6442899952,"@id":"_putc_nolock"}
 {"/rva":394784,"/size":73,"/vaddr":6442845728,"@id":"_query_new_handler"}
-{"/rva":649072,"/size":56,"/vaddr":6443100016,"@id":"_ungetwch"}
-{"/rva":535296,"/size":48,"/vaddr":6442986240,"@id":"_wstrtime"}
+{"/rva":649088,"/size":56,"/vaddr":6443100032,"@id":"_ungetwch"}
+{"/rva":536368,"/size":48,"/vaddr":6442987312,"@id":"_wstrtime"}
 {"/procedure_size":20,"/rva":316890,"/size":20,"/vaddr":6442767834,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char * __ptr64,unsigned __int64,char const * __ptr64,tm const * __ptr64,void * __ptr64),char * __ptr64,unsigned __int64,char const * __ptr64,tm const * __ptr64,void * __ptr64,unsigned __int64>'::`1'::fin$0"}
 {"/procedure_size":292,"/rva":375976,"/size":292,"/vaddr":6442826920,"@id":"common_find_next_wide<_wfinddata32_t>"}
 {"/procedure_size":313,"/rva":15456,"/size":313,"/vaddr":6442466400,"@id":"create_environment<char>"}
-{"/rva":440708,"/size":40,"/vaddr":6442891652,"@id":"fwprintf"}
-{"/rva":524048,"/size":80,"/vaddr":6442974992,"@id":"rand_s"}
+{"/rva":440724,"/size":40,"/vaddr":6442891668,"@id":"fwprintf"}
+{"/rva":525120,"/size":80,"/vaddr":6442976064,"@id":"rand_s"}

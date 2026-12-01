@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":295944,"/size":74,"@id":"??$wrapped_invoke@P6AHPEA_WPEBD_KPEAU__crt_locale_pointers@@@ZPEA_WPEBD_KPEAU1@H@__crt_state_management@@YAHP6AHPEA_WPEBD_KPEAU__crt_locale_pointers@@@Z0123@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512000,"/size":102,"@id":"?__acrt_stdio_allocate_stream@@YA?AV__crt_stdio_stream@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603320,"/size":368,"@id":"_dtgamma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600532,"/size":332,"@id":"_fdrint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447776,"/size":16,"@id":"_getwc_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678240,"/size":128,"@id":"_ismbcprint_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513072,"/size":102,"@id":"?__acrt_stdio_allocate_stream@@YA?AV__crt_stdio_stream@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604392,"/size":368,"@id":"_dtgamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601604,"/size":332,"@id":"_fdrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447792,"/size":16,"@id":"_getwc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678256,"/size":128,"@id":"_ismbcprint_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322144,"/size":32,"@id":"_o__chdrive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322400,"/size":32,"@id":"_o__controlfp_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322528,"/size":16,"@id":"_o__create_locale"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":384272,"/size":108,"@id":"_wsplitpath_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11344,"/size":48,"@id":"_wtoi64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291126,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char * __ptr64,wchar_t),char * __ptr64,wchar_t,int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517399,"/size":75,"@id":"`common_tmpfile_nolock'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632036,"/size":171,"@id":"common_cscanf<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518471,"/size":75,"@id":"`common_tmpfile_nolock'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632052,"/size":171,"@id":"common_cscanf<char>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407524,"/size":305,"@id":"dup2_nolock"}

@@ -9,12 +9,12 @@
 {"/rva":137444,"/size":23,"/vaddr":6442588388,"@id":"__int64_cvtsd2si"}
 {"/rva":754200,"/size":0,"/vaddr":6443205144,"@id":"__real@3f1a36e2eb1c432d"}
 {"/rva":357968,"/size":16,"/vaddr":6442808912,"@id":"_atoldbl"}
-{"/rva":674960,"/size":32,"/vaddr":6443125904,"@id":"_execvpe"}
-{"/rva":574884,"/size":140,"/vaddr":6443025828,"@id":"_fderfc"}
+{"/rva":674976,"/size":32,"/vaddr":6443125920,"@id":"_execvpe"}
+{"/rva":575956,"/size":140,"/vaddr":6443026900,"@id":"_fderfc"}
 {"/rva":417216,"/size":128,"/vaddr":6442868160,"@id":"_get_osfhandle"}
 {"/rva":363424,"/size":16,"/vaddr":6442814368,"@id":"_ismbstrail"}
 {"/rva":340560,"/size":48,"/vaddr":6442791504,"@id":"_o__wcsnicmp_l"}
 {"/rva":345552,"/size":32,"/vaddr":6442796496,"@id":"_o_fflush"}
 {"/procedure_size":55,"/rva":408408,"/size":55,"/vaddr":6442859352,"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_35b24ccfd8e4e4b33170ad4ead3086f8>,<lambda_418d2a2d1fdd7de1d7aaef1b5ca888a0> & __ptr64,<lambda_86602e757f315c6bcbd48cc723d23108> >'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":291980,"/size":20,"/vaddr":6442742924,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int * __ptr64,unsigned int,int),int * __ptr64,unsigned int,int,int>'::`1'::fin$0"}
-{"/rva":447296,"/size":16,"/vaddr":6442898240,"@id":"fgetws"}
+{"/rva":447312,"/size":16,"/vaddr":6442898256,"@id":"fgetws"}

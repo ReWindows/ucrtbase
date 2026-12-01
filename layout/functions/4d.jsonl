@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":444400,"/size":732,"@id":"??$__acrt_stdio_parse_mode@_W@@YA?AU__acrt_stdio_stream_mode@@QEB_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444416,"/size":732,"@id":"??$__acrt_stdio_parse_mode@_W@@YA?AU__acrt_stdio_stream_mode@@QEB_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287556,"/size":73,"@id":"??$wrapped_invoke@P6AHGG@ZGGH@__crt_state_management@@YAHP6AHGG@ZGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302116,"/size":56,"@id":"??$wrapped_invoke@P6AHPEAH@ZPEAHH@__crt_state_management@@YAHP6AHPEAH@Z0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315416,"/size":55,"@id":"??$wrapped_invoke@P6A_JPEBDPEAU_finddata32i64_t@@@ZPEBDPEAU1@_J@__crt_state_management@@YA_JP6A_JPEBDPEAU_finddata32i64_t@@@Z01@Z"}
@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344880,"/size":32,"@id":"_o_ceilf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348688,"/size":32,"@id":"_o_mbstowcs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417344,"/size":243,"@id":"_open_osfhandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539104,"/size":42,"@id":"_tzset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669824,"/size":64,"@id":"_wspawnlp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540176,"/size":42,"@id":"_tzset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669840,"/size":64,"@id":"_wspawnlp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240514,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<lconv * __ptr64 (__cdecl*)(void),lconv * __ptr64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673000,"/size":81,"@id":"accumulate_inheritable_handles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673016,"/size":81,"@id":"accumulate_inheritable_handles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7500,"/size":249,"@id":"common_configure_argv<wchar_t>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520700,"/size":277,"@id":"common_flush_and_write_nolock<wchar_t>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521772,"/size":277,"@id":"common_flush_and_write_nolock<wchar_t>"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370576,"/size":176,"@id":"common_xtox<unsigned __int64,wchar_t>"}

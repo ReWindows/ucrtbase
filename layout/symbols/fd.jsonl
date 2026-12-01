@@ -8,7 +8,7 @@
 {"/rva":792784,"/size":0,"/vaddr":6443243728,"@id":"??_C@_1M@OCJEJODD@?$AAz?$AAh?$AA?9?$AAh?$AAk?$AA?$AA@"}
 {"/rva":222608,"/size":60,"/vaddr":6442673552,"@id":"?getReturnType@UnDecorator@@CA?AVDName@@PEAV2@@Z"}
 {"/rva":36360,"/size":132,"/vaddr":6442487304,"@id":"?type_case_s@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
-{"/rva":506296,"/size":0,"/vaddr":6442957240,"@id":"?validate_and_update_state_at_beginning_of_format_character@?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ"}
+{"/rva":507372,"/size":0,"/vaddr":6442958316,"@id":"?validate_and_update_state_at_beginning_of_format_character@?$positional_parameter_base@DV?$stream_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ"}
 {"/procedure_size":119,"/rva":28536,"/size":119,"/vaddr":6442479480,"@id":"__crt_stdio_output::positional_parameter_base<wchar_t,__crt_stdio_output::string_output_adapter<wchar_t> >::validate_and_update_state_at_end_of_format_string"}
 {"/rva":822352,"/size":0,"/vaddr":6443273296,"@id":"__real@3ec7ef8a"}
 {"/rva":822888,"/size":0,"/vaddr":6443273832,"@id":"__real@3fcf3482be8bc16a"}
@@ -22,9 +22,9 @@
 {"/rva":346272,"/size":48,"/vaddr":6442797216,"@id":"_o_freopen_s"}
 {"/rva":349424,"/size":32,"/vaddr":6442800368,"@id":"_o_putwchar"}
 {"/procedure_size":29,"/rva":394857,"/size":29,"/vaddr":6442845801,"@id":"_query_new_handler$fin$0"}
-{"/rva":587508,"/size":188,"/vaddr":6443038452,"@id":"_umatherr"}
+{"/rva":588580,"/size":188,"/vaddr":6443039524,"@id":"_umatherr"}
 {"/rva":412272,"/size":12,"/vaddr":6442863216,"@id":"_wmktemp_s"}
-{"/rva":587968,"/size":80,"/vaddr":6443038912,"@id":"ilogbl"}
+{"/rva":589040,"/size":80,"/vaddr":6443039984,"@id":"ilogbl"}
 {"/procedure_size":207,"/rva":16440,"/size":207,"/vaddr":6442467384,"@id":"initialize_stdio_handles_nolock"}
-{"/rva":546480,"/size":32,"/vaddr":6442997424,"@id":"wcsftime"}
+{"/rva":547552,"/size":32,"/vaddr":6442998496,"@id":"wcsftime"}
 {"/rva":705080,"/size":0,"/vaddr":6443156024,"@id":"api-ms-win-core-interlocked-l1-1-0_NULL_THUNK_DATA"}

@@ -8,19 +8,19 @@
 {"/rva":823208,"/size":0,"/vaddr":6443274152,"@id":"__real@401110b460000000"}
 {"/rva":823512,"/size":0,"/vaddr":6443274456,"@id":"__real@bfd0000000000000"}
 {"/rva":78224,"/size":0,"/vaddr":6442529168,"@id":"_atoi64"}
-{"/rva":589680,"/size":384,"/vaddr":6443040624,"@id":"_dsin"}
-{"/rva":577600,"/size":624,"/vaddr":6443028544,"@id":"_ldexp"}
+{"/rva":590752,"/size":384,"/vaddr":6443041696,"@id":"_dsin"}
+{"/rva":578672,"/size":624,"/vaddr":6443029616,"@id":"_ldexp"}
 {"/rva":324496,"/size":32,"/vaddr":6442775440,"@id":"_o__findnext64i32"}
 {"/rva":332320,"/size":64,"/vaddr":6442783264,"@id":"_o__mbsnbcat_s_l"}
 {"/rva":336752,"/size":32,"/vaddr":6442787696,"@id":"_o__set_thread_local_invalid_parameter_handler"}
-{"/rva":540912,"/size":16,"/vaddr":6442991856,"@id":"_utime64"}
-{"/rva":527648,"/size":16,"/vaddr":6442978592,"@id":"_wctime64_s"}
+{"/rva":541984,"/size":16,"/vaddr":6442992928,"@id":"_utime64"}
+{"/rva":528720,"/size":16,"/vaddr":6442979664,"@id":"_wctime64_s"}
 {"/procedure_size":44,"/rva":395783,"/size":44,"/vaddr":6442846727,"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_630b2aca97f6d20d5b5ea6529ea6b6af>,<lambda_af91936f1d075d609f72d9d8cba980af> & __ptr64,<lambda_e82fa975f615b5c7c7b0e4d178fdae67> >'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":290298,"/size":20,"/vaddr":6442741242,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char * __ptr64,unsigned __int64,int),char * __ptr64,unsigned __int64,int,int>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":298342,"/size":20,"/vaddr":6442749286,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char const * __ptr64,unsigned char const * __ptr64,unsigned __int64),unsigned char const * __ptr64,unsigned char const * __ptr64,unsigned __int64,int>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":306165,"/size":20,"/vaddr":6442757109,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64,__crt_locale_pointers * __ptr64),char const * __ptr64,char * __ptr64 * __ptr64,__crt_locale_pointers * __ptr64,long double>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":302693,"/size":20,"/vaddr":6442753637,"@id":"`__crt_state_management::wrapped_invoke<unsigned long (__cdecl*)(char const * __ptr64,char * __ptr64 * __ptr64,int),char const * __ptr64,char * __ptr64 * __ptr64,int,unsigned long>'::`1'::fin$0"}
-{"/procedure_size":30,"/rva":445366,"/size":30,"/vaddr":6442896310,"@id":"`common_fdopen<char>'::`1'::fin$0"}
+{"/procedure_size":30,"/rva":445382,"/size":30,"/vaddr":6442896326,"@id":"`common_fdopen<char>'::`1'::fin$0"}
 {"/procedure_size":19,"/rva":160384,"/size":19,"/vaddr":6442611328,"@id":"cx32"}
-{"/procedure_size":95,"/rva":550084,"/size":95,"/vaddr":6443001028,"@id":"evaluate"}
+{"/procedure_size":95,"/rva":551156,"/size":95,"/vaddr":6443002100,"@id":"evaluate"}
 {"/rva":704648,"/size":0,"/vaddr":6443155592,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
