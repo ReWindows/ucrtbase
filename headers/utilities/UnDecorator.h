@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 51 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 52 member(s).
 class UnDecorator {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UScore@UnDecorator@@SA?AUStringLiteral@@W4Tokens@@@Z
     static StringLiteral UScore(int);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0UnDecorator@@QEAA@PEBDP6APEADJ@ZK@Z
+    UnDecorator(char const *, char * ( *)(long), unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getUndecoratedName@UnDecorator@@QEAAPEADPEADH@Z
     char * getUndecoratedName(char *, int);
@@ -72,17 +75,11 @@ private:
     // Symbol: ?getFunctionIndirectType@UnDecorator@@CA?AVDName@@AEBV2@@Z
     static DName getFunctionIndirectType(DName const &);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?getLexicalFrame@UnDecorator@@CA?AVDName@@XZ
-    static DName getLexicalFrame();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?getMemberAccess@UnDecorator@@CA?AVDName@@XZ
     static DName getMemberAccess();
     // Category: Method | Source: PDB Internal
     // Symbol: ?getNoexcept@UnDecorator@@CA?AVDName@@XZ
     static DName getNoexcept();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?getNumberOfDimensions@UnDecorator@@CAHXZ
-    static int getNumberOfDimensions();
     // Category: Method | Source: PDB Internal
     // Symbol: ?getOperatorName@UnDecorator@@CA?AVDName@@_NPEA_N@Z
     static DName getOperatorName(bool, bool *);
@@ -98,6 +95,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?getPtrRefType@UnDecorator@@CA?AVDName@@AEBV2@0W4IndirectionKind@@@Z
     static DName getPtrRefType(DName const &, DName const &, int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getRestrictionSpec@UnDecorator@@CA?AVDName@@XZ
+    static DName getRestrictionSpec();
     // Category: Method | Source: PDB Internal
     // Symbol: ?getReturnType@UnDecorator@@CA?AVDName@@PEAV2@@Z
     static DName getReturnType(DName *);
@@ -132,6 +132,9 @@ private:
     // Symbol: ?getTemplateTypeArgument@UnDecorator@@CA?AVDName@@XZ
     static DName getTemplateTypeArgument();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?getThisType@UnDecorator@@CA?AVDName@@XZ
+    static DName getThisType();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?getThrowTypes@UnDecorator@@CA?AVDName@@XZ
     static DName getThrowTypes();
     // Category: Method | Source: PDB Internal
@@ -141,20 +144,20 @@ private:
     // Symbol: ?getUnionObject@UnDecorator@@CA?AVDName@@XZ
     static DName getUnionObject();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?getVCallThunkType@UnDecorator@@CA?AVDName@@XZ
-    static DName getVCallThunkType();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?getValueObject@UnDecorator@@CA?AVDName@@XZ
     static DName getValueObject();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?getVdispMapType@UnDecorator@@CA?AVDName@@AEBV2@@Z
-    static DName getVdispMapType(DName const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getVfTableType@UnDecorator@@CA?AVDName@@AEBV2@@Z
     static DName getVfTableType(DName const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getZName@UnDecorator@@CA?AVDName@@_N0@Z
     static DName getZName(bool, bool);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?get_current_character_and_increment_buffer@UnDecorator@@CADXZ
+    static char get_current_character_and_increment_buffer();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?increment_buffer@UnDecorator@@CA_N_K@Z
+    static bool increment_buffer(uint64_t);
     // Category: Method | Source: PDB Internal
     // Symbol: ?parseDecoratedName@UnDecorator@@CA?AVDName@@XZ
     static DName parseDecoratedName();

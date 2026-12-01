@@ -47,12 +47,6 @@ pub struct charNode { _opaque: [u8; 0] }
 pub struct crt_cached_ptd_host { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct crt_cached_ptd_host_cached_int { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_cached_ptd_host_cached_int__guard { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct crt_char_traits_char { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -69,6 +63,9 @@ pub struct crt_state_management_scoped_global_state_reset { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_stdio_input { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_stdio_input_console_input_adapter_char { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_stdio_input_console_input_adapter_wchar_t { _opaque: [u8; 0] }
@@ -132,6 +129,18 @@ pub struct crt_stdio_output_output_adapter_common_wchar_t__class___crt_stdio_out
 
 #[repr(C)]
 pub struct crt_stdio_output_output_adapter_common_wchar_t__class___crt_stdio_output__stream_output_adapter_wchar_t { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_stdio_output_output_adapter_data_char__class___crt_stdio_output__console_output_adapter_char { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_stdio_output_output_adapter_data_char__class___crt_stdio_output__string_output_adapter_char { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_stdio_output_output_adapter_data_wchar_t__class___crt_stdio_output__console_output_adapter_wchar_t { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_stdio_output_output_adapter_data_wchar_t__class___crt_stdio_output__stream_output_adapter_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_stdio_output_output_processor_char__class___crt_stdio_output__console_output_adapter_char___class___crt_stdio_output__format_validation_base_char__class___crt_stdio_output__console_output_adapter_char { _opaque: [u8; 0] }
@@ -206,12 +215,6 @@ pub struct crt_stdio_output_positional_parameter_base_wchar_t__class___crt_stdio
 pub struct crt_stdio_output_positional_parameter_base_wchar_t__class___crt_stdio_output__string_output_adapter_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct crt_stdio_output_standard_base_wchar_t__class___crt_stdio_output__stream_output_adapter_wchar_t { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_stdio_output_standard_base_wchar_t__class___crt_stdio_output__string_output_adapter_wchar_t { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct crt_stdio_output_stream_output_adapter_char { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -222,9 +225,6 @@ pub struct crt_stdio_output_string_output_adapter_char { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_stdio_output_string_output_adapter_wchar_t { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct crt_stdio_stream { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_strtox { _opaque: [u8; 0] }
@@ -257,9 +257,6 @@ pub struct crt_strtox_input_adapter_character_source_class___crt_stdio_input__st
 pub struct crt_strtox_input_adapter_character_source_class___crt_stdio_input__string_input_adapter_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct crt_unique_heap_ptr_struct___crt_locale_pointers__struct___crt_internal_free_policy { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct crt_win32_buffer_char__struct___crt_win32_buffer_internal_dynamic_resizing { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -290,31 +287,16 @@ pub struct lambda_010354a0ba624beda16b647d91afbe6e { _opaque: [u8; 0] }
 pub struct lambda_0557a7c4a8c11f342041f9093932102f { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_0952d770c47a5af503e0a56aa8beec95 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_1232a416a9149be513dc40db5f8b835d { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_156378f40168adef48d7ddfcff3a1264 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_17b8e77e04f0039ff1429d79b8271fa1 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_1a60cddbd8640ed4c95e91b82cd9827b { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_1db4d925c2db10274e92824f631ccf5d { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_283d5cd4935f5253d095a945c5771a1b { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_2869a9057330eafa474e853b0696fc23 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_31b6d45744ab507ef0f4bc45493ab729 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_3fab6266ebbbb6a80db50646f7fd7b75 { _opaque: [u8; 0] }
@@ -329,28 +311,13 @@ pub struct lambda_51fe386bff0e7ee6313a78db88c8dbac { _opaque: [u8; 0] }
 pub struct lambda_6c6d19daa7c7d45df7f17119b7c25976 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_70821863356a07dc63cd205fc1ee57ea { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_74a2d8e426d717992967bf549d0b1d46 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_7c9dea7b4ca7285d2cdb541a38da6275 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_85175643e3245fab8ee1d5c9ffbed652 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_941c4bf3aea7f041a92a83121c3e0f82 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_987679f592fad43c4bd3fe4c5bcc8c0e { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_a100d704ae63dafb338e20f72ea9fde9 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_a4d13f8896d4166bcf1a62c02ca9256c { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_a9f975f7e8316be0241b8392d74a98d8 { _opaque: [u8; 0] }
@@ -371,13 +338,7 @@ pub struct lambda_bdd123a27a08a14f93fbf44b617d0736 { _opaque: [u8; 0] }
 pub struct lambda_c728f12739a3597330a783bb0930d4cc { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_d8593a27d1aa8c02be35c86a17d324c4 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct lambda_ee7c83d9f0cd4f1299194e0a8d424b67 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_f788ae46380686e8b737efdd8c720d07 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct pDNameNode { _opaque: [u8; 0] }

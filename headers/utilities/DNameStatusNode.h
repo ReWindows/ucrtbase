@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 4 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 5 member(s).
 class DNameStatusNode {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,6 +13,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?length@DNameStatusNode@@UEBAHXZ
     virtual int length() const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?make@DNameStatusNode@@SAPEBV1@W4DNameStatus@@@Z
+    static DNameStatusNode const * make(int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?raw_length@DNameStatusNode@@UEBAHXZ
     virtual int raw_length() const;

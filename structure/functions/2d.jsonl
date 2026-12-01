@@ -7,8 +7,9 @@
 {"@id":"_o__wgetenv","symbol_ids":["_o__wgetenv"]}
 {"@id":"_o__wsopen_s","symbol_ids":["_o__wsopen_s"]}
 {"@id":"_wgetcwd","symbol_ids":["_wgetcwd"]}
-{"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char const *,char * *,int),char const *,char * *,int,unsigned __int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char const *,char * *,int),char const *,char * *,int,unsigned __int64>'::`1'::fin$0"]}
 {"@id":"bx32","symbol_ids":["bx32"]}
 {"@id":"common_flush_all_should_try_to_flush_stream","symbol_ids":["common_flush_all_should_try_to_flush_stream"]}
 {"@id":"filter_mbtowcs_flags","symbol_ids":["filter_mbtowcs_flags"]}
+{"@id":"lrintl","symbol_ids":["lrintl"]}
+{"@id":"nearbyintl","symbol_ids":["nearbyintl","nearbyintl$thunk$16868654243103481165"]}
 {"@id":"should_round_up","symbol_ids":["should_round_up"]}

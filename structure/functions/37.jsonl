@@ -1,16 +1,15 @@
+{"@id":"??$type_case_integer@$0BA@@?$output_processor@_WV?$console_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_N@Z","symbol_ids":["??$type_case_integer@$0BA@@?$output_processor@_WV?$console_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_N_N@Z"]}
 {"@id":"??$wrapped_invoke@P6AHPEAK@ZPEAKH@__crt_state_management@@YAHP6AHPEAK@Z0@Z","symbol_ids":["??$wrapped_invoke@P6AHPEAK@ZPEAKH@__crt_state_management@@YAHP6AHPEAK@Z0@Z"]}
-{"@id":"??$wrapped_invoke@P6AJN@ZNJ@__crt_state_management@@YAJP6AJN@ZN@Z","symbol_ids":["??$wrapped_invoke@P6AJN@ZNJ@__crt_state_management@@YAJP6AJN@ZN@Z"]}
 {"@id":"?getStringObject@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getStringObject@UnDecorator@@CA?AVDName@@XZ"]}
 {"@id":"GetLcidFromLangCountry","symbol_ids":["GetLcidFromLangCountry"]}
 {"@id":"__p__mbcasemap","symbol_ids":["__p__mbcasemap"]}
-{"@id":"_clrfp","symbol_ids":["_clrfp"]}
 {"@id":"_getdiskfree","symbol_ids":["_getdiskfree"]}
 {"@id":"_invalid_parameter_noinfo_noreturn","symbol_ids":["_invalid_parameter_noinfo_noreturn"]}
-{"@id":"_o__wtoi_l","symbol_ids":["_o__wtoi_l"]}
+{"@id":"_o__wtoi_l","symbol_ids":["_o__wtoi_l","_o__wtol_l"]}
 {"@id":"_o_scalblnl","symbol_ids":["_o_scalblnl"]}
 {"@id":"_strupr_s_l_stat","symbol_ids":["_strupr_s_l_stat"]}
-{"@id":"`__crt_state_management::wrapped_invoke<void (__cdecl*)(char *,char const *,char const *,char const *,char const *),char *,char const *,char const *,char const *,char const *,void>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<void (__cdecl*)(char *,char const *,char const *,char const *,char const *),char *,char const *,char const *,char const *,char const *,void>'::`1'::fin$0"]}
-{"@id":"cabs","symbol_ids":["cabs"]}
+{"@id":"cabs","symbol_ids":["cabs","cabsl"]}
+{"@id":"common_timespec_get<&GetSystemTimeAsFileTime,_timespec32>","symbol_ids":["common_timespec_get<&GetSystemTimeAsFileTime,_timespec32>"]}
 {"@id":"cpowl","symbol_ids":["cpowl"]}
 {"@id":"fwrite","symbol_ids":["fwrite"]}
 {"@id":"get_acsize","symbol_ids":["get_acsize"]}

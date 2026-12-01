@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 26 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 27 member(s).
 class DName {
 public:
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0DName@@QEAA@AEAPEBDD@Z
-    DName(char const * &, char);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0DName@@QEAA@AEBUStringLiteral@@@Z
     DName(StringLiteral const &);
@@ -14,11 +11,20 @@ public:
     // Symbol: ??0DName@@QEAA@PEAV0@@Z
     DName(DName *);
     // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0DName@@QEAA@AEAPEBDD@Z
+    DName(char const * &, char);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0DName@@QEAA@W4DNameStatus@@@Z
+    DName(int);
+    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0DName@@QEAA@_J@Z
     DName(int64_t);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0DName@@QEAA@_K@Z
     DName(uint64_t);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getLastChar@DName@@QEBADXZ
+    char getLastChar() const;
     // Category: Method | Source: PDB Internal
     // Symbol: ?getString@DName@@QEBAPEADPEADH@Z
     char * getString(char *, int) const;

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from ucrtbase.dll by Windissect. 6 member(s).
+// Reconstructed from ucrtbase.dll by Windissect. 5 member(s).
 class pcharNode {
 public:
     // Category: Method | Source: PDB Internal

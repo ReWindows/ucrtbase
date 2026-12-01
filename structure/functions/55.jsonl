@@ -1,15 +1,15 @@
+{"@id":"??$extract_argument_from_va_list@I_J@?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z","symbol_ids":["??$extract_argument_from_va_list@I_J@?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z"]}
 {"@id":"??0_LocaleUpdate@@QEAA@QEAU__crt_locale_pointers@@@Z","symbol_ids":["??0_LocaleUpdate@@QEAA@QEAU__crt_locale_pointers@@@Z","_LocaleUpdate::_LocaleUpdate"]}
 {"@id":"?getTypeEncoding@UnDecorator@@CAHXZ","symbol_ids":["?getTypeEncoding@UnDecorator@@CAHXZ"]}
-{"@id":"?process@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAAHXZ","symbol_ids":["?process@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAAHXZ","__crt_stdio_output::output_processor<wchar_t,__crt_stdio_output::stream_output_adapter<wchar_t>,__crt_stdio_output::standard_base<wchar_t,__crt_stdio_output::stream_output_adapter<wchar_t> > >::process"]}
+{"@id":"?process@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAAHXZ","symbol_ids":["?process@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$standard_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAAHXZ"]}
 {"@id":"__crt_seh_guarded_call<int>::operator()<<lambda_ad8af0d99a0adf03d037d7dffe354bb5>,<lambda_c9ba49e555ba839a7b07aa3fbecb7617> &,<lambda_2f1ebd5d68526518146ae959c9e734c8> >","symbol_ids":["__crt_seh_guarded_call<int>::operator()<<lambda_ad8af0d99a0adf03d037d7dffe354bb5>,<lambda_c9ba49e555ba839a7b07aa3fbecb7617> &,<lambda_2f1ebd5d68526518146ae959c9e734c8> >"]}
 {"@id":"_isindst$fin$0","symbol_ids":["_isindst$fin$0"]}
 {"@id":"_mbstowcs_s_l","symbol_ids":["_mbstowcs_s_l"]}
 {"@id":"_o__dupenv_s","symbol_ids":["_o__dupenv_s"]}
-{"@id":"_o__ldclass","symbol_ids":["_o__ldclass"]}
 {"@id":"_o__timespec32_get","symbol_ids":["_o__timespec32_get"]}
 {"@id":"_o__wstrtime_s","symbol_ids":["_o__wstrtime_s"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char *,unsigned __int64,unsigned char const *,unsigned __int64,__crt_locale_pointers *),unsigned char *,unsigned __int64,unsigned char const *,unsigned __int64,__crt_locale_pointers *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char *,unsigned __int64,unsigned char const *,unsigned __int64,__crt_locale_pointers *),unsigned char *,unsigned __int64,unsigned char const *,unsigned __int64,__crt_locale_pointers *,int>'::`1'::fin$0"]}
-{"@id":"llrint","symbol_ids":["llrint","llrintl"]}
+{"@id":"asinf_internal","symbol_ids":["asinf_internal"]}
+{"@id":"llrint","symbol_ids":["llrint"]}
 {"@id":"memcpy_s","symbol_ids":["memcpy_s"]}
 {"@id":"remainder_special","symbol_ids":["remainder_special"]}
 {"@id":"strtof","symbol_ids":["strtof"]}

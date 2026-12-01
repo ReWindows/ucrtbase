@@ -9,7 +9,5 @@
 {"@id":"_set_errno_from_matherr","symbol_ids":["_set_errno_from_matherr"]}
 {"@id":"_strxfrm_l","symbol_ids":["_strxfrm_l"]}
 {"@id":"_wcstombs_l_helper","symbol_ids":["_wcstombs_l_helper"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const *,__utimbuf64 *),wchar_t const *,__utimbuf64 *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t const *,__utimbuf64 *),wchar_t const *,__utimbuf64 *,int>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char *,wchar_t const * *,unsigned __int64,_Mbstatet *),char *,wchar_t const * *,unsigned __int64,_Mbstatet *,unsigned __int64>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char *,wchar_t const * *,unsigned __int64,_Mbstatet *),char *,wchar_t const * *,unsigned __int64,_Mbstatet *,unsigned __int64>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<unsigned short (__cdecl*)(_iobuf *),_iobuf *,unsigned short>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<unsigned short (__cdecl*)(_iobuf *),_iobuf *,unsigned short>'::`1'::fin$0"]}
 {"@id":"common_freopen<char>","symbol_ids":["common_freopen<char>"]}
+{"@id":"get_cached_win_policy<`__acrt_get_windowing_model_policy'::`2'::windowing_model_policy_properties>","symbol_ids":["get_cached_win_policy<`__acrt_get_windowing_model_policy'::`2'::windowing_model_policy_properties>"]}

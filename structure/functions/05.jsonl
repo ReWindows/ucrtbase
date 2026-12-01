@@ -13,7 +13,7 @@
 {"@id":"_wmakepath_s","symbol_ids":["_wmakepath_s"]}
 {"@id":"_wstat32i64","symbol_ids":["_wstat32i64"]}
 {"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(wchar_t const *,wchar_t * *,__crt_locale_pointers *),wchar_t const *,wchar_t * *,__crt_locale_pointers *,double>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<double (__cdecl*)(wchar_t const *,wchar_t * *,__crt_locale_pointers *),wchar_t const *,wchar_t * *,__crt_locale_pointers *,double>'::`1'::fin$0","`__crt_state_management::wrapped_invoke<long double (__cdecl*)(wchar_t const *,wchar_t * *,__crt_locale_pointers *),wchar_t const *,wchar_t * *,__crt_locale_pointers *,long double>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf * *,char const *,char const *),_iobuf * *,char const *,char const *,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(_iobuf * *,char const *,char const *),_iobuf * *,char const *,char const *,int>'::`1'::fin$0"]}
-{"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(float *,float,long),float *,float,long,short>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<short (__cdecl*)(float *,float,long),float *,float,long,short>'::`1'::fin$0"]}
+{"@id":"checkint","symbol_ids":["checkint"]}
 {"@id":"common_fsopen<char>","symbol_ids":["common_fsopen<char>"]}
 {"@id":"common_spawnv<char>","symbol_ids":["common_spawnv<char>"]}
+{"@id":"stirling#4","symbol_ids":["stirling"]}
