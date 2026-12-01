@@ -3,7 +3,7 @@
 What `ucrtbase` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-67 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+68 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -110,3 +110,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `3934637193-1C53BB2C2F5D54A655C8CEE1F4CCBD4B-1` | Windows 10.0.17134.254 | 3 |
 | `1085738476-811FA0EDA92A980A58A1B2F1C1958B82-1` | Windows 10.0.17134.320 | 3 |
 | `4149015156-6CAB4D7E95EED664C7C5936A0C042F75-1` | Windows 10.0.17134.619 | 3 |
+| `2671013183-3A82FF62E89F939FDEFD6715115E9886-1` | Windows 10.0.17134.677 | 3 |
