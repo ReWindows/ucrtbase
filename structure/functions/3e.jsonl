@@ -1,5 +1,6 @@
 {"@id":"<lambda_0e390f7c37d3744d79bcfd410ba158da>::operator()","symbol_ids":["<lambda_0e390f7c37d3744d79bcfd410ba158da>::operator()"]}
 {"@id":"??$wrapped_invoke@P6APEAU_iobuf@@PEB_W0PEAU1@@ZPEB_WPEB_WPEAU1@PEAU1@@__crt_state_management@@YAPEAU_iobuf@@P6APEAU1@PEB_W0PEAU1@@Z001@Z","symbol_ids":["??$wrapped_invoke@P6APEAU_iobuf@@PEB_W0PEAU1@@ZPEB_WPEB_WPEAU1@PEAU1@@__crt_state_management@@YAPEAU_iobuf@@P6APEAU1@PEB_W0PEAU1@@Z001@Z"]}
+{"@id":"?as_float@floating_point_value@__crt_strtox@@QEBAAEAMXZ","symbol_ids":["?as_float@floating_point_value@__crt_strtox@@QEBAAEAMXZ"]}
 {"@id":"?getSignedDimension@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getSignedDimension@UnDecorator@@CA?AVDName@@XZ"]}
 {"@id":"LoadOperand","symbol_ids":["LoadOperand"]}
 {"@id":"__Fill_FPIEEE_RECORD","symbol_ids":["__Fill_FPIEEE_RECORD","__Fill_FPIEEE_RECORD2"]}
@@ -19,6 +20,6 @@
 {"@id":"ax0","symbol_ids":["ax0"]}
 {"@id":"common_assert_to_stderr<char>","symbol_ids":["common_assert_to_stderr<char>"]}
 {"@id":"common_makepath_s<char>","symbol_ids":["common_makepath_s<char>"]}
-{"@id":"free_environment<char>","symbol_ids":["free_environment<char>"]}
+{"@id":"free_environment<char>","symbol_ids":["free_environment<char>","free_environment<wchar_t>"]}
 {"@id":"lgammaf","symbol_ids":["lgammaf"]}
 {"@id":"strtok","symbol_ids":["strtok"]}

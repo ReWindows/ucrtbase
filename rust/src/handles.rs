@@ -113,6 +113,9 @@ pub struct crt_stdio_output_format_validation_base_wchar_t__class___crt_stdio_ou
 pub struct crt_stdio_output_formatting_buffer { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct crt_stdio_output_output_adapter_common_char__class___crt_stdio_output__console_output_adapter_char { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct crt_stdio_output_output_adapter_common_char__class___crt_stdio_output__stream_output_adapter_char { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -225,6 +228,9 @@ pub struct crt_strtox_c_string_character_source_char { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_strtox_c_string_character_source_wchar_t { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_strtox_floating_point_value { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_strtox_input_adapter_character_source_class___crt_stdio_input__console_input_adapter_char { _opaque: [u8; 0] }

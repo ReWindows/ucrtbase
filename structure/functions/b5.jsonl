@@ -7,3 +7,4 @@
 {"@id":"`common_filelength<long>'::`1'::fin$0","symbol_ids":["`common_filelength<long>'::`1'::fin$0"]}
 {"@id":"common_fdopen<wchar_t>","symbol_ids":["common_fdopen<wchar_t>"]}
 {"@id":"common_lseek_do_seek_nolock","symbol_ids":["common_lseek_do_seek_nolock"]}
+{"@id":"strtoull","symbol_ids":["strtoull","strtoumax"]}
