@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36776,"/size":224,"@id":"?type_case_integer@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$standard_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NI_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236436,"/size":64,"@id":"__vcrt_uninitialize_locks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393404,"/size":516,"@id":"_aligned_offset_realloc_base"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613968,"/size":128,"@id":"_cgetws"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615040,"/size":128,"@id":"_cgetws"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329856,"/size":32,"@id":"_o__localtime64_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340384,"/size":32,"@id":"_o__wcslwr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73024,"/size":28,"@id":"_o_wcscpy_s"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":286850,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(long double * __ptr64,long),long double * __ptr64,long,short>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285967,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<short (__cdecl*)(short * __ptr64,double * __ptr64),short * __ptr64,double * __ptr64,short>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301918,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned int (__cdecl*)(unsigned char const * __ptr64),unsigned char const * __ptr64,unsigned int>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550304,"/size":688,"@id":"cacos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424868,"/size":283,"@id":"common_show_message_box<wchar_t>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454768,"/size":12,"@id":"ftell"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551376,"/size":688,"@id":"cacos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424884,"/size":283,"@id":"common_show_message_box<wchar_t>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454784,"/size":12,"@id":"ftell"}

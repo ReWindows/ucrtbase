@@ -1,5 +1,5 @@
-{"/rva":487048,"/size":0,"/vaddr":6442937992,"@id":"??$is_integral_specifier@_W@?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@CA_N_W@Z"}
-{"/rva":487096,"/size":0,"/vaddr":6442938040,"@id":"??$type_case_integer_parse_into_buffer@I@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXII_N@Z"}
+{"/rva":487064,"/size":0,"/vaddr":6442938008,"@id":"??$is_integral_specifier@_W@?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@CA_N_W@Z"}
+{"/rva":487112,"/size":0,"/vaddr":6442938056,"@id":"??$type_case_integer_parse_into_buffer@I@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXII_N@Z"}
 {"/rva":89476,"/size":92,"/vaddr":6442540420,"@id":"??$wrapped_invoke@P6AHHPEAD_KH@ZHPEAD_KHH@__crt_state_management@@YAHP6AHHPEAD_KH@ZH01H@Z"}
 {"/rva":308776,"/size":55,"/vaddr":6442759720,"@id":"??$wrapped_invoke@P6APEAEPEBEPEAU__crt_locale_pointers@@@ZPEBEPEAU1@PEAE@__crt_state_management@@YAPEAEP6APEAEPEBEPEAU__crt_locale_pointers@@@Z01@Z"}
 {"/rva":311888,"/size":40,"/vaddr":6442762832,"@id":"??$wrapped_invoke@P6APEA_WPEBJ@ZPEBJPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEBJ@Z0@Z"}
@@ -20,7 +20,7 @@
 {"/rva":339616,"/size":32,"/vaddr":6442790560,"@id":"_o__ungetc_nolock"}
 {"/rva":348976,"/size":32,"/vaddr":6442799920,"@id":"_o_nearbyint"}
 {"/rva":351536,"/size":48,"/vaddr":6442802480,"@id":"_o_wcsrtombs"}
-{"/rva":526256,"/size":16,"/vaddr":6442977200,"@id":"_wasctime"}
+{"/rva":527328,"/size":16,"/vaddr":6442978272,"@id":"_wasctime"}
 {"/procedure_size":20,"/rva":314500,"/size":20,"/vaddr":6442765444,"@id":"`__crt_state_management::wrapped_invoke<__int64 (__cdecl*)(int,wchar_t const * __ptr64,wchar_t const * __ptr64 const * __ptr64),int,wchar_t const * __ptr64,wchar_t const * __ptr64 const * __ptr64,__int64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":307455,"/size":20,"/vaddr":6442758399,"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(char * __ptr64,char const * __ptr64,char * __ptr64 * __ptr64),char * __ptr64,char const * __ptr64,char * __ptr64 * __ptr64,char * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":35,"/rva":15776,"/size":35,"/vaddr":6442466720,"@id":"find_end_of_double_null_terminated_sequence"}

@@ -1,4 +1,4 @@
-{"/rva":444400,"/size":732,"/vaddr":6442895344,"@id":"??$__acrt_stdio_parse_mode@_W@@YA?AU__acrt_stdio_stream_mode@@QEB_W@Z"}
+{"/rva":444416,"/size":732,"/vaddr":6442895360,"@id":"??$__acrt_stdio_parse_mode@_W@@YA?AU__acrt_stdio_stream_mode@@QEB_W@Z"}
 {"/rva":287556,"/size":73,"/vaddr":6442738500,"@id":"??$wrapped_invoke@P6AHGG@ZGGH@__crt_state_management@@YAHP6AHGG@ZGG@Z"}
 {"/rva":302116,"/size":0,"/vaddr":6442753060,"@id":"??$wrapped_invoke@P6AHPEAH@ZPEAHH@__crt_state_management@@YAHP6AHPEAH@Z0@Z"}
 {"/rva":302116,"/size":0,"/vaddr":6442753060,"@id":"??$wrapped_invoke@P6AH_J@Z_JH@__crt_state_management@@YAHP6AH_J@Z0@Z"}
@@ -20,13 +20,13 @@
 {"/rva":344880,"/size":32,"/vaddr":6442795824,"@id":"_o_ceilf"}
 {"/rva":348688,"/size":32,"/vaddr":6442799632,"@id":"_o_mbstowcs"}
 {"/rva":417344,"/size":243,"/vaddr":6442868288,"@id":"_open_osfhandle"}
-{"/rva":539104,"/size":42,"/vaddr":6442990048,"@id":"_tzset"}
-{"/rva":669824,"/size":64,"/vaddr":6443120768,"@id":"_wspawnlp"}
+{"/rva":540176,"/size":42,"/vaddr":6442991120,"@id":"_tzset"}
+{"/rva":669840,"/size":64,"/vaddr":6443120784,"@id":"_wspawnlp"}
 {"/procedure_size":20,"/rva":240514,"/size":20,"/vaddr":6442691458,"@id":"`__crt_state_management::wrapped_invoke<lconv * __ptr64 (__cdecl*)(void),lconv * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":305713,"/size":20,"/vaddr":6442756657,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(long double,int),long double,int,long double>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":315658,"/size":20,"/vaddr":6442766602,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(wchar_t * __ptr64,__crt_locale_pointers * __ptr64),wchar_t * __ptr64,__crt_locale_pointers * __ptr64,wchar_t * __ptr64>'::`1'::fin$0"}
-{"/procedure_size":81,"/rva":673000,"/size":81,"/vaddr":6443123944,"@id":"accumulate_inheritable_handles"}
-{"/rva":563696,"/size":96,"/vaddr":6443014640,"@id":"clog10l"}
+{"/procedure_size":81,"/rva":673016,"/size":81,"/vaddr":6443123960,"@id":"accumulate_inheritable_handles"}
+{"/rva":564768,"/size":96,"/vaddr":6443015712,"@id":"clog10l"}
 {"/procedure_size":249,"/rva":7500,"/size":249,"/vaddr":6442458444,"@id":"common_configure_argv<wchar_t>"}
-{"/procedure_size":277,"/rva":520700,"/size":277,"/vaddr":6442971644,"@id":"common_flush_and_write_nolock<wchar_t>"}
+{"/procedure_size":277,"/rva":521772,"/size":277,"/vaddr":6442972716,"@id":"common_flush_and_write_nolock<wchar_t>"}
 {"/procedure_size":176,"/rva":370576,"/size":176,"/vaddr":6442821520,"@id":"common_xtox<unsigned __int64,wchar_t>"}

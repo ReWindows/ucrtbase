@@ -1,4 +1,4 @@
-{"/rva":484820,"/size":0,"/vaddr":6442935764,"@id":"??$extract_argument_from_va_list@G_J@?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z"}
+{"/rva":484836,"/size":0,"/vaddr":6442935780,"@id":"??$extract_argument_from_va_list@G_J@?$positional_parameter_base@_WV?$console_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NAEA_J@Z"}
 {"/rva":285836,"/size":0,"/vaddr":6442736780,"@id":"??$wrapped_invoke@P6AFN@ZNF@__crt_state_management@@YAFP6AFN@ZN@Z"}
 {"/rva":312596,"/size":51,"/vaddr":6442763540,"@id":"??$wrapped_invoke@P6AXH@ZHX@__crt_state_management@@YAXP6AXH@ZH@Z"}
 {"/rva":784648,"/size":0,"/vaddr":6443235592,"@id":"??_C@_17NOIMNFBF@?$AAc?$AAh?$AAh?$AA?$AA@"}
@@ -10,12 +10,12 @@
 {"/rva":704536,"/size":0,"/vaddr":6443155480,"@id":"__imp_ReadConsoleInputW"}
 {"/rva":822864,"/size":0,"/vaddr":6443273808,"@id":"__real@3fc5555555555542"}
 {"/rva":237520,"/size":60,"/vaddr":6442688464,"@id":"__vcrt_initialize_winapi_thunks"}
-{"/rva":677392,"/size":112,"/vaddr":6443128336,"@id":"_ismbcdigit_l"}
+{"/rva":677408,"/size":112,"/vaddr":6443128352,"@id":"_ismbcdigit_l"}
 {"/rva":11664,"/size":64,"/vaddr":6442462608,"@id":"_msize"}
 {"/rva":341728,"/size":32,"/vaddr":6442792672,"@id":"_o__wfindfirst32i64"}
 {"/rva":412176,"/size":96,"/vaddr":6442863120,"@id":"_wmktemp"}
 {"/procedure_size":20,"/rva":307708,"/size":20,"/vaddr":6442758652,"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 (__cdecl*)(tm const * __ptr64),tm const * __ptr64,char * __ptr64>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":303139,"/size":20,"/vaddr":6442754083,"@id":"`__crt_state_management::wrapped_invoke<float (__cdecl*)(float,float),float,float,float>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":240722,"/size":20,"/vaddr":6442691666,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 * __ptr64 (__cdecl*)(void),wchar_t * __ptr64 * __ptr64>'::`1'::fin$0"}
-{"/rva":565168,"/size":0,"/vaddr":6443016112,"@id":"copysign"}
-{"/rva":450336,"/size":110,"/vaddr":6442901280,"@id":"fputwc"}
+{"/rva":566240,"/size":0,"/vaddr":6443017184,"@id":"copysign"}
+{"/rva":450352,"/size":110,"/vaddr":6442901296,"@id":"fputwc"}

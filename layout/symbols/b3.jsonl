@@ -3,8 +3,8 @@
 {"/rva":782332,"/size":0,"/vaddr":6443233276,"@id":"??_C@_05PHHOCPM@1?$CDIND?$AA@"}
 {"/rva":768976,"/size":0,"/vaddr":6443219920,"@id":"??_C@_0CM@FCBBDIGB@?$GAeh?5vector?5vbase?5copy?5constructo@"}
 {"/rva":792176,"/size":0,"/vaddr":6443243120,"@id":"??_C@_1M@BKMAIGOJ@?$AAs?$AAe?$AA?9?$AAf?$AAi?$AA?$AA@"}
-{"/rva":629128,"/size":404,"/vaddr":6443080072,"@id":"?type_case_integer@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NI_N@Z"}
-{"/rva":507288,"/size":76,"/vaddr":6442958232,"@id":"?write_character@?$stream_output_adapter@D@__crt_stdio_output@@QEBAXDQEAH@Z"}
+{"/rva":629140,"/size":404,"/vaddr":6443080084,"@id":"?type_case_integer@?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NI_N@Z"}
+{"/rva":508364,"/size":76,"/vaddr":6442959308,"@id":"?write_character@?$stream_output_adapter@D@__crt_stdio_output@@QEBAXDQEAH@Z"}
 {"/rva":705016,"/size":0,"/vaddr":6443155960,"@id":"__imp_GetProcessHeap"}
 {"/rva":137422,"/size":22,"/vaddr":6442588366,"@id":"__int_cvtsd2si"}
 {"/rva":747984,"/size":0,"/vaddr":6443198928,"@id":"__real@3c91a62633145c07"}
@@ -20,6 +20,6 @@
 {"/procedure_size":20,"/rva":298517,"/size":20,"/vaddr":6442749461,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64),unsigned char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64,int>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":240150,"/size":20,"/vaddr":6442691094,"@id":"`__crt_state_management::wrapped_invoke<long (__cdecl*)(wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int),wchar_t const * __ptr64,wchar_t * __ptr64 * __ptr64,int,long>'::`1'::fin$0"}
 {"/procedure_size":20,"/rva":311492,"/size":20,"/vaddr":6442762436,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(unsigned char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64),unsigned char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64,unsigned __int64>'::`1'::fin$0"}
-{"/rva":526304,"/size":16,"/vaddr":6442977248,"@id":"asctime_s"}
+{"/rva":527376,"/size":16,"/vaddr":6442978320,"@id":"asctime_s"}
 {"/procedure_size":35,"/rva":379692,"/size":35,"/vaddr":6442830636,"@id":"cleanup_after_error<wchar_t>"}
-{"/rva":446528,"/size":84,"/vaddr":6442897472,"@id":"fgetpos"}
+{"/rva":446544,"/size":84,"/vaddr":6442897488,"@id":"fgetpos"}
