@@ -1,6 +1,4 @@
-{"@id":"<lambda_e4fcf3af52c7c9a5453685164d5c5959>::<helper_func_cdecl>","symbol_ids":["<lambda_e4fcf3af52c7c9a5453685164d5c5959>::<helper_func_cdecl>","<lambda_fd4c911a208172bdf063a549dbf25766>::<helper_func_cdecl>"]}
-{"@id":"??1?$argument_list@D@?A0x5f5c8891@@QEAA@XZ","symbol_ids":["??1?$argument_list@D@?A0x5f5c8891@@QEAA@XZ","??1?$argument_list@_W@?A0x5f5c8891@@QEAA@XZ"]}
-{"@id":"?validate_and_update_state_at_end_of_format_string@?$format_validation_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEBA_NXZ","symbol_ids":["?validate_and_update_state_at_end_of_format_string@?$format_validation_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEBA_NXZ","?validate_and_update_state_at_end_of_format_string@?$format_validation_base@_WV?$string_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEBA_NXZ","__crt_stdio_output::format_validation_base<char,__crt_stdio_output::string_output_adapter<char> >::validate_and_update_state_at_end_of_format_string","__crt_stdio_output::format_validation_base<wchar_t,__crt_stdio_output::string_output_adapter<wchar_t> >::validate_and_update_state_at_end_of_format_string"]}
+{"@id":"?validate_and_update_state_at_end_of_format_string@?$format_validation_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEBA_NXZ","symbol_ids":["?validate_and_update_state_at_end_of_format_string@?$format_validation_base@DV?$string_output_adapter@D@__crt_stdio_output@@@__crt_stdio_output@@IEBA_NXZ","__crt_stdio_output::format_validation_base<char,__crt_stdio_output::string_output_adapter<char> >::validate_and_update_state_at_end_of_format_string"]}
 {"@id":"__acrt_EnumSystemLocalesEx","symbol_ids":["__acrt_EnumSystemLocalesEx"]}
 {"@id":"__stdio_common_vfprintf_p","symbol_ids":["__stdio_common_vfprintf_p"]}
 {"@id":"_aligned_free_base","symbol_ids":["_aligned_free_base"]}
@@ -13,5 +11,4 @@
 {"@id":"_o_wcrtomb_s","symbol_ids":["_o_wcrtomb_s"]}
 {"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(char const * __ptr64,__crt_locale_pointers * __ptr64),char const * __ptr64,__crt_locale_pointers * __ptr64,double>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<double (__cdecl*)(char const * __ptr64,__crt_locale_pointers * __ptr64),char const * __ptr64,__crt_locale_pointers * __ptr64,double>'::`1'::fin$0"]}
 {"@id":"bp8","symbol_ids":["bp8"]}
-{"@id":"fflush$fin$0","symbol_ids":["fflush$fin$0"]}
 {"@id":"is_managed_app","symbol_ids":["is_managed_app"]}

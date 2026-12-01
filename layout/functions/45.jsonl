@@ -1,18 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":646112,"/size":36,"@id":"?unget@?$console_input_adapter@_W@__crt_stdio_input@@QEAAXG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539976,"/size":68,"@id":"__tzset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393036,"/size":148,"@id":"_aligned_msize_base"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394160,"/size":12,"@id":"_expand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373648,"/size":16,"@id":"_iswgraph_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410211,"/size":52,"@id":"_locking$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325584,"/size":32,"@id":"_o__get_initial_narrow_environment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15072,"/size":24,"@id":"_o__realloc_base"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344288,"/size":32,"@id":"_o_asinhf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76832,"/size":48,"@id":"_wtoi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319023,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64),char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64,unsigned __int64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317848,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t * __ptr64,char const * __ptr64 * __ptr64,unsigned __int64,_Mbstatet * __ptr64),wchar_t * __ptr64,char const * __ptr64 * __ptr64,unsigned __int64,_Mbstatet * __ptr64,unsigned __int64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563072,"/size":80,"@id":"ccosl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433236,"/size":484,"@id":"common_expand_argv_wildcards<wchar_t>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386424,"/size":324,"@id":"common_stat<_stat32i64>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523856,"/size":32,"@id":"lldiv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154576,"/size":240,"@id":"modf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515348,"/size":141,"@id":"strip_quotes<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672196,"/size":381,"@id":"<lambda_a094494068278ba5130ab06e1292f60a>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38696,"/size":80,"@id":"??$wrapped_invoke@P6AHPEB_W@ZPEB_WH@__crt_state_management@@YAHP6AHPEB_W@Z0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647348,"/size":36,"@id":"?unget@?$console_input_adapter@_W@__crt_stdio_input@@QEAAXG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108132,"/size":76,"@id":"__tzset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423872,"/size":12,"@id":"_expand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405184,"/size":16,"@id":"_iswgraph_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439683,"/size":52,"@id":"_locking$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360656,"/size":32,"@id":"_o__get_initial_narrow_environment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117328,"/size":32,"@id":"_o__realloc_base"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378896,"/size":32,"@id":"_o_asinhf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8096,"/size":48,"@id":"_wtoi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354299,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64),char const * __ptr64,unsigned __int64,__crt_locale_pointers * __ptr64,unsigned __int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353124,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<unsigned __int64 (__cdecl*)(wchar_t * __ptr64,char const * __ptr64 * __ptr64,unsigned __int64,_Mbstatet * __ptr64),wchar_t * __ptr64,char const * __ptr64 * __ptr64,unsigned __int64,_Mbstatet * __ptr64,unsigned __int64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564304,"/size":80,"@id":"ccosl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453892,"/size":484,"@id":"common_expand_argv_wildcards<wchar_t>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416196,"/size":283,"@id":"common_stat<_stat32i64>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530160,"/size":32,"@id":"lldiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183184,"/size":240,"@id":"modf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523124,"/size":141,"@id":"strip_quotes<char>"}

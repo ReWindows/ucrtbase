@@ -1,13 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":487112,"/size":148,"@id":"??$type_case_integer_parse_into_buffer@I@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXII_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288108,"/size":51,"@id":"??$wrapped_invoke@P6AHHPEAH@ZHPEAHH@__crt_state_management@@YAHP6AHHPEAH@ZH0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298640,"/size":74,"@id":"??$wrapped_invoke@P6AHPEBX0_KPEAU__crt_locale_pointers@@@ZPEBXPEBX_KPEAU1@H@__crt_state_management@@YAHP6AHPEBX0_KPEAU__crt_locale_pointers@@@Z0012@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318768,"/size":55,"@id":"??$wrapped_invoke@P6A_KPEBD_K@ZPEBD_K_K@__crt_state_management@@YA_KP6A_KPEBD_K@Z01@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478004,"/size":108,"@id":"?process_literal_character_tchar@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_ND@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646428,"/size":192,"@id":"?write_character@?$input_processor@_WV?$console_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NQEAD_KAEAPEADAEA_K_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191920,"/size":36,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350608,"/size":32,"@id":"_o_strtod"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178944,"/size":32,"@id":"_sinf_special"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306495,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 * __ptr64 (__cdecl*)(void),char * __ptr64 * __ptr64>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306058,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(char const * __ptr64),char const * __ptr64,long double>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431528,"/size":347,"@id":"common_strerror_s<char>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74288,"/size":3,"@id":"no_op_initialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495108,"/size":148,"@id":"??$type_case_integer_parse_into_buffer@I@?$output_processor@DV?$console_output_adapter@D@__crt_stdio_output@@V?$format_validation_base@DV?$console_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAAXII_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325696,"/size":51,"@id":"??$wrapped_invoke@P6AHHPEAH@ZHPEAHH@__crt_state_management@@YAHP6AHHPEAH@ZH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336128,"/size":74,"@id":"??$wrapped_invoke@P6AHPEBX0_KPEAU__crt_locale_pointers@@@ZPEBXPEBX_KPEAU1@H@__crt_state_management@@YAHP6AHPEBX0_KPEAU__crt_locale_pointers@@@Z0012@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354044,"/size":55,"@id":"??$wrapped_invoke@P6A_KPEBD_K@ZPEBD_K_K@__crt_state_management@@YA_KP6A_KPEBD_K@Z01@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489732,"/size":108,"@id":"?process_literal_character_tchar@?$input_processor@DV?$stream_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_ND@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491268,"/size":192,"@id":"?write_character@?$input_processor@_WV?$console_input_adapter@_W@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NQEAD_KAEAPEADAEA_K_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78668,"/size":72,"@id":"__acrt_getptd_head"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220256,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382800,"/size":32,"@id":"_o_nextafterl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384208,"/size":32,"@id":"_o_strtod"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207296,"/size":32,"@id":"_sinf_special"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345493,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<char * __ptr64 * __ptr64 (__cdecl*)(void),char * __ptr64 * __ptr64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342494,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<long double (__cdecl*)(char const * __ptr64),char const * __ptr64,long double>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452208,"/size":347,"@id":"common_strerror_s<char>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93216,"/size":3,"@id":"no_op_initialize"}

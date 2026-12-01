@@ -1,5 +1,7 @@
-{"@id":"??$parse_integer@_KV?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_KQEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@0@H_N@Z","symbol_ids":["??$parse_integer@_KV?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_KQEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@0@H_N@Z"]}
-{"@id":"??$wrapped_invoke@P6AHPEBDH@ZPEBDHH@__crt_state_management@@YAHP6AHPEBDH@Z0H@Z","symbol_ids":["??$wrapped_invoke@P6AHPEBDH@ZPEBDHH@__crt_state_management@@YAHP6AHPEBDH@Z0H@Z"]}
+{"@id":"<lambda_ad52fe89635f51ec3b38e9c3ac6dac81>::operator()","symbol_ids":["<lambda_ad52fe89635f51ec3b38e9c3ac6dac81>::operator()"]}
+{"@id":"??$?RV<lambda_a48fd90c2dacdd6561e44078457d03a7>@@AEAV<lambda_ebab98244f73a74f49db879bf13fa982>@@V<lambda_8b3bdacfa7480f205f16cb49964db269>@@@?$__crt_seh_guarded_call@X@@QEAAX$$QEAV<lambda_a48fd90c2dacdd6561e44078457d03a7>@@AEAV<lambda_ebab98244f73a74f49db879bf13fa982>@@$$QEAV<lambda_8b3bdacfa7480f205f16cb49964db269>@@@Z","symbol_ids":["??$?RV<lambda_a48fd90c2dacdd6561e44078457d03a7>@@AEAV<lambda_ebab98244f73a74f49db879bf13fa982>@@V<lambda_8b3bdacfa7480f205f16cb49964db269>@@@?$__crt_seh_guarded_call@X@@QEAAX$$QEAV<lambda_a48fd90c2dacdd6561e44078457d03a7>@@AEAV<lambda_ebab98244f73a74f49db879bf13fa982>@@$$QEAV<lambda_8b3bdacfa7480f205f16cb49964db269>@@@Z"]}
+{"@id":"??$parse_integer@_KV?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_KQEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@0@H_N@Z","symbol_ids":["??$parse_integer@_KV?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@__crt_strtox@@@__crt_strtox@@YA_KQEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$string_input_adapter@D@__crt_stdio_input@@@0@H_N@Z","__crt_strtox::parse_integer<unsigned __int64,__crt_strtox::input_adapter_character_source<__crt_stdio_input::string_input_adapter<char> > >"]}
+{"@id":"??$wrapped_invoke@P6AHPEBDH@ZPEBDHH@__crt_state_management@@YAHP6AHPEBDH@Z0H@Z","symbol_ids":["??$wrapped_invoke@P6AHPEBDH@ZPEBDHH@__crt_state_management@@YAHP6AHPEBDH@Z0H@Z","??$wrapped_invoke@P6AHPEB_WH@ZPEB_WHH@__crt_state_management@@YAHP6AHPEB_WH@Z0H@Z"]}
 {"@id":"??$wrapped_invoke@P6APEA_WPEA_WPEB_W@ZPEA_WPEB_WPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEA_WPEB_W@Z01@Z","symbol_ids":["??$wrapped_invoke@P6APEA_WPEA_WPEB_W@ZPEA_WPEB_WPEA_W@__crt_state_management@@YAPEA_WP6APEA_WPEA_WPEB_W@Z01@Z"]}
 {"@id":"?initialize@?$dual_state_global@J@__crt_state_management@@QEAAXJ@Z","symbol_ids":["?initialize@?$dual_state_global@J@__crt_state_management@@QEAAXJ@Z"]}
 {"@id":"ExFilterRethrow","symbol_ids":["ExFilterRethrow"]}
@@ -7,11 +9,11 @@
 {"@id":"_ismbckata","symbol_ids":["_ismbckata"]}
 {"@id":"_o__mbsnset_s_l","symbol_ids":["_o__mbsnset_s_l"]}
 {"@id":"_o__ui64tow","symbol_ids":["_o__ui64tow"]}
-{"@id":"_o_nextafter","symbol_ids":["_o_nextafter","_o_nextafterl"]}
+{"@id":"_o_nextafter","symbol_ids":["_o_nextafter"]}
 {"@id":"_o_towlower","symbol_ids":["_o_towlower"]}
 {"@id":"_wctime32_s","symbol_ids":["_wctime32_s"]}
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(_LDOUBLE * __ptr64,char * __ptr64),_LDOUBLE * __ptr64,char * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(_LDOUBLE * __ptr64,char * __ptr64),_LDOUBLE * __ptr64,char * __ptr64,int>'::`1'::fin$0"]}
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,char const * __ptr64,unsigned __int64),wchar_t * __ptr64,char const * __ptr64,unsigned __int64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(wchar_t * __ptr64,char const * __ptr64,unsigned __int64),wchar_t * __ptr64,char const * __ptr64,unsigned __int64,int>'::`1'::fin$0"]}
 {"@id":"common_vsprintf<__crt_stdio_output::standard_base,wchar_t>","symbol_ids":["common_vsprintf<__crt_stdio_output::standard_base,wchar_t>"]}
 {"@id":"conjf","symbol_ids":["conjf"]}
-{"@id":"llround","symbol_ids":["llround","llroundl"]}
+{"@id":"llround","symbol_ids":["llround"]}

@@ -1,6 +1,6 @@
-{"@id":"<lambda_1173085df31d669d19ec790a13e15c39>::operator()","symbol_ids":["<lambda_1173085df31d669d19ec790a13e15c39>::operator()","<lambda_493c264c5df0e5dd23f2fe7e277575f0>::operator()","<lambda_a6da6aca8317a2098376a6e44a2c27bd>::operator()"]}
+{"@id":"<lambda_12d38c6669c8ed1a74067c1f99674cc4>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_12d38c6669c8ed1a74067c1f99674cc4>::<lambda_invoker_cdecl>","<lambda_c2303d2482d7c3675ea2e24c4cfb6115>::<lambda_invoker_cdecl>"]}
 {"@id":"??$wrapped_invoke@P6APEAD_KPEADH@Z_KPEADHPEAD@__crt_state_management@@YAPEADP6APEAD_KPEADH@Z01H@Z","symbol_ids":["??$wrapped_invoke@P6APEAD_KPEADH@Z_KPEADHPEAD@__crt_state_management@@YAPEADP6APEAD_KPEADH@Z01H@Z"]}
-{"@id":"?advance@?$format_string_parser@_W@__crt_stdio_input@@QEAA_NXZ","symbol_ids":["?advance@?$format_string_parser@_W@__crt_stdio_input@@QEAA_NXZ","__crt_stdio_input::format_string_parser<wchar_t>::advance"]}
+{"@id":"?advance@?$format_string_parser@_W@__crt_stdio_input@@QEAA_NXZ","symbol_ids":["?advance@?$format_string_parser@_W@__crt_stdio_input@@QEAA_NXZ"]}
 {"@id":"__acrt_add_locale_ref","symbol_ids":["__acrt_add_locale_ref"]}
 {"@id":"__int_cvtss2sd","symbol_ids":["__int_cvtss2sd"]}
 {"@id":"_aligned_realloc","symbol_ids":["_aligned_realloc"]}
@@ -13,6 +13,7 @@
 {"@id":"_o__mbsnextc_l","symbol_ids":["_o__mbsnextc_l"]}
 {"@id":"_o_acosh","symbol_ids":["_o_acosh"]}
 {"@id":"_o_ceil","symbol_ids":["_o_ceil"]}
+{"@id":"_o_scalbnf","symbol_ids":["_o_scalbnf"]}
 {"@id":"_updatetlocinfoEx_nolock","symbol_ids":["_updatetlocinfoEx_nolock"]}
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_wfinddata32_t * __ptr64),__int64,_wfinddata32_t * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(__int64,_wfinddata32_t * __ptr64),__int64,_wfinddata32_t * __ptr64,int>'::`1'::fin$0"]}
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64 * __ptr64,char * __ptr64,unsigned __int64,wchar_t const * __ptr64 * __ptr64,unsigned __int64,_Mbstatet * __ptr64),unsigned __int64 * __ptr64,char * __ptr64,unsigned __int64,wchar_t const * __ptr64 * __ptr64,unsigned __int64,_Mbstatet * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(unsigned __int64 * __ptr64,char * __ptr64,unsigned __int64,wchar_t const * __ptr64 * __ptr64,unsigned __int64,_Mbstatet * __ptr64),unsigned __int64 * __ptr64,char * __ptr64,unsigned __int64,wchar_t const * __ptr64 * __ptr64,unsigned __int64,_Mbstatet * __ptr64,int>'::`1'::fin$0"]}

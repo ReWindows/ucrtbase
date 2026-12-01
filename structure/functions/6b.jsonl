@@ -3,7 +3,6 @@
 {"@id":"??$wrapped_invoke@P6AHPEBDPEAU__utimbuf32@@@ZPEBDPEAU1@H@__crt_state_management@@YAHP6AHPEBDPEAU__utimbuf32@@@Z01@Z","symbol_ids":["??$wrapped_invoke@P6AHPEBDPEAU__utimbuf32@@@ZPEBDPEAU1@H@__crt_state_management@@YAHP6AHPEBDPEAU__utimbuf32@@@Z01@Z"]}
 {"@id":"??$wrapped_invoke@P6AKPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@ZPEB_WPEAPEA_WHPEAU1@K@__crt_state_management@@YAKP6AKPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@Z01H2@Z","symbol_ids":["??$wrapped_invoke@P6AKPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@ZPEB_WPEAPEA_WHPEAU1@K@__crt_state_management@@YAKP6AKPEB_WPEAPEA_WHPEAU__crt_locale_pointers@@@Z01H2@Z"]}
 {"@id":"??$wrapped_invoke@P6ANNI@ZNIN@__crt_state_management@@YANP6ANNI@ZNI@Z","symbol_ids":["??$wrapped_invoke@P6ANNI@ZNIN@__crt_state_management@@YANP6ANNI@ZNI@Z"]}
-{"@id":"??0?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAA@AEBV?$string_output_adapter@D@1@_KQEBDQEAU__crt_locale_pointers@@QEAD@Z","symbol_ids":["??0?$output_processor@DV?$string_output_adapter@D@__crt_stdio_output@@V?$positional_parameter_base@DV?$string_output_adapter@D@__crt_stdio_output@@@2@@__crt_stdio_output@@QEAA@AEBV?$string_output_adapter@D@1@_KQEBDQEAU__crt_locale_pointers@@QEAD@Z"]}
 {"@id":"??0DName@@QEAA@AEAPEBDD@Z","symbol_ids":["??0DName@@QEAA@AEAPEBDD@Z"]}
 {"@id":"?getLastChar@DNameStatusNode@@UEBADXZ","symbol_ids":["?getLastChar@DNameStatusNode@@UEBADXZ"]}
 {"@id":"?process_whitespace@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ","symbol_ids":["?process_whitespace@?$input_processor@DV?$console_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NXZ"]}
@@ -23,6 +22,7 @@
 {"@id":"_o_getchar","symbol_ids":["_o_getchar"]}
 {"@id":"_o_mbstowcs_s","symbol_ids":["_o_mbstowcs_s"]}
 {"@id":"_wtempnam","symbol_ids":["_wtempnam"]}
+{"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_c376a267cfb53b6959b3b692ec76b120>,<lambda_9a32fed5bf61b6b509b2d3f6003082a1> & __ptr64,<lambda_572fbb9fa0ab338edf41edfd4b5fcc8d> >'::`1'::fin$0","symbol_ids":["`__crt_seh_guarded_call<int>::operator()<<lambda_c376a267cfb53b6959b3b692ec76b120>,<lambda_9a32fed5bf61b6b509b2d3f6003082a1> & __ptr64,<lambda_572fbb9fa0ab338edf41edfd4b5fcc8d> >'::`1'::fin$0"]}
 {"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf32 * __ptr64),int,__utimbuf32 * __ptr64,int>'::`1'::fin$0","symbol_ids":["`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf32 * __ptr64),int,__utimbuf32 * __ptr64,int>'::`1'::fin$0"]}
 {"@id":"common_assert_to_stderr_direct","symbol_ids":["common_assert_to_stderr_direct"]}
 {"@id":"common_expand_argv_wildcards<char>","symbol_ids":["common_expand_argv_wildcards<char>"]}

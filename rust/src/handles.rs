@@ -23,12 +23,6 @@ pub struct UnDecorator { _opaque: [u8; 0] }
 pub struct acrt_stdio_char_traits_char { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct anonymous_namespace__argument_list_char { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct anonymous_namespace__argument_list_wchar_t { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct charNode { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -38,10 +32,13 @@ pub struct crt_char_traits_char { _opaque: [u8; 0] }
 pub struct crt_char_traits_wchar_t { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct crt_errno_guard { _opaque: [u8; 0] }
+pub struct crt_deferred_errno_cache { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_seh_guarded_call_bool { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_seh_guarded_call_char { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_seh_guarded_call_int { _opaque: [u8; 0] }
@@ -273,6 +270,12 @@ pub struct crt_unique_heap_ptr_char__struct___crt_internal_free_policy { _opaque
 
 #[repr(C)]
 pub struct crt_unique_heap_ptr_char__struct___crt_public_free_policy { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_unique_heap_ptr_struct___acrt_ptd__struct___crt_internal_free_policy { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct crt_unique_heap_ptr_struct___crt_lc_time_data__struct___crt_internal_free_policy { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct crt_unique_heap_ptr_wchar_t__struct___crt_internal_free_policy { _opaque: [u8; 0] }

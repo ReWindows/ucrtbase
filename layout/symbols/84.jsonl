@@ -1,18 +1,18 @@
-{"/rva":292224,"/size":82,"/vaddr":6442743168,"@id":"??$wrapped_invoke@P6AHPEAHPEBDHHH@ZPEAHPEBDHHHH@__crt_state_management@@YAHP6AHPEAHPEBDHHH@Z01HHH@Z"}
-{"/rva":306524,"/size":40,"/vaddr":6442757468,"@id":"??$wrapped_invoke@P6AP6AXXZP6AXXZ@ZP6AXXZP6AXXZ@__crt_state_management@@YAP6AXXZP6AP6AXXZP6AXXZ@Z0@Z"}
-{"/rva":505752,"/size":0,"/vaddr":6442956696,"@id":"?type_case_s@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
-{"/rva":507684,"/size":320,"/vaddr":6442958628,"@id":"?validate_and_update_state_at_beginning_of_format_character@?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ"}
-{"/rva":136717,"/size":10,"/vaddr":6442587661,"@id":"__int64_cvtsi2ss"}
-{"/rva":823592,"/size":0,"/vaddr":6443274536,"@id":"__real@c02e000000000000"}
-{"/rva":674944,"/size":32,"/vaddr":6443125888,"@id":"_execvp"}
-{"/rva":614096,"/size":12,"/vaddr":6443065040,"@id":"_ldtest"}
-{"/rva":29872,"/size":72,"/vaddr":6442480816,"@id":"_malloc_base"}
-{"/rva":691808,"/size":16,"/vaddr":6443142752,"@id":"_mbsninc"}
-{"/rva":320416,"/size":64,"/vaddr":6442771360,"@id":"_o___stdio_common_vfwprintf"}
-{"/rva":325456,"/size":16,"/vaddr":6442776400,"@id":"_o__get_doserrno"}
-{"/rva":330352,"/size":48,"/vaddr":6442781296,"@id":"_o__makepath"}
-{"/rva":330992,"/size":32,"/vaddr":6442781936,"@id":"_o__mbctokata"}
-{"/rva":341984,"/size":32,"/vaddr":6442792928,"@id":"_o__wfopen_s"}
-{"/procedure_size":55,"/rva":384856,"/size":55,"/vaddr":6442835800,"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_cda5bbfc6803ffe50d1b5980488c1346>,<lambda_2755b83605110439810638066ca3d8cf> & __ptr64,<lambda_499355a3bb94b2e1fd7d0d7ac90348f1> >'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":289664,"/size":20,"/vaddr":6442740608,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(float,float),float,float,int>'::`1'::fin$0"}
-{"/procedure_size":164,"/rva":387616,"/size":164,"/vaddr":6442838560,"@id":"common_stat_handle_file_not_opened<_stat32i64>"}
+{"/procedure_size":69,"/rva":487272,"/size":69,"/vaddr":6442938216,"@id":"<lambda_283d5cd4935f5253d095a945c5771a1b>::operator()"}
+{"/rva":329584,"/size":82,"/vaddr":6442780528,"@id":"??$wrapped_invoke@P6AHPEAHPEBDHHH@ZPEAHPEBDHHHH@__crt_state_management@@YAHP6AHPEAHPEBDHHH@Z01HHH@Z"}
+{"/rva":342980,"/size":40,"/vaddr":6442793924,"@id":"??$wrapped_invoke@P6AP6AXXZP6AXXZ@ZP6AXXZP6AXXZ@__crt_state_management@@YAP6AXXZP6AP6AXXZP6AXXZ@Z0@Z"}
+{"/rva":630860,"/size":0,"/vaddr":6443081804,"@id":"?type_case_s@?$output_processor@_WV?$stream_output_adapter@_W@__crt_stdio_output@@V?$format_validation_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@2@@__crt_stdio_output@@AEAA_NXZ"}
+{"/rva":631372,"/size":0,"/vaddr":6443082316,"@id":"?validate_and_update_state_at_beginning_of_format_character@?$positional_parameter_base@_WV?$stream_output_adapter@_W@__crt_stdio_output@@@__crt_stdio_output@@IEAA_NXZ"}
+{"/rva":165309,"/size":10,"/vaddr":6442616253,"@id":"__int64_cvtsi2ss"}
+{"/rva":823984,"/size":0,"/vaddr":6443274928,"@id":"__real@c02e000000000000"}
+{"/rva":674512,"/size":32,"/vaddr":6443125456,"@id":"_execvp"}
+{"/rva":615280,"/size":12,"/vaddr":6443066224,"@id":"_ldtest"}
+{"/rva":68832,"/size":80,"/vaddr":6442519776,"@id":"_malloc_base"}
+{"/rva":691552,"/size":16,"/vaddr":6443142496,"@id":"_mbsninc"}
+{"/rva":355904,"/size":64,"/vaddr":6442806848,"@id":"_o___stdio_common_vfwprintf"}
+{"/rva":360560,"/size":16,"/vaddr":6442811504,"@id":"_o__get_doserrno"}
+{"/rva":365248,"/size":48,"/vaddr":6442816192,"@id":"_o__makepath"}
+{"/rva":365888,"/size":32,"/vaddr":6442816832,"@id":"_o__mbctokata"}
+{"/rva":376752,"/size":32,"/vaddr":6442827696,"@id":"_o__wfopen_s"}
+{"/procedure_size":20,"/rva":327056,"/size":20,"/vaddr":6442778000,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(float,float),float,float,int>'::`1'::fin$0"}
+{"/procedure_size":164,"/rva":417268,"/size":164,"/vaddr":6442868212,"@id":"common_stat_handle_file_not_opened<_stat32i64>"}
