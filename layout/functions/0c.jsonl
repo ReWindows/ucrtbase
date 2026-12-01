@@ -5,17 +5,17 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":386504,"/size":70,"@id":"GetTableIndexFromLcid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420048,"/size":88,"@id":"_get_wide_winmain_command_line"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680640,"/size":320,"@id":"_mbsncat_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303136,"/size":32,"@id":"_o__ismbbblank_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303488,"/size":32,"@id":"_o__ismbblead_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303776,"/size":32,"@id":"_o__ismbcalpha"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312544,"/size":16,"@id":"_o__set_new_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303168,"/size":32,"@id":"_o__ismbbblank_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303520,"/size":32,"@id":"_o__ismbblead_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303808,"/size":32,"@id":"_o__ismbcalpha"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312576,"/size":16,"@id":"_o__set_new_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315280,"/size":32,"@id":"_o__ultoa"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320096,"/size":32,"@id":"_o_acoshl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321824,"/size":32,"@id":"_o_floorf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321792,"/size":32,"@id":"_o_floorf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645440,"/size":16,"@id":"_popen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365296,"/size":55,"@id":"`__crt_seh_guarded_call<int>::operator()<<lambda_0e308ae3f4e2079ab5c1d435b9b509de>,<lambda_7782da84102845f317886fb33c221c3c> & __ptr64,<lambda_b3e69ff2502564a7009f6e0a7cc8ba24> >'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272621,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(char const * __ptr64,__utimbuf64 * __ptr64),char const * __ptr64,__utimbuf64 * __ptr64,int>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287791,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<wchar_t * __ptr64 (__cdecl*)(__int64,wchar_t * __ptr64,int),__int64,wchar_t * __ptr64,int,wchar_t * __ptr64>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427808,"/size":16,"@id":"clearerr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558880,"/size":96,"@id":"csinf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559984,"/size":96,"@id":"csinf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436016,"/size":48,"@id":"fread"}
