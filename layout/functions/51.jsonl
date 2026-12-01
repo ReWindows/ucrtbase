@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":491256,"/size":172,"@id":"??$parse_floating_point@V?$input_adapter_character_source@V?$string_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@N@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$string_input_adapter@_W@__crt_stdio_input@@@0@QEAN@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491208,"/size":172,"@id":"??$parse_floating_point@V?$input_adapter_character_source@V?$string_input_adapter@_W@__crt_stdio_input@@@__crt_strtox@@N@__crt_strtox@@YA?AW4SLD_STATUS@@QEAU__crt_locale_pointers@@V?$input_adapter_character_source@V?$string_input_adapter@_W@__crt_stdio_input@@@0@QEAN@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34132,"/size":300,"@id":"??$process_string_specifier_tchar@D@?$input_processor@DV?$string_input_adapter@D@__crt_stdio_input@@@__crt_stdio_input@@AEAA_NW4conversion_mode@1@D@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272684,"/size":904,"@id":"?getTemplateConstant@UnDecorator@@CA?AVDName@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288669,"/size":29,"@id":"__acrt_lowio_ensure_fh_exists$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286656,"/size":240,"@id":"__longjmp_internal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414416,"/size":64,"@id":"_atoi_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480848,"/size":32,"@id":"_cexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457680,"/size":346,"@id":"_locking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424800,"/size":48,"@id":"_mbstrlen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386080,"/size":32,"@id":"_o__invalid_parameter_noinfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387712,"/size":32,"@id":"_o__ismbclower"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402688,"/size":32,"@id":"_o_atanhf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407088,"/size":32,"@id":"_o_roundl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460912,"/size":48,"@id":"_open"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420720,"/size":16,"@id":"_strtod_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288879,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void * __ptr64 (__cdecl*)(void * __ptr64,unsigned __int64),void * __ptr64,unsigned __int64,void * __ptr64>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272748,"/size":904,"@id":"?getTemplateConstant@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288733,"/size":29,"@id":"__acrt_lowio_ensure_fh_exists$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286720,"/size":240,"@id":"__longjmp_internal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414480,"/size":64,"@id":"_atoi_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480768,"/size":32,"@id":"_cexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457632,"/size":346,"@id":"_locking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424752,"/size":48,"@id":"_mbstrlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386176,"/size":32,"@id":"_o__invalid_parameter_noinfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387808,"/size":32,"@id":"_o__ismbclower"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402784,"/size":32,"@id":"_o_atanhf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407152,"/size":32,"@id":"_o_roundl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460864,"/size":48,"@id":"_open"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420784,"/size":16,"@id":"_strtod_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288943,"/size":20,"@id":"`__crt_state_management::wrapped_invoke<void * __ptr64 (__cdecl*)(void * __ptr64,unsigned __int64),void * __ptr64,unsigned __int64,void * __ptr64>'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107000,"/size":266,"@id":"common_configure_argv<char>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577856,"/size":328,"@id":"csinh"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440436,"/size":91,"@id":"is_root_or_empty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576576,"/size":328,"@id":"csinh"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440388,"/size":91,"@id":"is_root_or_empty"}
