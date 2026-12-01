@@ -8,15 +8,15 @@
 {"/rva":721816,"/size":0,"/vaddr":6443172760,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":816044,"/size":0,"/vaddr":6443266988,"@id":"__real@3bd07f1f"}
 {"/rva":763888,"/size":0,"/vaddr":6443214832,"@id":"__real@43d0dc0000000000"}
-{"/rva":620144,"/size":16,"/vaddr":6443071088,"@id":"_findfirst64"}
+{"/rva":620224,"/size":16,"/vaddr":6443071168,"@id":"_findfirst64"}
 {"/rva":95824,"/size":416,"/vaddr":6442546768,"@id":"_fread_nolock_s"}
-{"/rva":652160,"/size":204,"/vaddr":6443103104,"@id":"_get_tzname"}
+{"/rva":652240,"/size":204,"/vaddr":6443103184,"@id":"_get_tzname"}
 {"/rva":202984,"/size":308,"/vaddr":6442653928,"@id":"_handle_errorf"}
-{"/rva":679200,"/size":16,"/vaddr":6443130144,"@id":"_ismbcupper"}
-{"/rva":380736,"/size":32,"/vaddr":6442831680,"@id":"_o__mbccpy"}
-{"/rva":386416,"/size":32,"/vaddr":6442837360,"@id":"_o__rmtmp"}
-{"/rva":393072,"/size":32,"/vaddr":6442844016,"@id":"_o__wunlink"}
-{"/rva":394864,"/size":32,"/vaddr":6442845808,"@id":"_o_fmaf"}
-{"/procedure_size":20,"/rva":358707,"/size":20,"/vaddr":6442809651,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,long double),double,long double,double>'::`1'::fin$0"}
-{"/procedure_size":20,"/rva":345139,"/size":20,"/vaddr":6442796083,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 * __ptr64),int,__utimbuf64 * __ptr64,int>'::`1'::fin$0"}
+{"/rva":679280,"/size":16,"/vaddr":6443130224,"@id":"_ismbcupper"}
+{"/rva":380832,"/size":32,"/vaddr":6442831776,"@id":"_o__mbccpy"}
+{"/rva":386512,"/size":32,"/vaddr":6442837456,"@id":"_o__rmtmp"}
+{"/rva":393168,"/size":32,"/vaddr":6442844112,"@id":"_o__wunlink"}
+{"/rva":394992,"/size":32,"/vaddr":6442845936,"@id":"_o_fmaf"}
+{"/procedure_size":20,"/rva":358767,"/size":20,"/vaddr":6442809711,"@id":"`__crt_state_management::wrapped_invoke<double (__cdecl*)(double,long double),double,long double,double>'::`1'::fin$0"}
+{"/procedure_size":20,"/rva":345115,"/size":20,"/vaddr":6442796059,"@id":"`__crt_state_management::wrapped_invoke<int (__cdecl*)(int,__utimbuf64 * __ptr64),int,__utimbuf64 * __ptr64,int>'::`1'::fin$0"}
 {"/rva":120912,"/size":48,"/vaddr":6442571856,"@id":"isdigit"}
