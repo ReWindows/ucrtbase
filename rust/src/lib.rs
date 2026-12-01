@@ -7,9 +7,9 @@ pub mod utilities;
 
 pub use handles::*;
 
-pub const EXPECTED_PDB_GUID: &str = "CE75D76C59115B81B0DB06507EFFB15D";
+pub const EXPECTED_PDB_GUID: &str = "2E3E2C50286A6699BD56EA4B0D8BB919";
 pub const EXPECTED_PDB_AGE: u32 = 1;
-pub const EXPECTED_PE_TIMESTAMP: u32 = 3942381127;
+pub const EXPECTED_PE_TIMESTAMP: u32 = 4257470193;
 
 // --- internal-function resolver (ASLR-safe: live base + fixed RVA) ---
 #[cfg(target_os = "windows")]
@@ -31,7 +31,7 @@ mod resolver {
         // IMAGE_DOS_HEADER.e_lfanew -> IMAGE_NT_HEADERS.FileHeader.TimeDateStamp.
         let pe_offset = unsafe { core::ptr::read_unaligned((h + 0x3c) as *const u32) } as usize;
         let live_timestamp = unsafe { core::ptr::read_unaligned((h + pe_offset + 8) as *const u32) };
-        if live_timestamp != 3942381127 { return 0; }
+        if live_timestamp != 4257470193 { return 0; }
         BASE.store(h, Ordering::Relaxed);
         h
     }
@@ -58,4 +58,4 @@ pub fn resolve(rva: usize) -> *const () {
     let callback: unsafe fn(usize) -> *const () = unsafe { core::mem::transmute(pointer) };
     unsafe { callback(rva) }
 }
-pub const EXPECTED_BINARY_SHA256: &str = "2f2fea12c0be31fa6291f86f91a423bcc28a329863432634dfe05b61b74baac3";
+pub const EXPECTED_BINARY_SHA256: &str = "437ef58a6387327b0f83f186941fb84f441b1c87e4f40258dd88a52b905bb0a5";
